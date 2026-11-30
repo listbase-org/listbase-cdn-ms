@@ -1,8 +1,8 @@
 {
   "lang": "ms",
-  "generated": "2026-11-27T02:17:00.528Z",
-  "total_datasets": 755,
-  "total_records": 564682,
+  "generated": "2026-11-30T02:21:20.656Z",
+  "total_datasets": 756,
+  "total_records": 565660,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 32
+      "dataset_count": 33
     },
     {
       "id": "history",
@@ -5166,6 +5166,33 @@
         "xlsx": {
           "name": "ms-ikrar-derma-organ-tahunan-negeri_MS.xlsx",
           "size": 11359
+        }
+      }
+    },
+    {
+      "id": "ms-jangkaan-hayat-mengikut-daerah",
+      "name": "Jangkaan Hayat Ketika Lahir mengikut Daerah (2021–2026)",
+      "category": "health",
+      "record_count": 978,
+      "columns": [
+        "negeri",
+        "daerah",
+        "tahun",
+        "jangkaan_hayat",
+        "jangkaan_hayat_lelaki",
+        "jangkaan_hayat_perempuan"
+      ],
+      "source": "https://open.dosm.gov.my/ms-MY/data-catalogue/life_expectancy_district",
+      "updated": "2026-11",
+      "size": 192379,
+      "files": {
+        "csv": {
+          "name": "ms-jangkaan-hayat-mengikut-daerah_MS.csv",
+          "size": 47601
+        },
+        "xlsx": {
+          "name": "ms-jangkaan-hayat-mengikut-daerah_MS.xlsx",
+          "size": 33678
         }
       }
     },
