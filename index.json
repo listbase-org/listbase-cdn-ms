@@ -1,8 +1,8 @@
 {
   "lang": "ms",
-  "generated": "2026-11-30T02:21:20.656Z",
-  "total_datasets": 756,
-  "total_records": 565660,
+  "generated": "2026-11-30T02:21:30.406Z",
+  "total_datasets": 757,
+  "total_records": 565711,
   "categories": [
     {
       "id": "agriculture",
@@ -30,7 +30,7 @@
     },
     {
       "id": "finance",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "food",
@@ -4151,6 +4151,47 @@
         "xlsx": {
           "name": "ms-komponen-fbm-klci_MS.xlsx",
           "size": 7857
+        }
+      }
+    },
+    {
+      "id": "ms-mata-wang-dalam-edaran-tahunan",
+      "name": "Mata Wang dalam Edaran mengikut Nilai Wang Kertas dan Syiling (1975–2025)",
+      "category": "finance",
+      "record_count": 51,
+      "columns": [
+        "tahun",
+        "jumlah_rm_juta",
+        "kertas_rm1_rm_juta",
+        "kertas_rm2_rm_juta",
+        "kertas_rm5_rm_juta",
+        "kertas_rm10_rm_juta",
+        "kertas_rm20_rm_juta",
+        "kertas_rm50_rm_juta",
+        "kertas_rm100_rm_juta",
+        "kertas_rm500_rm_juta",
+        "kertas_rm1000_rm_juta",
+        "kertas_lain_rm_juta",
+        "syiling_1sen_rm_juta",
+        "syiling_5sen_rm_juta",
+        "syiling_10sen_rm_juta",
+        "syiling_20sen_rm_juta",
+        "syiling_50sen_rm_juta",
+        "syiling_rm1_rm_juta",
+        "syiling_rm5_rm_juta",
+        "syiling_lain_rm_juta"
+      ],
+      "source": "https://data.gov.my/data-catalogue/currency_in_circulation_annual",
+      "updated": "2026-11",
+      "size": 40266,
+      "files": {
+        "csv": {
+          "name": "ms-mata-wang-dalam-edaran-tahunan_MS.csv",
+          "size": 8141
+        },
+        "xlsx": {
+          "name": "ms-mata-wang-dalam-edaran-tahunan_MS.xlsx",
+          "size": 12614
         }
       }
     },
