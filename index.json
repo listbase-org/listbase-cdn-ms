@@ -1,8 +1,8 @@
 {
   "lang": "ms",
-  "generated": "2026-11-30T02:21:30.406Z",
-  "total_datasets": 757,
-  "total_records": 565711,
+  "generated": "2026-11-30T02:21:40.895Z",
+  "total_datasets": 758,
+  "total_records": 565898,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "education",
@@ -2327,6 +2327,35 @@
         "xlsx": {
           "name": "ms-pengeluaran-mineral-negeri_MS.xlsx",
           "size": 57736
+        }
+      }
+    },
+    {
+      "id": "ms-produktiviti-buruh-mengikut-negeri",
+      "name": "Produktiviti Buruh (Nilai Ditambah per Pekerja) mengikut Negeri dan Sektor (2015–2025)",
+      "category": "economy",
+      "record_count": 187,
+      "columns": [
+        "negeri",
+        "tahun",
+        "keseluruhan_rm",
+        "pertanian_rm",
+        "perlombongan_rm",
+        "pembuatan_rm",
+        "pembinaan_rm",
+        "perkhidmatan_rm"
+      ],
+      "source": "https://open.dosm.gov.my/ms-MY/data-catalogue/productivity_state",
+      "updated": "2026-11",
+      "size": 48455,
+      "files": {
+        "csv": {
+          "name": "ms-produktiviti-buruh-mengikut-negeri_MS.csv",
+          "size": 12867
+        },
+        "xlsx": {
+          "name": "ms-produktiviti-buruh-mengikut-negeri_MS.xlsx",
+          "size": 16316
         }
       }
     },

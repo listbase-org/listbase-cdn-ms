@@ -1,0 +1,1936 @@
+{
+  "id": "ms-produktiviti-buruh-mengikut-negeri",
+  "name": "Produktiviti Buruh (Nilai Ditambah per Pekerja) mengikut Negeri dan Sektor (2015–2025)",
+  "title": "Produktiviti Buruh (Nilai Ditambah per Pekerja) mengikut Negeri dan Sektor (2015–2025)",
+  "description": "Nilai ditambah per orang bekerja (RM, harga malar 2015) bagi setiap negeri di Malaysia, keseluruhan dan mengikut sektor ekonomi (pertanian, perlombongan dan pengkuarian, pembuatan, pembinaan, perkhidmatan), daripada Jabatan Perangkaan Malaysia (OpenDOSM).",
+  "category": "economy",
+  "source": "https://open.dosm.gov.my/ms-MY/data-catalogue/productivity_state",
+  "source_url": "https://open.dosm.gov.my/ms-MY/data-catalogue/productivity_state",
+  "updated": "2026-11",
+  "record_count": 187,
+  "columns": [
+    {
+      "key": "negeri",
+      "label": "Negeri",
+      "type": "string"
+    },
+    {
+      "key": "tahun",
+      "label": "Tahun",
+      "type": "number"
+    },
+    {
+      "key": "keseluruhan_rm",
+      "label": "Keseluruhan Rm",
+      "type": "number"
+    },
+    {
+      "key": "pertanian_rm",
+      "label": "Pertanian Rm",
+      "type": "number"
+    },
+    {
+      "key": "perlombongan_rm",
+      "label": "Perlombongan Rm",
+      "type": "number"
+    },
+    {
+      "key": "pembuatan_rm",
+      "label": "Pembuatan Rm",
+      "type": "number"
+    },
+    {
+      "key": "pembinaan_rm",
+      "label": "Pembinaan Rm",
+      "type": "number"
+    },
+    {
+      "key": "perkhidmatan_rm",
+      "label": "Perkhidmatan Rm",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "negeri": "Johor",
+      "tahun": 2015,
+      "keseluruhan_rm": 64381,
+      "pertanian_rm": 80617,
+      "perlombongan_rm": 92144,
+      "pembuatan_rm": 65341,
+      "pembinaan_rm": 27250,
+      "perkhidmatan_rm": 70949
+    },
+    {
+      "negeri": "Johor",
+      "tahun": 2016,
+      "keseluruhan_rm": 68373,
+      "pertanian_rm": 86705,
+      "perlombongan_rm": 113701,
+      "pembuatan_rm": 68578,
+      "pembinaan_rm": 35899,
+      "perkhidmatan_rm": 72086
+    },
+    {
+      "negeri": "Johor",
+      "tahun": 2017,
+      "keseluruhan_rm": 71092,
+      "pertanian_rm": 86285,
+      "perlombongan_rm": 123451,
+      "pembuatan_rm": 72444,
+      "pembinaan_rm": 34743,
+      "perkhidmatan_rm": 74999
+    },
+    {
+      "negeri": "Johor",
+      "tahun": 2018,
+      "keseluruhan_rm": 73401,
+      "pertanian_rm": 83837,
+      "perlombongan_rm": 141725,
+      "pembuatan_rm": 74790,
+      "pembinaan_rm": 39899,
+      "perkhidmatan_rm": 76975
+    },
+    {
+      "negeri": "Johor",
+      "tahun": 2019,
+      "keseluruhan_rm": 74177,
+      "pertanian_rm": 81992,
+      "perlombongan_rm": 161808,
+      "pembuatan_rm": 76843,
+      "pembinaan_rm": 31456,
+      "perkhidmatan_rm": 78888
+    },
+    {
+      "negeri": "Johor",
+      "tahun": 2020,
+      "keseluruhan_rm": 70038,
+      "pertanian_rm": 80149,
+      "perlombongan_rm": 133358,
+      "pembuatan_rm": 73512,
+      "pembinaan_rm": 20594,
+      "perkhidmatan_rm": 75047
+    },
+    {
+      "negeri": "Johor",
+      "tahun": 2021,
+      "keseluruhan_rm": 71085,
+      "pertanian_rm": 78056,
+      "perlombongan_rm": 116512,
+      "pembuatan_rm": 75812,
+      "pembinaan_rm": 18616,
+      "perkhidmatan_rm": 75605
+    },
+    {
+      "negeri": "Johor",
+      "tahun": 2022,
+      "keseluruhan_rm": 75287,
+      "pertanian_rm": 82338,
+      "perlombongan_rm": 126594,
+      "pembuatan_rm": 76984,
+      "pembinaan_rm": 22226,
+      "perkhidmatan_rm": 80826
+    },
+    {
+      "negeri": "Johor",
+      "tahun": 2023,
+      "keseluruhan_rm": 76922,
+      "pertanian_rm": 84655,
+      "perlombongan_rm": 133856,
+      "pembuatan_rm": 77541,
+      "pembinaan_rm": 26268,
+      "perkhidmatan_rm": 81702
+    },
+    {
+      "negeri": "Johor",
+      "tahun": 2024,
+      "keseluruhan_rm": 81214,
+      "pertanian_rm": 89057,
+      "perlombongan_rm": 149160,
+      "pembuatan_rm": 80692,
+      "pembinaan_rm": 40341,
+      "perkhidmatan_rm": 84174
+    },
+    {
+      "negeri": "Johor",
+      "tahun": 2025,
+      "keseluruhan_rm": 86568,
+      "pertanian_rm": 88063,
+      "perlombongan_rm": 143647,
+      "pembuatan_rm": 84039,
+      "pembinaan_rm": 50023,
+      "perkhidmatan_rm": 90906
+    },
+    {
+      "negeri": "Kedah",
+      "tahun": 2015,
+      "keseluruhan_rm": 72534,
+      "pertanian_rm": 71922,
+      "perlombongan_rm": 161413,
+      "pembuatan_rm": 98114,
+      "pembinaan_rm": 22899,
+      "perkhidmatan_rm": 68100
+    },
+    {
+      "negeri": "Kedah",
+      "tahun": 2016,
+      "keseluruhan_rm": 74086,
+      "pertanian_rm": 71267,
+      "perlombongan_rm": 189134,
+      "pembuatan_rm": 102136,
+      "pembinaan_rm": 26055,
+      "perkhidmatan_rm": 69153
+    },
+    {
+      "negeri": "Kedah",
+      "tahun": 2017,
+      "keseluruhan_rm": 75554,
+      "pertanian_rm": 70466,
+      "perlombongan_rm": 201534,
+      "pembuatan_rm": 103169,
+      "pembinaan_rm": 23767,
+      "perkhidmatan_rm": 71669
+    },
+    {
+      "negeri": "Kedah",
+      "tahun": 2018,
+      "keseluruhan_rm": 76257,
+      "pertanian_rm": 66684,
+      "perlombongan_rm": 220752,
+      "pembuatan_rm": 102265,
+      "pembinaan_rm": 25670,
+      "perkhidmatan_rm": 73774
+    },
+    {
+      "negeri": "Kedah",
+      "tahun": 2019,
+      "keseluruhan_rm": 77666,
+      "pertanian_rm": 66962,
+      "perlombongan_rm": 237519,
+      "pembuatan_rm": 103855,
+      "pembinaan_rm": 27897,
+      "perkhidmatan_rm": 75246
+    },
+    {
+      "negeri": "Kedah",
+      "tahun": 2020,
+      "keseluruhan_rm": 76833,
+      "pertanian_rm": 67655,
+      "perlombongan_rm": 213282,
+      "pembuatan_rm": 105569,
+      "pembinaan_rm": 29248,
+      "perkhidmatan_rm": 72641
+    },
+    {
+      "negeri": "Kedah",
+      "tahun": 2021,
+      "keseluruhan_rm": 78504,
+      "pertanian_rm": 76702,
+      "perlombongan_rm": 190132,
+      "pembuatan_rm": 108111,
+      "pembinaan_rm": 24390,
+      "perkhidmatan_rm": 73008
+    },
+    {
+      "negeri": "Kedah",
+      "tahun": 2022,
+      "keseluruhan_rm": 81473,
+      "pertanian_rm": 74848,
+      "perlombongan_rm": 204572,
+      "pembuatan_rm": 110025,
+      "pembinaan_rm": 30912,
+      "perkhidmatan_rm": 76046
+    },
+    {
+      "negeri": "Kedah",
+      "tahun": 2023,
+      "keseluruhan_rm": 80890,
+      "pertanian_rm": 76756,
+      "perlombongan_rm": 213909,
+      "pembuatan_rm": 102687,
+      "pembinaan_rm": 38586,
+      "perkhidmatan_rm": 76840
+    },
+    {
+      "negeri": "Kedah",
+      "tahun": 2024,
+      "keseluruhan_rm": 83295,
+      "pertanian_rm": 84397,
+      "perlombongan_rm": 205880,
+      "pembuatan_rm": 106476,
+      "pembinaan_rm": 32492,
+      "perkhidmatan_rm": 78687
+    },
+    {
+      "negeri": "Kedah",
+      "tahun": 2025,
+      "keseluruhan_rm": 84494,
+      "pertanian_rm": 74363,
+      "perlombongan_rm": 197483,
+      "pembuatan_rm": 109189,
+      "pembinaan_rm": 31799,
+      "perkhidmatan_rm": 81433
+    },
+    {
+      "negeri": "Kelantan",
+      "tahun": 2015,
+      "keseluruhan_rm": 60072,
+      "pertanian_rm": 80685,
+      "perlombongan_rm": 106264,
+      "pembuatan_rm": 43878,
+      "pembinaan_rm": 14964,
+      "perkhidmatan_rm": 61479
+    },
+    {
+      "negeri": "Kelantan",
+      "tahun": 2016,
+      "keseluruhan_rm": 63016,
+      "pertanian_rm": 93819,
+      "perlombongan_rm": 121930,
+      "pembuatan_rm": 45985,
+      "pembinaan_rm": 18313,
+      "perkhidmatan_rm": 62824
+    },
+    {
+      "negeri": "Kelantan",
+      "tahun": 2017,
+      "keseluruhan_rm": 63347,
+      "pertanian_rm": 83421,
+      "perlombongan_rm": 133047,
+      "pembuatan_rm": 50166,
+      "pembinaan_rm": 16786,
+      "perkhidmatan_rm": 64479
+    },
+    {
+      "negeri": "Kelantan",
+      "tahun": 2018,
+      "keseluruhan_rm": 63848,
+      "pertanian_rm": 82501,
+      "perlombongan_rm": 167144,
+      "pembuatan_rm": 50041,
+      "pembinaan_rm": 10373,
+      "perkhidmatan_rm": 66020
+    },
+    {
+      "negeri": "Kelantan",
+      "tahun": 2019,
+      "keseluruhan_rm": 66633,
+      "pertanian_rm": 90423,
+      "perlombongan_rm": 192001,
+      "pembuatan_rm": 49632,
+      "pembinaan_rm": 12700,
+      "perkhidmatan_rm": 67562
+    },
+    {
+      "negeri": "Kelantan",
+      "tahun": 2020,
+      "keseluruhan_rm": 66994,
+      "pertanian_rm": 91144,
+      "perlombongan_rm": 159079,
+      "pembuatan_rm": 48322,
+      "pembinaan_rm": 14003,
+      "perkhidmatan_rm": 67830
+    },
+    {
+      "negeri": "Kelantan",
+      "tahun": 2021,
+      "keseluruhan_rm": 68524,
+      "pertanian_rm": 97463,
+      "perlombongan_rm": 159297,
+      "pembuatan_rm": 49709,
+      "pembinaan_rm": 13907,
+      "perkhidmatan_rm": 68809
+    },
+    {
+      "negeri": "Kelantan",
+      "tahun": 2022,
+      "keseluruhan_rm": 70143,
+      "pertanian_rm": 100123,
+      "perlombongan_rm": 173114,
+      "pembuatan_rm": 49210,
+      "pembinaan_rm": 14547,
+      "perkhidmatan_rm": 70916
+    },
+    {
+      "negeri": "Kelantan",
+      "tahun": 2023,
+      "keseluruhan_rm": 70289,
+      "pertanian_rm": 97734,
+      "perlombongan_rm": 185286,
+      "pembuatan_rm": 47122,
+      "pembinaan_rm": 15811,
+      "perkhidmatan_rm": 71540
+    },
+    {
+      "negeri": "Kelantan",
+      "tahun": 2024,
+      "keseluruhan_rm": 71838,
+      "pertanian_rm": 100430,
+      "perlombongan_rm": 199740,
+      "pembuatan_rm": 47597,
+      "pembinaan_rm": 18767,
+      "perkhidmatan_rm": 72765
+    },
+    {
+      "negeri": "Kelantan",
+      "tahun": 2025,
+      "keseluruhan_rm": 74239,
+      "pertanian_rm": 102735,
+      "perlombongan_rm": 192515,
+      "pembuatan_rm": 53127,
+      "pembinaan_rm": 21065,
+      "perkhidmatan_rm": 74655
+    },
+    {
+      "negeri": "Malaysia",
+      "tahun": 2015,
+      "keseluruhan_rm": 84114,
+      "pertanian_rm": 51984,
+      "perlombongan_rm": 1303562,
+      "pembuatan_rm": 110305,
+      "pembinaan_rm": 36496,
+      "perkhidmatan_rm": 79095
+    },
+    {
+      "negeri": "Malaysia",
+      "tahun": 2016,
+      "keseluruhan_rm": 86694,
+      "pertanian_rm": 52940,
+      "perlombongan_rm": 1380564,
+      "pembuatan_rm": 114548,
+      "pembinaan_rm": 39714,
+      "perkhidmatan_rm": 80645
+    },
+    {
+      "negeri": "Malaysia",
+      "tahun": 2017,
+      "keseluruhan_rm": 89964,
+      "pertanian_rm": 54102,
+      "perlombongan_rm": 1313956,
+      "pembuatan_rm": 119011,
+      "pembinaan_rm": 42422,
+      "perkhidmatan_rm": 84102
+    },
+    {
+      "negeri": "Malaysia",
+      "tahun": 2018,
+      "keseluruhan_rm": 92083,
+      "pertanian_rm": 54040,
+      "perlombongan_rm": 1367042,
+      "pembuatan_rm": 121860,
+      "pembinaan_rm": 43859,
+      "perkhidmatan_rm": 87050
+    },
+    {
+      "negeri": "Malaysia",
+      "tahun": 2019,
+      "keseluruhan_rm": 94138,
+      "pertanian_rm": 54225,
+      "perlombongan_rm": 1363562,
+      "pembuatan_rm": 123881,
+      "pembinaan_rm": 45421,
+      "perkhidmatan_rm": 89568
+    },
+    {
+      "negeri": "Malaysia",
+      "tahun": 2020,
+      "keseluruhan_rm": 89179,
+      "pertanian_rm": 53116,
+      "perlombongan_rm": 1259637,
+      "pembuatan_rm": 120550,
+      "pembinaan_rm": 38322,
+      "perkhidmatan_rm": 84480
+    },
+    {
+      "negeri": "Malaysia",
+      "tahun": 2021,
+      "keseluruhan_rm": 90968,
+      "pertanian_rm": 52756,
+      "perlombongan_rm": 1249966,
+      "pembuatan_rm": 128618,
+      "pembinaan_rm": 36696,
+      "perkhidmatan_rm": 85150
+    },
+    {
+      "negeri": "Malaysia",
+      "tahun": 2022,
+      "keseluruhan_rm": 96211,
+      "pertanian_rm": 53826,
+      "perlombongan_rm": 1277878,
+      "pembuatan_rm": 133937,
+      "pembinaan_rm": 38668,
+      "perkhidmatan_rm": 91002
+    },
+    {
+      "negeri": "Malaysia",
+      "tahun": 2023,
+      "keseluruhan_rm": 96953,
+      "pertanian_rm": 53680,
+      "perlombongan_rm": 1278721,
+      "pembuatan_rm": 131156,
+      "pembinaan_rm": 40522,
+      "perkhidmatan_rm": 92551
+    },
+    {
+      "negeri": "Malaysia",
+      "tahun": 2024,
+      "keseluruhan_rm": 100570,
+      "pertanian_rm": 55300,
+      "perlombongan_rm": 1291209,
+      "pembuatan_rm": 135351,
+      "pembinaan_rm": 47357,
+      "perkhidmatan_rm": 95784
+    },
+    {
+      "negeri": "Malaysia",
+      "tahun": 2025,
+      "keseluruhan_rm": 104556,
+      "pertanian_rm": 56573,
+      "perlombongan_rm": 1290563,
+      "pembuatan_rm": 140732,
+      "pembinaan_rm": 52753,
+      "perkhidmatan_rm": 99403
+    },
+    {
+      "negeri": "Melaka",
+      "tahun": 2015,
+      "keseluruhan_rm": 94704,
+      "pertanian_rm": 129330,
+      "perlombongan_rm": 90555,
+      "pembuatan_rm": 151028,
+      "pembinaan_rm": 35238,
+      "perkhidmatan_rm": 73598
+    },
+    {
+      "negeri": "Melaka",
+      "tahun": 2016,
+      "keseluruhan_rm": 97213,
+      "pertanian_rm": 138380,
+      "perlombongan_rm": 109333,
+      "pembuatan_rm": 155461,
+      "pembinaan_rm": 37237,
+      "perkhidmatan_rm": 74996
+    },
+    {
+      "negeri": "Melaka",
+      "tahun": 2017,
+      "keseluruhan_rm": 103494,
+      "pertanian_rm": 151378,
+      "perlombongan_rm": 108675,
+      "pembuatan_rm": 161976,
+      "pembinaan_rm": 62252,
+      "perkhidmatan_rm": 77760
+    },
+    {
+      "negeri": "Melaka",
+      "tahun": 2018,
+      "keseluruhan_rm": 104886,
+      "pertanian_rm": 150455,
+      "perlombongan_rm": 123468,
+      "pembuatan_rm": 165378,
+      "pembinaan_rm": 54185,
+      "perkhidmatan_rm": 79952
+    },
+    {
+      "negeri": "Melaka",
+      "tahun": 2019,
+      "keseluruhan_rm": 105672,
+      "pertanian_rm": 144339,
+      "perlombongan_rm": 132630,
+      "pembuatan_rm": 167813,
+      "pembinaan_rm": 49332,
+      "perkhidmatan_rm": 82383
+    },
+    {
+      "negeri": "Melaka",
+      "tahun": 2020,
+      "keseluruhan_rm": 99788,
+      "pertanian_rm": 136199,
+      "perlombongan_rm": 115757,
+      "pembuatan_rm": 161495,
+      "pembinaan_rm": 36221,
+      "perkhidmatan_rm": 78391
+    },
+    {
+      "negeri": "Melaka",
+      "tahun": 2021,
+      "keseluruhan_rm": 100704,
+      "pertanian_rm": 139715,
+      "perlombongan_rm": 103893,
+      "pembuatan_rm": 164771,
+      "pembinaan_rm": 32339,
+      "perkhidmatan_rm": 79152
+    },
+    {
+      "negeri": "Melaka",
+      "tahun": 2022,
+      "keseluruhan_rm": 106006,
+      "pertanian_rm": 141579,
+      "perlombongan_rm": 110840,
+      "pembuatan_rm": 169945,
+      "pembinaan_rm": 33929,
+      "perkhidmatan_rm": 85587
+    },
+    {
+      "negeri": "Melaka",
+      "tahun": 2023,
+      "keseluruhan_rm": 106930,
+      "pertanian_rm": 150724,
+      "perlombongan_rm": 115254,
+      "pembuatan_rm": 170382,
+      "pembinaan_rm": 36174,
+      "perkhidmatan_rm": 86362
+    },
+    {
+      "negeri": "Melaka",
+      "tahun": 2024,
+      "keseluruhan_rm": 110840,
+      "pertanian_rm": 161725,
+      "perlombongan_rm": 121250,
+      "pembuatan_rm": 174103,
+      "pembinaan_rm": 43813,
+      "perkhidmatan_rm": 89754
+    },
+    {
+      "negeri": "Melaka",
+      "tahun": 2025,
+      "keseluruhan_rm": 113134,
+      "pertanian_rm": 156059,
+      "perlombongan_rm": 120967,
+      "pembuatan_rm": 175831,
+      "pembinaan_rm": 43115,
+      "perkhidmatan_rm": 92997
+    },
+    {
+      "negeri": "Negeri Sembilan",
+      "tahun": 2015,
+      "keseluruhan_rm": 92998,
+      "pertanian_rm": 55343,
+      "perlombongan_rm": 91002,
+      "pembuatan_rm": 182388,
+      "pembinaan_rm": 24335,
+      "perkhidmatan_rm": 82095
+    },
+    {
+      "negeri": "Negeri Sembilan",
+      "tahun": 2016,
+      "keseluruhan_rm": 95858,
+      "pertanian_rm": 56760,
+      "perlombongan_rm": 112135,
+      "pembuatan_rm": 185880,
+      "pembinaan_rm": 26729,
+      "perkhidmatan_rm": 83755
+    },
+    {
+      "negeri": "Negeri Sembilan",
+      "tahun": 2017,
+      "keseluruhan_rm": 98952,
+      "pertanian_rm": 61967,
+      "perlombongan_rm": 116062,
+      "pembuatan_rm": 183424,
+      "pembinaan_rm": 31036,
+      "perkhidmatan_rm": 86696
+    },
+    {
+      "negeri": "Negeri Sembilan",
+      "tahun": 2018,
+      "keseluruhan_rm": 100363,
+      "pertanian_rm": 59273,
+      "perlombongan_rm": 126548,
+      "pembuatan_rm": 183931,
+      "pembinaan_rm": 34208,
+      "perkhidmatan_rm": 89256
+    },
+    {
+      "negeri": "Negeri Sembilan",
+      "tahun": 2019,
+      "keseluruhan_rm": 104233,
+      "pertanian_rm": 64984,
+      "perlombongan_rm": 133303,
+      "pembuatan_rm": 182894,
+      "pembinaan_rm": 34384,
+      "perkhidmatan_rm": 94508
+    },
+    {
+      "negeri": "Negeri Sembilan",
+      "tahun": 2020,
+      "keseluruhan_rm": 99563,
+      "pertanian_rm": 57903,
+      "perlombongan_rm": 114974,
+      "pembuatan_rm": 170900,
+      "pembinaan_rm": 26320,
+      "perkhidmatan_rm": 92979
+    },
+    {
+      "negeri": "Negeri Sembilan",
+      "tahun": 2021,
+      "keseluruhan_rm": 102322,
+      "pertanian_rm": 64031,
+      "perlombongan_rm": 105021,
+      "pembuatan_rm": 177832,
+      "pembinaan_rm": 25251,
+      "perkhidmatan_rm": 94203
+    },
+    {
+      "negeri": "Negeri Sembilan",
+      "tahun": 2022,
+      "keseluruhan_rm": 105843,
+      "pertanian_rm": 63997,
+      "perlombongan_rm": 114464,
+      "pembuatan_rm": 181905,
+      "pembinaan_rm": 27365,
+      "perkhidmatan_rm": 97992
+    },
+    {
+      "negeri": "Negeri Sembilan",
+      "tahun": 2023,
+      "keseluruhan_rm": 105096,
+      "pertanian_rm": 60028,
+      "perlombongan_rm": 124161,
+      "pembuatan_rm": 176374,
+      "pembinaan_rm": 25788,
+      "perkhidmatan_rm": 99627
+    },
+    {
+      "negeri": "Negeri Sembilan",
+      "tahun": 2024,
+      "keseluruhan_rm": 108180,
+      "pertanian_rm": 61245,
+      "perlombongan_rm": 118113,
+      "pembuatan_rm": 180424,
+      "pembinaan_rm": 27491,
+      "perkhidmatan_rm": 103182
+    },
+    {
+      "negeri": "Negeri Sembilan",
+      "tahun": 2025,
+      "keseluruhan_rm": 110230,
+      "pertanian_rm": 64248,
+      "perlombongan_rm": 124845,
+      "pembuatan_rm": 181201,
+      "pembinaan_rm": 27473,
+      "perkhidmatan_rm": 105020
+    },
+    {
+      "negeri": "Pahang",
+      "tahun": 2015,
+      "keseluruhan_rm": 83870,
+      "pertanian_rm": 58651,
+      "perlombongan_rm": 125143,
+      "pembuatan_rm": 199939,
+      "pembinaan_rm": 31114,
+      "perkhidmatan_rm": 91699
+    },
+    {
+      "negeri": "Pahang",
+      "tahun": 2016,
+      "keseluruhan_rm": 87015,
+      "pertanian_rm": 59340,
+      "perlombongan_rm": 104726,
+      "pembuatan_rm": 206754,
+      "pembinaan_rm": 41504,
+      "perkhidmatan_rm": 93361
+    },
+    {
+      "negeri": "Pahang",
+      "tahun": 2017,
+      "keseluruhan_rm": 92192,
+      "pertanian_rm": 63832,
+      "perlombongan_rm": 84635,
+      "pembuatan_rm": 209574,
+      "pembinaan_rm": 50170,
+      "perkhidmatan_rm": 98095
+    },
+    {
+      "negeri": "Pahang",
+      "tahun": 2018,
+      "keseluruhan_rm": 92594,
+      "pertanian_rm": 62187,
+      "perlombongan_rm": 90028,
+      "pembuatan_rm": 211510,
+      "pembinaan_rm": 38572,
+      "perkhidmatan_rm": 101426
+    },
+    {
+      "negeri": "Pahang",
+      "tahun": 2019,
+      "keseluruhan_rm": 95136,
+      "pertanian_rm": 64449,
+      "perlombongan_rm": 104242,
+      "pembuatan_rm": 217596,
+      "pembinaan_rm": 29524,
+      "perkhidmatan_rm": 104261
+    },
+    {
+      "negeri": "Pahang",
+      "tahun": 2020,
+      "keseluruhan_rm": 89565,
+      "pertanian_rm": 63711,
+      "perlombongan_rm": 85401,
+      "pembuatan_rm": 208737,
+      "pembinaan_rm": 24830,
+      "perkhidmatan_rm": 95683
+    },
+    {
+      "negeri": "Pahang",
+      "tahun": 2021,
+      "keseluruhan_rm": 89884,
+      "pertanian_rm": 63455,
+      "perlombongan_rm": 70509,
+      "pembuatan_rm": 214636,
+      "pembinaan_rm": 30243,
+      "perkhidmatan_rm": 93704
+    },
+    {
+      "negeri": "Pahang",
+      "tahun": 2022,
+      "keseluruhan_rm": 98519,
+      "pertanian_rm": 68919,
+      "perlombongan_rm": 79619,
+      "pembuatan_rm": 211447,
+      "pembinaan_rm": 31531,
+      "perkhidmatan_rm": 105548
+    },
+    {
+      "negeri": "Pahang",
+      "tahun": 2023,
+      "keseluruhan_rm": 101356,
+      "pertanian_rm": 68933,
+      "perlombongan_rm": 86987,
+      "pembuatan_rm": 206838,
+      "pembinaan_rm": 46510,
+      "perkhidmatan_rm": 108513
+    },
+    {
+      "negeri": "Pahang",
+      "tahun": 2024,
+      "keseluruhan_rm": 107189,
+      "pertanian_rm": 77847,
+      "perlombongan_rm": 86050,
+      "pembuatan_rm": 206128,
+      "pembinaan_rm": 51982,
+      "perkhidmatan_rm": 111895
+    },
+    {
+      "negeri": "Pahang",
+      "tahun": 2025,
+      "keseluruhan_rm": 109558,
+      "pertanian_rm": 78475,
+      "perlombongan_rm": 83688,
+      "pembuatan_rm": 211027,
+      "pembinaan_rm": 51254,
+      "perkhidmatan_rm": 115578
+    },
+    {
+      "negeri": "Perak",
+      "tahun": 2015,
+      "keseluruhan_rm": 73496,
+      "pertanian_rm": 69512,
+      "perlombongan_rm": 76541,
+      "pembuatan_rm": 70902,
+      "pembinaan_rm": 31556,
+      "perkhidmatan_rm": 82805
+    },
+    {
+      "negeri": "Perak",
+      "tahun": 2016,
+      "keseluruhan_rm": 76226,
+      "pertanian_rm": 72408,
+      "perlombongan_rm": 89389,
+      "pembuatan_rm": 75249,
+      "pembinaan_rm": 34275,
+      "perkhidmatan_rm": 84391
+    },
+    {
+      "negeri": "Perak",
+      "tahun": 2017,
+      "keseluruhan_rm": 78981,
+      "pertanian_rm": 76865,
+      "perlombongan_rm": 89821,
+      "pembuatan_rm": 80033,
+      "pembinaan_rm": 26583,
+      "perkhidmatan_rm": 87349
+    },
+    {
+      "negeri": "Perak",
+      "tahun": 2018,
+      "keseluruhan_rm": 81565,
+      "pertanian_rm": 78131,
+      "perlombongan_rm": 98400,
+      "pembuatan_rm": 81885,
+      "pembinaan_rm": 28152,
+      "perkhidmatan_rm": 90822
+    },
+    {
+      "negeri": "Perak",
+      "tahun": 2019,
+      "keseluruhan_rm": 83542,
+      "pertanian_rm": 78858,
+      "perlombongan_rm": 107365,
+      "pembuatan_rm": 83059,
+      "pembinaan_rm": 31514,
+      "perkhidmatan_rm": 92658
+    },
+    {
+      "negeri": "Perak",
+      "tahun": 2020,
+      "keseluruhan_rm": 80417,
+      "pertanian_rm": 70468,
+      "perlombongan_rm": 92627,
+      "pembuatan_rm": 86743,
+      "pembinaan_rm": 26648,
+      "perkhidmatan_rm": 89376
+    },
+    {
+      "negeri": "Perak",
+      "tahun": 2021,
+      "keseluruhan_rm": 82445,
+      "pertanian_rm": 72549,
+      "perlombongan_rm": 86182,
+      "pembuatan_rm": 92694,
+      "pembinaan_rm": 24843,
+      "perkhidmatan_rm": 90672
+    },
+    {
+      "negeri": "Perak",
+      "tahun": 2022,
+      "keseluruhan_rm": 84595,
+      "pertanian_rm": 73166,
+      "perlombongan_rm": 96402,
+      "pembuatan_rm": 89987,
+      "pembinaan_rm": 27346,
+      "perkhidmatan_rm": 93965
+    },
+    {
+      "negeri": "Perak",
+      "tahun": 2023,
+      "keseluruhan_rm": 85402,
+      "pertanian_rm": 77194,
+      "perlombongan_rm": 104616,
+      "pembuatan_rm": 90019,
+      "pembinaan_rm": 25976,
+      "perkhidmatan_rm": 94176
+    },
+    {
+      "negeri": "Perak",
+      "tahun": 2024,
+      "keseluruhan_rm": 88634,
+      "pertanian_rm": 80303,
+      "perlombongan_rm": 103977,
+      "pembuatan_rm": 93989,
+      "pembinaan_rm": 29046,
+      "perkhidmatan_rm": 97136
+    },
+    {
+      "negeri": "Perak",
+      "tahun": 2025,
+      "keseluruhan_rm": 92421,
+      "pertanian_rm": 77477,
+      "perlombongan_rm": 110909,
+      "pembuatan_rm": 108583,
+      "pembinaan_rm": 31224,
+      "perkhidmatan_rm": 99442
+    },
+    {
+      "negeri": "Perlis",
+      "tahun": 2015,
+      "keseluruhan_rm": 88278,
+      "pertanian_rm": 218063,
+      "perlombongan_rm": 133679,
+      "pembuatan_rm": 67829,
+      "pembinaan_rm": 24881,
+      "perkhidmatan_rm": 84191
+    },
+    {
+      "negeri": "Perlis",
+      "tahun": 2016,
+      "keseluruhan_rm": 89266,
+      "pertanian_rm": 224440,
+      "perlombongan_rm": 123341,
+      "pembuatan_rm": 67789,
+      "pembinaan_rm": 28020,
+      "perkhidmatan_rm": 83949
+    },
+    {
+      "negeri": "Perlis",
+      "tahun": 2017,
+      "keseluruhan_rm": 90963,
+      "pertanian_rm": 272267,
+      "perlombongan_rm": 125986,
+      "pembuatan_rm": 70369,
+      "pembinaan_rm": 17135,
+      "perkhidmatan_rm": 84261
+    },
+    {
+      "negeri": "Perlis",
+      "tahun": 2018,
+      "keseluruhan_rm": 89655,
+      "pertanian_rm": 214676,
+      "perlombongan_rm": 141523,
+      "pembuatan_rm": 72214,
+      "pembinaan_rm": 21932,
+      "perkhidmatan_rm": 83680
+    },
+    {
+      "negeri": "Perlis",
+      "tahun": 2019,
+      "keseluruhan_rm": 92369,
+      "pertanian_rm": 292647,
+      "perlombongan_rm": 144659,
+      "pembuatan_rm": 71674,
+      "pembinaan_rm": 25872,
+      "perkhidmatan_rm": 83498
+    },
+    {
+      "negeri": "Perlis",
+      "tahun": 2020,
+      "keseluruhan_rm": 83577,
+      "pertanian_rm": 169061,
+      "perlombongan_rm": 133012,
+      "pembuatan_rm": 69644,
+      "pembinaan_rm": 25045,
+      "perkhidmatan_rm": 80372
+    },
+    {
+      "negeri": "Perlis",
+      "tahun": 2021,
+      "keseluruhan_rm": 82617,
+      "pertanian_rm": 142113,
+      "perlombongan_rm": 123687,
+      "pembuatan_rm": 74930,
+      "pembinaan_rm": 25791,
+      "perkhidmatan_rm": 80013
+    },
+    {
+      "negeri": "Perlis",
+      "tahun": 2022,
+      "keseluruhan_rm": 85935,
+      "pertanian_rm": 194283,
+      "perlombongan_rm": 133728,
+      "pembuatan_rm": 74114,
+      "pembinaan_rm": 26866,
+      "perkhidmatan_rm": 80135
+    },
+    {
+      "negeri": "Perlis",
+      "tahun": 2023,
+      "keseluruhan_rm": 85450,
+      "pertanian_rm": 219874,
+      "perlombongan_rm": 139991,
+      "pembuatan_rm": 74101,
+      "pembinaan_rm": 28604,
+      "perkhidmatan_rm": 78233
+    },
+    {
+      "negeri": "Perlis",
+      "tahun": 2024,
+      "keseluruhan_rm": 85501,
+      "pertanian_rm": 176563,
+      "perlombongan_rm": 144077,
+      "pembuatan_rm": 76120,
+      "pembinaan_rm": 35189,
+      "perkhidmatan_rm": 78685
+    },
+    {
+      "negeri": "Perlis",
+      "tahun": 2025,
+      "keseluruhan_rm": 86483,
+      "pertanian_rm": 206271,
+      "perlombongan_rm": 146393,
+      "pembuatan_rm": 82021,
+      "pembinaan_rm": 30396,
+      "perkhidmatan_rm": 79054
+    },
+    {
+      "negeri": "Pulau Pinang",
+      "tahun": 2015,
+      "keseluruhan_rm": 87488,
+      "pertanian_rm": 128777,
+      "perlombongan_rm": 83431,
+      "pembuatan_rm": 110411,
+      "pembinaan_rm": 34026,
+      "perkhidmatan_rm": 79171
+    },
+    {
+      "negeri": "Pulau Pinang",
+      "tahun": 2016,
+      "keseluruhan_rm": 90305,
+      "pertanian_rm": 124097,
+      "perlombongan_rm": 90394,
+      "pembuatan_rm": 116448,
+      "pembinaan_rm": 35796,
+      "perkhidmatan_rm": 80955
+    },
+    {
+      "negeri": "Pulau Pinang",
+      "tahun": 2017,
+      "keseluruhan_rm": 93110,
+      "pertanian_rm": 116536,
+      "perlombongan_rm": 87421,
+      "pembuatan_rm": 119493,
+      "pembinaan_rm": 32442,
+      "perkhidmatan_rm": 84107
+    },
+    {
+      "negeri": "Pulau Pinang",
+      "tahun": 2018,
+      "keseluruhan_rm": 94507,
+      "pertanian_rm": 99689,
+      "perlombongan_rm": 97273,
+      "pembuatan_rm": 121846,
+      "pembinaan_rm": 30166,
+      "perkhidmatan_rm": 86476
+    },
+    {
+      "negeri": "Pulau Pinang",
+      "tahun": 2019,
+      "keseluruhan_rm": 95581,
+      "pertanian_rm": 100235,
+      "perlombongan_rm": 103190,
+      "pembuatan_rm": 121617,
+      "pembinaan_rm": 31086,
+      "perkhidmatan_rm": 88484
+    },
+    {
+      "negeri": "Pulau Pinang",
+      "tahun": 2020,
+      "keseluruhan_rm": 91716,
+      "pertanian_rm": 89071,
+      "perlombongan_rm": 82695,
+      "pembuatan_rm": 119138,
+      "pembinaan_rm": 27084,
+      "perkhidmatan_rm": 82986
+    },
+    {
+      "negeri": "Pulau Pinang",
+      "tahun": 2021,
+      "keseluruhan_rm": 95722,
+      "pertanian_rm": 79213,
+      "perlombongan_rm": 73400,
+      "pembuatan_rm": 129788,
+      "pembinaan_rm": 29445,
+      "perkhidmatan_rm": 83691
+    },
+    {
+      "negeri": "Pulau Pinang",
+      "tahun": 2022,
+      "keseluruhan_rm": 104450,
+      "pertanian_rm": 85554,
+      "perlombongan_rm": 77634,
+      "pembuatan_rm": 144039,
+      "pembinaan_rm": 31914,
+      "perkhidmatan_rm": 89490
+    },
+    {
+      "negeri": "Pulau Pinang",
+      "tahun": 2023,
+      "keseluruhan_rm": 103643,
+      "pertanian_rm": 81783,
+      "perlombongan_rm": 79966,
+      "pembuatan_rm": 136672,
+      "pembinaan_rm": 38135,
+      "perkhidmatan_rm": 91712
+    },
+    {
+      "negeri": "Pulau Pinang",
+      "tahun": 2024,
+      "keseluruhan_rm": 106852,
+      "pertanian_rm": 86262,
+      "perlombongan_rm": 82469,
+      "pembuatan_rm": 139707,
+      "pembinaan_rm": 42019,
+      "perkhidmatan_rm": 94646
+    },
+    {
+      "negeri": "Pulau Pinang",
+      "tahun": 2025,
+      "keseluruhan_rm": 112219,
+      "pertanian_rm": 82562,
+      "perlombongan_rm": 80371,
+      "pembuatan_rm": 151383,
+      "pembinaan_rm": 46078,
+      "perkhidmatan_rm": 96424
+    },
+    {
+      "negeri": "Sabah",
+      "tahun": 2015,
+      "keseluruhan_rm": 58651,
+      "pertanian_rm": 23732,
+      "perlombongan_rm": 3824520,
+      "pembuatan_rm": 79964,
+      "pembinaan_rm": 27068,
+      "perkhidmatan_rm": 69025
+    },
+    {
+      "negeri": "Sabah",
+      "tahun": 2016,
+      "keseluruhan_rm": 62029,
+      "pertanian_rm": 22284,
+      "perlombongan_rm": 4424802,
+      "pembuatan_rm": 75625,
+      "pembinaan_rm": 26867,
+      "perkhidmatan_rm": 69609
+    },
+    {
+      "negeri": "Sabah",
+      "tahun": 2017,
+      "keseluruhan_rm": 65880,
+      "pertanian_rm": 22759,
+      "perlombongan_rm": 4768084,
+      "pembuatan_rm": 81732,
+      "pembinaan_rm": 25913,
+      "perkhidmatan_rm": 72444
+    },
+    {
+      "negeri": "Sabah",
+      "tahun": 2018,
+      "keseluruhan_rm": 66317,
+      "pertanian_rm": 23234,
+      "perlombongan_rm": 4882716,
+      "pembuatan_rm": 82486,
+      "pembinaan_rm": 31324,
+      "perkhidmatan_rm": 73474
+    },
+    {
+      "negeri": "Sabah",
+      "tahun": 2019,
+      "keseluruhan_rm": 65170,
+      "pertanian_rm": 22608,
+      "perlombongan_rm": 4796912,
+      "pembuatan_rm": 80043,
+      "pembinaan_rm": 33091,
+      "perkhidmatan_rm": 74665
+    },
+    {
+      "negeri": "Sabah",
+      "tahun": 2020,
+      "keseluruhan_rm": 63336,
+      "pertanian_rm": 23090,
+      "perlombongan_rm": 4294723,
+      "pembuatan_rm": 78380,
+      "pembinaan_rm": 28020,
+      "perkhidmatan_rm": 71118
+    },
+    {
+      "negeri": "Sabah",
+      "tahun": 2021,
+      "keseluruhan_rm": 63431,
+      "pertanian_rm": 22272,
+      "perlombongan_rm": 4286748,
+      "pembuatan_rm": 75421,
+      "pembinaan_rm": 30189,
+      "perkhidmatan_rm": 71652
+    },
+    {
+      "negeri": "Sabah",
+      "tahun": 2022,
+      "keseluruhan_rm": 64106,
+      "pertanian_rm": 21749,
+      "perlombongan_rm": 4381405,
+      "pembuatan_rm": 76388,
+      "pembinaan_rm": 31381,
+      "perkhidmatan_rm": 74593
+    },
+    {
+      "negeri": "Sabah",
+      "tahun": 2023,
+      "keseluruhan_rm": 63232,
+      "pertanian_rm": 21460,
+      "perlombongan_rm": 4247765,
+      "pembuatan_rm": 77103,
+      "pembinaan_rm": 29859,
+      "perkhidmatan_rm": 75329
+    },
+    {
+      "negeri": "Sabah",
+      "tahun": 2024,
+      "keseluruhan_rm": 62809,
+      "pertanian_rm": 20300,
+      "perlombongan_rm": 4112808,
+      "pembuatan_rm": 73687,
+      "pembinaan_rm": 36829,
+      "perkhidmatan_rm": 77347
+    },
+    {
+      "negeri": "Sabah",
+      "tahun": 2025,
+      "keseluruhan_rm": 65967,
+      "pertanian_rm": 21134,
+      "perlombongan_rm": 4207082,
+      "pembuatan_rm": 73641,
+      "pembinaan_rm": 46994,
+      "perkhidmatan_rm": 78886
+    },
+    {
+      "negeri": "Sarawak",
+      "tahun": 2015,
+      "keseluruhan_rm": 119388,
+      "pertanian_rm": 57727,
+      "perlombongan_rm": 2641324,
+      "pembuatan_rm": 283085,
+      "pembinaan_rm": 34171,
+      "perkhidmatan_rm": 78808
+    },
+    {
+      "negeri": "Sarawak",
+      "tahun": 2016,
+      "keseluruhan_rm": 121187,
+      "pertanian_rm": 58006,
+      "perlombongan_rm": 2655350,
+      "pembuatan_rm": 297719,
+      "pembinaan_rm": 31978,
+      "perkhidmatan_rm": 81421
+    },
+    {
+      "negeri": "Sarawak",
+      "tahun": 2017,
+      "keseluruhan_rm": 124055,
+      "pertanian_rm": 56757,
+      "perlombongan_rm": 2602110,
+      "pembuatan_rm": 302683,
+      "pembinaan_rm": 37558,
+      "perkhidmatan_rm": 85043
+    },
+    {
+      "negeri": "Sarawak",
+      "tahun": 2018,
+      "keseluruhan_rm": 125498,
+      "pertanian_rm": 58451,
+      "perlombongan_rm": 2729397,
+      "pembuatan_rm": 300486,
+      "pembinaan_rm": 37550,
+      "perkhidmatan_rm": 87529
+    },
+    {
+      "negeri": "Sarawak",
+      "tahun": 2019,
+      "keseluruhan_rm": 125860,
+      "pertanian_rm": 55996,
+      "perlombongan_rm": 2820342,
+      "pembuatan_rm": 306817,
+      "pembinaan_rm": 38033,
+      "perkhidmatan_rm": 89821
+    },
+    {
+      "negeri": "Sarawak",
+      "tahun": 2020,
+      "keseluruhan_rm": 120649,
+      "pertanian_rm": 52188,
+      "perlombongan_rm": 2692421,
+      "pembuatan_rm": 293897,
+      "pembinaan_rm": 37079,
+      "perkhidmatan_rm": 85933
+    },
+    {
+      "negeri": "Sarawak",
+      "tahun": 2021,
+      "keseluruhan_rm": 122268,
+      "pertanian_rm": 48601,
+      "perlombongan_rm": 2605328,
+      "pembuatan_rm": 321352,
+      "pembinaan_rm": 40894,
+      "perkhidmatan_rm": 87184
+    },
+    {
+      "negeri": "Sarawak",
+      "tahun": 2022,
+      "keseluruhan_rm": 127628,
+      "pertanian_rm": 49126,
+      "perlombongan_rm": 2767073,
+      "pembuatan_rm": 329638,
+      "pembinaan_rm": 42787,
+      "perkhidmatan_rm": 91969
+    },
+    {
+      "negeri": "Sarawak",
+      "tahun": 2023,
+      "keseluruhan_rm": 126174,
+      "pertanian_rm": 49365,
+      "perlombongan_rm": 2788993,
+      "pembuatan_rm": 309976,
+      "pembinaan_rm": 45111,
+      "perkhidmatan_rm": 93922
+    },
+    {
+      "negeri": "Sarawak",
+      "tahun": 2024,
+      "keseluruhan_rm": 130910,
+      "pertanian_rm": 51320,
+      "perlombongan_rm": 2879473,
+      "pembuatan_rm": 316311,
+      "pembinaan_rm": 50137,
+      "perkhidmatan_rm": 96981
+    },
+    {
+      "negeri": "Sarawak",
+      "tahun": 2025,
+      "keseluruhan_rm": 134942,
+      "pertanian_rm": 54449,
+      "perlombongan_rm": 2932786,
+      "pembuatan_rm": 319886,
+      "pembinaan_rm": 54319,
+      "perkhidmatan_rm": 100684
+    },
+    {
+      "negeri": "Selangor",
+      "tahun": 2015,
+      "keseluruhan_rm": 80128,
+      "pertanian_rm": 42634,
+      "perlombongan_rm": 33579,
+      "pembuatan_rm": 105944,
+      "pembinaan_rm": 44417,
+      "perkhidmatan_rm": 76047
+    },
+    {
+      "negeri": "Selangor",
+      "tahun": 2016,
+      "keseluruhan_rm": 82039,
+      "pertanian_rm": 44033,
+      "perlombongan_rm": 44862,
+      "pembuatan_rm": 109042,
+      "pembinaan_rm": 43792,
+      "perkhidmatan_rm": 77606
+    },
+    {
+      "negeri": "Selangor",
+      "tahun": 2017,
+      "keseluruhan_rm": 86004,
+      "pertanian_rm": 45771,
+      "perlombongan_rm": 45733,
+      "pembuatan_rm": 114883,
+      "pembinaan_rm": 47419,
+      "perkhidmatan_rm": 81096
+    },
+    {
+      "negeri": "Selangor",
+      "tahun": 2018,
+      "keseluruhan_rm": 89267,
+      "pertanian_rm": 45752,
+      "perlombongan_rm": 51848,
+      "pembuatan_rm": 119855,
+      "pembinaan_rm": 49651,
+      "perkhidmatan_rm": 84469
+    },
+    {
+      "negeri": "Selangor",
+      "tahun": 2019,
+      "keseluruhan_rm": 93167,
+      "pertanian_rm": 49364,
+      "perlombongan_rm": 60658,
+      "pembuatan_rm": 124107,
+      "pembinaan_rm": 56670,
+      "perkhidmatan_rm": 87280
+    },
+    {
+      "negeri": "Selangor",
+      "tahun": 2020,
+      "keseluruhan_rm": 87544,
+      "pertanian_rm": 43924,
+      "perlombongan_rm": 54573,
+      "pembuatan_rm": 123134,
+      "pembinaan_rm": 52950,
+      "perkhidmatan_rm": 80477
+    },
+    {
+      "negeri": "Selangor",
+      "tahun": 2021,
+      "keseluruhan_rm": 90684,
+      "pertanian_rm": 46556,
+      "perlombongan_rm": 50312,
+      "pembuatan_rm": 135156,
+      "pembinaan_rm": 49890,
+      "perkhidmatan_rm": 81235
+    },
+    {
+      "negeri": "Selangor",
+      "tahun": 2022,
+      "keseluruhan_rm": 98279,
+      "pertanian_rm": 52399,
+      "perlombongan_rm": 55940,
+      "pembuatan_rm": 142265,
+      "pembinaan_rm": 51803,
+      "perkhidmatan_rm": 88538
+    },
+    {
+      "negeri": "Selangor",
+      "tahun": 2023,
+      "keseluruhan_rm": 100233,
+      "pertanian_rm": 45376,
+      "perlombongan_rm": 58197,
+      "pembuatan_rm": 141168,
+      "pembinaan_rm": 55774,
+      "perkhidmatan_rm": 90732
+    },
+    {
+      "negeri": "Selangor",
+      "tahun": 2024,
+      "keseluruhan_rm": 104510,
+      "pertanian_rm": 42743,
+      "perlombongan_rm": 65549,
+      "pembuatan_rm": 147997,
+      "pembinaan_rm": 62547,
+      "perkhidmatan_rm": 94529
+    },
+    {
+      "negeri": "Selangor",
+      "tahun": 2025,
+      "keseluruhan_rm": 110015,
+      "pertanian_rm": 47696,
+      "perlombongan_rm": 69570,
+      "pembuatan_rm": 153572,
+      "pembinaan_rm": 74331,
+      "perkhidmatan_rm": 98341
+    },
+    {
+      "negeri": "Terengganu",
+      "tahun": 2015,
+      "keseluruhan_rm": 98382,
+      "pertanian_rm": 39931,
+      "perlombongan_rm": 88918,
+      "pembuatan_rm": 390952,
+      "pembinaan_rm": 19777,
+      "perkhidmatan_rm": 93420
+    },
+    {
+      "negeri": "Terengganu",
+      "tahun": 2016,
+      "keseluruhan_rm": 100437,
+      "pertanian_rm": 40084,
+      "perlombongan_rm": 97028,
+      "pembuatan_rm": 422244,
+      "pembinaan_rm": 20886,
+      "perkhidmatan_rm": 90709
+    },
+    {
+      "negeri": "Terengganu",
+      "tahun": 2017,
+      "keseluruhan_rm": 104188,
+      "pertanian_rm": 42602,
+      "perlombongan_rm": 96632,
+      "pembuatan_rm": 428953,
+      "pembinaan_rm": 29292,
+      "perkhidmatan_rm": 92511
+    },
+    {
+      "negeri": "Terengganu",
+      "tahun": 2018,
+      "keseluruhan_rm": 103937,
+      "pertanian_rm": 40591,
+      "perlombongan_rm": 104534,
+      "pembuatan_rm": 439028,
+      "pembinaan_rm": 26064,
+      "perkhidmatan_rm": 92732
+    },
+    {
+      "negeri": "Terengganu",
+      "tahun": 2019,
+      "keseluruhan_rm": 104273,
+      "pertanian_rm": 41831,
+      "perlombongan_rm": 111200,
+      "pembuatan_rm": 427402,
+      "pembinaan_rm": 26405,
+      "perkhidmatan_rm": 94157
+    },
+    {
+      "negeri": "Terengganu",
+      "tahun": 2020,
+      "keseluruhan_rm": 98467,
+      "pertanian_rm": 38438,
+      "perlombongan_rm": 96369,
+      "pembuatan_rm": 386168,
+      "pembinaan_rm": 25874,
+      "perkhidmatan_rm": 91818
+    },
+    {
+      "negeri": "Terengganu",
+      "tahun": 2021,
+      "keseluruhan_rm": 101249,
+      "pertanian_rm": 37639,
+      "perlombongan_rm": 92708,
+      "pembuatan_rm": 408506,
+      "pembinaan_rm": 25800,
+      "perkhidmatan_rm": 91761
+    },
+    {
+      "negeri": "Terengganu",
+      "tahun": 2022,
+      "keseluruhan_rm": 104590,
+      "pertanian_rm": 36624,
+      "perlombongan_rm": 98497,
+      "pembuatan_rm": 426584,
+      "pembinaan_rm": 27057,
+      "perkhidmatan_rm": 93072
+    },
+    {
+      "negeri": "Terengganu",
+      "tahun": 2023,
+      "keseluruhan_rm": 104350,
+      "pertanian_rm": 38616,
+      "perlombongan_rm": 100426,
+      "pembuatan_rm": 413107,
+      "pembinaan_rm": 27895,
+      "perkhidmatan_rm": 92637
+    },
+    {
+      "negeri": "Terengganu",
+      "tahun": 2024,
+      "keseluruhan_rm": 108135,
+      "pertanian_rm": 40945,
+      "perlombongan_rm": 111523,
+      "pembuatan_rm": 434612,
+      "pembinaan_rm": 33119,
+      "perkhidmatan_rm": 93995
+    },
+    {
+      "negeri": "Terengganu",
+      "tahun": 2025,
+      "keseluruhan_rm": 108193,
+      "pertanian_rm": 41389,
+      "perlombongan_rm": 105859,
+      "pembuatan_rm": 429107,
+      "pembinaan_rm": 31416,
+      "perkhidmatan_rm": 95772
+    },
+    {
+      "negeri": "W.P. Kuala Lumpur",
+      "tahun": 2015,
+      "keseluruhan_rm": 80350,
+      "pertanian_rm": 30072,
+      "perlombongan_rm": 11705,
+      "pembuatan_rm": 54362,
+      "pembinaan_rm": 54948,
+      "perkhidmatan_rm": 84011
+    },
+    {
+      "negeri": "W.P. Kuala Lumpur",
+      "tahun": 2016,
+      "keseluruhan_rm": 82915,
+      "pertanian_rm": 30134,
+      "perlombongan_rm": 12352,
+      "pembuatan_rm": 55276,
+      "pembinaan_rm": 60762,
+      "perkhidmatan_rm": 86235
+    },
+    {
+      "negeri": "W.P. Kuala Lumpur",
+      "tahun": 2017,
+      "keseluruhan_rm": 87861,
+      "pertanian_rm": 30127,
+      "perlombongan_rm": 12431,
+      "pembuatan_rm": 55593,
+      "pembinaan_rm": 66949,
+      "perkhidmatan_rm": 90823
+    },
+    {
+      "negeri": "W.P. Kuala Lumpur",
+      "tahun": 2018,
+      "keseluruhan_rm": 91534,
+      "pertanian_rm": 30294,
+      "perlombongan_rm": 13263,
+      "pembuatan_rm": 55611,
+      "pembinaan_rm": 68770,
+      "perkhidmatan_rm": 94974
+    },
+    {
+      "negeri": "W.P. Kuala Lumpur",
+      "tahun": 2019,
+      "keseluruhan_rm": 95069,
+      "pertanian_rm": 30281,
+      "perlombongan_rm": 13678,
+      "pembuatan_rm": 56076,
+      "pembinaan_rm": 73792,
+      "perkhidmatan_rm": 98319
+    },
+    {
+      "negeri": "W.P. Kuala Lumpur",
+      "tahun": 2020,
+      "keseluruhan_rm": 87986,
+      "pertanian_rm": 30287,
+      "perlombongan_rm": 12837,
+      "pembuatan_rm": 55311,
+      "pembinaan_rm": 55787,
+      "perkhidmatan_rm": 91954
+    },
+    {
+      "negeri": "W.P. Kuala Lumpur",
+      "tahun": 2021,
+      "keseluruhan_rm": 87889,
+      "pertanian_rm": 30296,
+      "perlombongan_rm": 12407,
+      "pembuatan_rm": 56093,
+      "pembinaan_rm": 48984,
+      "perkhidmatan_rm": 92561
+    },
+    {
+      "negeri": "W.P. Kuala Lumpur",
+      "tahun": 2022,
+      "keseluruhan_rm": 93090,
+      "pertanian_rm": 29715,
+      "perlombongan_rm": 13074,
+      "pembuatan_rm": 57085,
+      "pembinaan_rm": 48393,
+      "perkhidmatan_rm": 99514
+    },
+    {
+      "negeri": "W.P. Kuala Lumpur",
+      "tahun": 2023,
+      "keseluruhan_rm": 93767,
+      "pertanian_rm": 29703,
+      "perlombongan_rm": 13544,
+      "pembuatan_rm": 57865,
+      "pembinaan_rm": 42949,
+      "perkhidmatan_rm": 101220
+    },
+    {
+      "negeri": "W.P. Kuala Lumpur",
+      "tahun": 2024,
+      "keseluruhan_rm": 98004,
+      "pertanian_rm": 29749,
+      "perlombongan_rm": 14033,
+      "pembuatan_rm": 59482,
+      "pembinaan_rm": 51098,
+      "perkhidmatan_rm": 105139
+    },
+    {
+      "negeri": "W.P. Kuala Lumpur",
+      "tahun": 2025,
+      "keseluruhan_rm": 101610,
+      "pertanian_rm": 29416,
+      "perlombongan_rm": 14344,
+      "pembuatan_rm": 61229,
+      "pembinaan_rm": 51689,
+      "perkhidmatan_rm": 109344
+    },
+    {
+      "negeri": "W.P. Labuan",
+      "tahun": 2015,
+      "keseluruhan_rm": 171926,
+      "pertanian_rm": 157362,
+      "perlombongan_rm": "",
+      "pembuatan_rm": 372360,
+      "pembinaan_rm": 42197,
+      "perkhidmatan_rm": 163353
+    },
+    {
+      "negeri": "W.P. Labuan",
+      "tahun": 2016,
+      "keseluruhan_rm": 178507,
+      "pertanian_rm": 140159,
+      "perlombongan_rm": "",
+      "pembuatan_rm": 404144,
+      "pembinaan_rm": 35692,
+      "perkhidmatan_rm": 169275
+    },
+    {
+      "negeri": "W.P. Labuan",
+      "tahun": 2017,
+      "keseluruhan_rm": 187150,
+      "pertanian_rm": 271072,
+      "perlombongan_rm": "",
+      "pembuatan_rm": 411960,
+      "pembinaan_rm": 38283,
+      "perkhidmatan_rm": 174698
+    },
+    {
+      "negeri": "W.P. Labuan",
+      "tahun": 2018,
+      "keseluruhan_rm": 192993,
+      "pertanian_rm": 200796,
+      "perlombongan_rm": "",
+      "pembuatan_rm": 434397,
+      "pembinaan_rm": 44415,
+      "perkhidmatan_rm": 181128
+    },
+    {
+      "negeri": "W.P. Labuan",
+      "tahun": 2019,
+      "keseluruhan_rm": 199183,
+      "pertanian_rm": 217217,
+      "perlombongan_rm": "",
+      "pembuatan_rm": 445539,
+      "pembinaan_rm": 52846,
+      "perkhidmatan_rm": 189021
+    },
+    {
+      "negeri": "W.P. Labuan",
+      "tahun": 2020,
+      "keseluruhan_rm": 198720,
+      "pertanian_rm": 215202,
+      "perlombongan_rm": "",
+      "pembuatan_rm": 448868,
+      "pembinaan_rm": 47986,
+      "perkhidmatan_rm": 188573
+    },
+    {
+      "negeri": "W.P. Labuan",
+      "tahun": 2021,
+      "keseluruhan_rm": 197676,
+      "pertanian_rm": 271044,
+      "perlombongan_rm": "",
+      "pembuatan_rm": 427390,
+      "pembinaan_rm": 44544,
+      "perkhidmatan_rm": 188081
+    },
+    {
+      "negeri": "W.P. Labuan",
+      "tahun": 2022,
+      "keseluruhan_rm": 198069,
+      "pertanian_rm": 207919,
+      "perlombongan_rm": "",
+      "pembuatan_rm": 412249,
+      "pembinaan_rm": 47684,
+      "perkhidmatan_rm": 189394
+    },
+    {
+      "negeri": "W.P. Labuan",
+      "tahun": 2023,
+      "keseluruhan_rm": 195804,
+      "pertanian_rm": 235959,
+      "perlombongan_rm": "",
+      "pembuatan_rm": 408047,
+      "pembinaan_rm": 48054,
+      "perkhidmatan_rm": 186329
+    },
+    {
+      "negeri": "W.P. Labuan",
+      "tahun": 2024,
+      "keseluruhan_rm": 202106,
+      "pertanian_rm": 230358,
+      "perlombongan_rm": "",
+      "pembuatan_rm": 419476,
+      "pembinaan_rm": 45953,
+      "perkhidmatan_rm": 194343
+    },
+    {
+      "negeri": "W.P. Labuan",
+      "tahun": 2025,
+      "keseluruhan_rm": 202742,
+      "pertanian_rm": 234383,
+      "perlombongan_rm": "",
+      "pembuatan_rm": 419860,
+      "pembinaan_rm": 46746,
+      "perkhidmatan_rm": 195143
+    },
+    {
+      "negeri": "W.P. Putrajaya",
+      "tahun": 2015,
+      "keseluruhan_rm": 245685,
+      "pertanian_rm": 8537,
+      "perlombongan_rm": "",
+      "pembuatan_rm": 8828,
+      "pembinaan_rm": 47436,
+      "perkhidmatan_rm": 386563
+    },
+    {
+      "negeri": "W.P. Putrajaya",
+      "tahun": 2016,
+      "keseluruhan_rm": 252891,
+      "pertanian_rm": 7938,
+      "perlombongan_rm": "",
+      "pembuatan_rm": 9139,
+      "pembinaan_rm": 58400,
+      "perkhidmatan_rm": 376640
+    },
+    {
+      "negeri": "W.P. Putrajaya",
+      "tahun": 2017,
+      "keseluruhan_rm": 262286,
+      "pertanian_rm": 9205,
+      "perlombongan_rm": "",
+      "pembuatan_rm": 15295,
+      "pembinaan_rm": 66628,
+      "perkhidmatan_rm": 377334
+    },
+    {
+      "negeri": "W.P. Putrajaya",
+      "tahun": 2018,
+      "keseluruhan_rm": 280903,
+      "pertanian_rm": 8203,
+      "perlombongan_rm": "",
+      "pembuatan_rm": 19015,
+      "pembinaan_rm": 81088,
+      "perkhidmatan_rm": 388238
+    },
+    {
+      "negeri": "W.P. Putrajaya",
+      "tahun": 2019,
+      "keseluruhan_rm": 287170,
+      "pertanian_rm": 8450,
+      "perlombongan_rm": "",
+      "pembuatan_rm": 19265,
+      "pembinaan_rm": 92504,
+      "perkhidmatan_rm": 377990
+    },
+    {
+      "negeri": "W.P. Putrajaya",
+      "tahun": 2020,
+      "keseluruhan_rm": 275700,
+      "pertanian_rm": 8981,
+      "perlombongan_rm": "",
+      "pembuatan_rm": 17050,
+      "pembinaan_rm": 52347,
+      "perkhidmatan_rm": 364368
+    },
+    {
+      "negeri": "W.P. Putrajaya",
+      "tahun": 2021,
+      "keseluruhan_rm": 288918,
+      "pertanian_rm": 8277,
+      "perlombongan_rm": "",
+      "pembuatan_rm": 18727,
+      "pembinaan_rm": 54051,
+      "perkhidmatan_rm": 375507
+    },
+    {
+      "negeri": "W.P. Putrajaya",
+      "tahun": 2022,
+      "keseluruhan_rm": 304674,
+      "pertanian_rm": 10192,
+      "perlombongan_rm": "",
+      "pembuatan_rm": 22892,
+      "pembinaan_rm": 59842,
+      "perkhidmatan_rm": 381594
+    },
+    {
+      "negeri": "W.P. Putrajaya",
+      "tahun": 2023,
+      "keseluruhan_rm": 312968,
+      "pertanian_rm": 11121,
+      "perlombongan_rm": "",
+      "pembuatan_rm": 25546,
+      "pembinaan_rm": 48332,
+      "perkhidmatan_rm": 390205
+    },
+    {
+      "negeri": "W.P. Putrajaya",
+      "tahun": 2024,
+      "keseluruhan_rm": 326335,
+      "pertanian_rm": 11259,
+      "perlombongan_rm": "",
+      "pembuatan_rm": 28290,
+      "pembinaan_rm": 57716,
+      "perkhidmatan_rm": 395736
+    },
+    {
+      "negeri": "W.P. Putrajaya",
+      "tahun": 2025,
+      "keseluruhan_rm": 337569,
+      "pertanian_rm": 8546,
+      "perlombongan_rm": "",
+      "pembuatan_rm": 30021,
+      "pembinaan_rm": 62322,
+      "perkhidmatan_rm": 401942
+    }
+  ],
+  "meta": {
+    "title": "Produktiviti Buruh (Nilai Ditambah per Pekerja) mengikut Negeri dan Sektor (2015–2025) - Muat turun percuma",
+    "description": "Nilai ditambah per orang bekerja (RM, harga malar 2015) bagi setiap negeri di Malaysia, keseluruhan dan mengikut sektor ekonomi (pertanian, perlombongan dan pengkuarian, pembuatan, pembinaan, perkhidmatan), daripada Jabatan Perangkaan Malaysia (OpenDOSM). Mengandungi 187 rekod. Muat turun dalam format Excel, CSV, PDF.",
+    "seo_title": "Produktiviti Buruh (Nilai Ditambah per Pekerja) mengikut Negeri dan Sektor (2015–2025) | ListBase",
+    "seo_description": "Muat turun Produktiviti Buruh (Nilai Ditambah per Pekerja) mengikut Negeri dan Sektor (2015–2025) — 187 rekod. Tersedia dalam format Excel, CSV, PDF.",
+    "key_takeaways": [
+      "Mengandungi 187 rekod / 8 medan",
+      "Muat turun percuma dalam format Excel, CSV dan PDF",
+      "Sumber data: https://open.dosm.gov.my/ms-MY/data-catalogue/productivity_state"
+    ]
+  }
+}
