@@ -1,8 +1,8 @@
 {
   "lang": "ms",
-  "generated": "2026-12-01T02:15:23.548Z",
-  "total_datasets": 759,
-  "total_records": 566241,
+  "generated": "2026-12-01T02:15:32.985Z",
+  "total_datasets": 760,
+  "total_records": 567029,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "society",
@@ -19093,6 +19093,36 @@
         "xlsx": {
           "name": "ms-kupu-kupu_MS.xlsx",
           "size": 33051
+        }
+      }
+    },
+    {
+      "id": "ms-produk-teknologi-tempatan-mysti",
+      "name": "Produk dan Perkhidmatan Teknologi Tempatan MySTI (2023–2026)",
+      "category": "science",
+      "record_count": 788,
+      "columns": [
+        "tahun",
+        "nama_produk",
+        "syarikat",
+        "negeri",
+        "jenis",
+        "kategori",
+        "sektor",
+        "teknologi",
+        "harta_intelek"
+      ],
+      "source": "https://data.gov.my/data-catalogue/mysti",
+      "updated": "2026-12",
+      "size": 290337,
+      "files": {
+        "csv": {
+          "name": "ms-produk-teknologi-tempatan-mysti_MS.csv",
+          "size": 146240
+        },
+        "xlsx": {
+          "name": "ms-produk-teknologi-tempatan-mysti_MS.xlsx",
+          "size": 48398
         }
       }
     },
