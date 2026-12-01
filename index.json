@@ -1,12 +1,12 @@
 {
   "lang": "ms",
-  "generated": "2026-12-01T02:15:32.985Z",
-  "total_datasets": 760,
-  "total_records": 567029,
+  "generated": "2026-12-01T02:15:42.028Z",
+  "total_datasets": 761,
+  "total_records": 567365,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "culture",
@@ -384,6 +384,33 @@
         "xlsx": {
           "name": "ms-tanaman-negeri_MS.xlsx",
           "size": 46103
+        }
+      }
+    },
+    {
+      "id": "ms-vesel-penangkapan-ikan-berlesen-negeri",
+      "name": "Bilangan Vesel Penangkapan Ikan Berlesen mengikut Negeri (2005–2025)",
+      "category": "agriculture",
+      "record_count": 336,
+      "columns": [
+        "tahun",
+        "negeri",
+        "kawasan_pantai",
+        "vesel_enjin_dalam",
+        "vesel_enjin_sangkut",
+        "jumlah_vesel"
+      ],
+      "source": "https://data.gov.my/data-catalogue/fishing_vessels",
+      "updated": "2026-12",
+      "size": 71445,
+      "files": {
+        "csv": {
+          "name": "ms-vesel-penangkapan-ikan-berlesen-negeri_MS.csv",
+          "size": 21320
+        },
+        "xlsx": {
+          "name": "ms-vesel-penangkapan-ikan-berlesen-negeri_MS.xlsx",
+          "size": 16909
         }
       }
     },

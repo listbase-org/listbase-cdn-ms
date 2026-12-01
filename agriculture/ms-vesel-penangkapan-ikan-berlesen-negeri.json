@@ -1,0 +1,2744 @@
+{
+  "id": "ms-vesel-penangkapan-ikan-berlesen-negeri",
+  "name": "Bilangan Vesel Penangkapan Ikan Berlesen mengikut Negeri (2005–2025)",
+  "title": "Bilangan Vesel Penangkapan Ikan Berlesen mengikut Negeri (2005–2025)",
+  "description": "Bilangan tahunan vesel penangkapan ikan berlesen di Malaysia mengikut negeri dan jenis enjin (enjin dalam dan enjin sangkut; jumlah termasuk semua jenis) bagi tempoh 2005–2025, data Jabatan Perikanan Malaysia.",
+  "category": "agriculture",
+  "source": "https://data.gov.my/data-catalogue/fishing_vessels",
+  "source_url": "https://data.gov.my/data-catalogue/fishing_vessels",
+  "updated": "2026-12",
+  "record_count": 336,
+  "columns": [
+    {
+      "key": "tahun",
+      "label": "Tahun",
+      "type": "number"
+    },
+    {
+      "key": "negeri",
+      "label": "Negeri",
+      "type": "string"
+    },
+    {
+      "key": "kawasan_pantai",
+      "label": "Kawasan Pantai",
+      "type": "string"
+    },
+    {
+      "key": "vesel_enjin_dalam",
+      "label": "Vesel Enjin Dalam",
+      "type": "number"
+    },
+    {
+      "key": "vesel_enjin_sangkut",
+      "label": "Vesel Enjin Sangkut",
+      "type": "number"
+    },
+    {
+      "key": "jumlah_vesel",
+      "label": "Jumlah Vesel",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "tahun": 2005,
+      "negeri": "Malaysia",
+      "kawasan_pantai": "Semua",
+      "vesel_enjin_dalam": 17134,
+      "vesel_enjin_sangkut": 16182,
+      "jumlah_vesel": 33316
+    },
+    {
+      "tahun": 2005,
+      "negeri": "Sabah",
+      "kawasan_pantai": "Sabah, Sarawak & Labuan",
+      "vesel_enjin_dalam": 3279,
+      "vesel_enjin_sangkut": 4653,
+      "jumlah_vesel": 7932
+    },
+    {
+      "tahun": 2005,
+      "negeri": "Sarawak",
+      "kawasan_pantai": "Sabah, Sarawak & Labuan",
+      "vesel_enjin_dalam": 2144,
+      "vesel_enjin_sangkut": 1252,
+      "jumlah_vesel": 3396
+    },
+    {
+      "tahun": 2005,
+      "negeri": "W.P. Labuan",
+      "kawasan_pantai": "Sabah, Sarawak & Labuan",
+      "vesel_enjin_dalam": 9,
+      "vesel_enjin_sangkut": 108,
+      "jumlah_vesel": 117
+    },
+    {
+      "tahun": 2005,
+      "negeri": "Johor",
+      "kawasan_pantai": "Pantai Timur Semenanjung",
+      "vesel_enjin_dalam": 708,
+      "vesel_enjin_sangkut": 986,
+      "jumlah_vesel": 1694
+    },
+    {
+      "tahun": 2005,
+      "negeri": "Kelantan",
+      "kawasan_pantai": "Pantai Timur Semenanjung",
+      "vesel_enjin_dalam": 855,
+      "vesel_enjin_sangkut": 129,
+      "jumlah_vesel": 984
+    },
+    {
+      "tahun": 2005,
+      "negeri": "Pahang",
+      "kawasan_pantai": "Pantai Timur Semenanjung",
+      "vesel_enjin_dalam": 792,
+      "vesel_enjin_sangkut": 508,
+      "jumlah_vesel": 1300
+    },
+    {
+      "tahun": 2005,
+      "negeri": "Terengganu",
+      "kawasan_pantai": "Pantai Timur Semenanjung",
+      "vesel_enjin_dalam": 1637,
+      "vesel_enjin_sangkut": 805,
+      "jumlah_vesel": 2442
+    },
+    {
+      "tahun": 2005,
+      "negeri": "Johor",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 575,
+      "vesel_enjin_sangkut": 1855,
+      "jumlah_vesel": 2430
+    },
+    {
+      "tahun": 2005,
+      "negeri": "Kedah",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 865,
+      "vesel_enjin_sangkut": 879,
+      "jumlah_vesel": 1744
+    },
+    {
+      "tahun": 2005,
+      "negeri": "Melaka",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 118,
+      "vesel_enjin_sangkut": 1084,
+      "jumlah_vesel": 1202
+    },
+    {
+      "tahun": 2005,
+      "negeri": "Negeri Sembilan",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 39,
+      "vesel_enjin_sangkut": 217,
+      "jumlah_vesel": 256
+    },
+    {
+      "tahun": 2005,
+      "negeri": "Perak",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 3598,
+      "vesel_enjin_sangkut": 934,
+      "jumlah_vesel": 4532
+    },
+    {
+      "tahun": 2005,
+      "negeri": "Perlis",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 531,
+      "vesel_enjin_sangkut": 182,
+      "jumlah_vesel": 713
+    },
+    {
+      "tahun": 2005,
+      "negeri": "Pulau Pinang",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 434,
+      "vesel_enjin_sangkut": 1348,
+      "jumlah_vesel": 1782
+    },
+    {
+      "tahun": 2005,
+      "negeri": "Selangor",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 1550,
+      "vesel_enjin_sangkut": 1242,
+      "jumlah_vesel": 2792
+    },
+    {
+      "tahun": 2006,
+      "negeri": "Malaysia",
+      "kawasan_pantai": "Semua",
+      "vesel_enjin_dalam": 18033,
+      "vesel_enjin_sangkut": 17603,
+      "jumlah_vesel": 35636
+    },
+    {
+      "tahun": 2006,
+      "negeri": "Sabah",
+      "kawasan_pantai": "Sabah, Sarawak & Labuan",
+      "vesel_enjin_dalam": 3279,
+      "vesel_enjin_sangkut": 4653,
+      "jumlah_vesel": 7932
+    },
+    {
+      "tahun": 2006,
+      "negeri": "Sarawak",
+      "kawasan_pantai": "Sabah, Sarawak & Labuan",
+      "vesel_enjin_dalam": 2799,
+      "vesel_enjin_sangkut": 1406,
+      "jumlah_vesel": 4205
+    },
+    {
+      "tahun": 2006,
+      "negeri": "W.P. Labuan",
+      "kawasan_pantai": "Sabah, Sarawak & Labuan",
+      "vesel_enjin_dalam": 13,
+      "vesel_enjin_sangkut": 110,
+      "jumlah_vesel": 123
+    },
+    {
+      "tahun": 2006,
+      "negeri": "Johor",
+      "kawasan_pantai": "Pantai Timur Semenanjung",
+      "vesel_enjin_dalam": 749,
+      "vesel_enjin_sangkut": 674,
+      "jumlah_vesel": 1423
+    },
+    {
+      "tahun": 2006,
+      "negeri": "Kelantan",
+      "kawasan_pantai": "Pantai Timur Semenanjung",
+      "vesel_enjin_dalam": 983,
+      "vesel_enjin_sangkut": 285,
+      "jumlah_vesel": 1268
+    },
+    {
+      "tahun": 2006,
+      "negeri": "Pahang",
+      "kawasan_pantai": "Pantai Timur Semenanjung",
+      "vesel_enjin_dalam": 799,
+      "vesel_enjin_sangkut": 578,
+      "jumlah_vesel": 1377
+    },
+    {
+      "tahun": 2006,
+      "negeri": "Terengganu",
+      "kawasan_pantai": "Pantai Timur Semenanjung",
+      "vesel_enjin_dalam": 1601,
+      "vesel_enjin_sangkut": 808,
+      "jumlah_vesel": 2409
+    },
+    {
+      "tahun": 2006,
+      "negeri": "Johor",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 581,
+      "vesel_enjin_sangkut": 2326,
+      "jumlah_vesel": 2907
+    },
+    {
+      "tahun": 2006,
+      "negeri": "Kedah",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 1134,
+      "vesel_enjin_sangkut": 1108,
+      "jumlah_vesel": 2242
+    },
+    {
+      "tahun": 2006,
+      "negeri": "Melaka",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 115,
+      "vesel_enjin_sangkut": 866,
+      "jumlah_vesel": 981
+    },
+    {
+      "tahun": 2006,
+      "negeri": "Negeri Sembilan",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 38,
+      "vesel_enjin_sangkut": 242,
+      "jumlah_vesel": 280
+    },
+    {
+      "tahun": 2006,
+      "negeri": "Perak",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 3527,
+      "vesel_enjin_sangkut": 1242,
+      "jumlah_vesel": 4769
+    },
+    {
+      "tahun": 2006,
+      "negeri": "Perlis",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 502,
+      "vesel_enjin_sangkut": 185,
+      "jumlah_vesel": 687
+    },
+    {
+      "tahun": 2006,
+      "negeri": "Pulau Pinang",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 461,
+      "vesel_enjin_sangkut": 1603,
+      "jumlah_vesel": 2064
+    },
+    {
+      "tahun": 2006,
+      "negeri": "Selangor",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 1452,
+      "vesel_enjin_sangkut": 1517,
+      "jumlah_vesel": 2969
+    },
+    {
+      "tahun": 2007,
+      "negeri": "Malaysia",
+      "kawasan_pantai": "Semua",
+      "vesel_enjin_dalam": 18118,
+      "vesel_enjin_sangkut": 18458,
+      "jumlah_vesel": 36576
+    },
+    {
+      "tahun": 2007,
+      "negeri": "Sabah",
+      "kawasan_pantai": "Sabah, Sarawak & Labuan",
+      "vesel_enjin_dalam": 3279,
+      "vesel_enjin_sangkut": 4653,
+      "jumlah_vesel": 7932
+    },
+    {
+      "tahun": 2007,
+      "negeri": "Sarawak",
+      "kawasan_pantai": "Sabah, Sarawak & Labuan",
+      "vesel_enjin_dalam": 2678,
+      "vesel_enjin_sangkut": 1772,
+      "jumlah_vesel": 4450
+    },
+    {
+      "tahun": 2007,
+      "negeri": "W.P. Labuan",
+      "kawasan_pantai": "Sabah, Sarawak & Labuan",
+      "vesel_enjin_dalam": 21,
+      "vesel_enjin_sangkut": 125,
+      "jumlah_vesel": 146
+    },
+    {
+      "tahun": 2007,
+      "negeri": "Johor",
+      "kawasan_pantai": "Pantai Timur Semenanjung",
+      "vesel_enjin_dalam": 693,
+      "vesel_enjin_sangkut": 936,
+      "jumlah_vesel": 1629
+    },
+    {
+      "tahun": 2007,
+      "negeri": "Kelantan",
+      "kawasan_pantai": "Pantai Timur Semenanjung",
+      "vesel_enjin_dalam": 1025,
+      "vesel_enjin_sangkut": 251,
+      "jumlah_vesel": 1276
+    },
+    {
+      "tahun": 2007,
+      "negeri": "Pahang",
+      "kawasan_pantai": "Pantai Timur Semenanjung",
+      "vesel_enjin_dalam": 868,
+      "vesel_enjin_sangkut": 571,
+      "jumlah_vesel": 1439
+    },
+    {
+      "tahun": 2007,
+      "negeri": "Terengganu",
+      "kawasan_pantai": "Pantai Timur Semenanjung",
+      "vesel_enjin_dalam": 1579,
+      "vesel_enjin_sangkut": 843,
+      "jumlah_vesel": 2422
+    },
+    {
+      "tahun": 2007,
+      "negeri": "Johor",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 552,
+      "vesel_enjin_sangkut": 1881,
+      "jumlah_vesel": 2433
+    },
+    {
+      "tahun": 2007,
+      "negeri": "Kedah",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 1232,
+      "vesel_enjin_sangkut": 1182,
+      "jumlah_vesel": 2414
+    },
+    {
+      "tahun": 2007,
+      "negeri": "Melaka",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 115,
+      "vesel_enjin_sangkut": 884,
+      "jumlah_vesel": 999
+    },
+    {
+      "tahun": 2007,
+      "negeri": "Negeri Sembilan",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 38,
+      "vesel_enjin_sangkut": 251,
+      "jumlah_vesel": 289
+    },
+    {
+      "tahun": 2007,
+      "negeri": "Perak",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 3376,
+      "vesel_enjin_sangkut": 1486,
+      "jumlah_vesel": 4862
+    },
+    {
+      "tahun": 2007,
+      "negeri": "Perlis",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 534,
+      "vesel_enjin_sangkut": 179,
+      "jumlah_vesel": 713
+    },
+    {
+      "tahun": 2007,
+      "negeri": "Pulau Pinang",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 518,
+      "vesel_enjin_sangkut": 1623,
+      "jumlah_vesel": 2141
+    },
+    {
+      "tahun": 2007,
+      "negeri": "Selangor",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 1610,
+      "vesel_enjin_sangkut": 1821,
+      "jumlah_vesel": 3431
+    },
+    {
+      "tahun": 2008,
+      "negeri": "Malaysia",
+      "kawasan_pantai": "Semua",
+      "vesel_enjin_dalam": 17740,
+      "vesel_enjin_sangkut": 20227,
+      "jumlah_vesel": 37967
+    },
+    {
+      "tahun": 2008,
+      "negeri": "Sabah",
+      "kawasan_pantai": "Sabah, Sarawak & Labuan",
+      "vesel_enjin_dalam": 2858,
+      "vesel_enjin_sangkut": 5234,
+      "jumlah_vesel": 8092
+    },
+    {
+      "tahun": 2008,
+      "negeri": "Sarawak",
+      "kawasan_pantai": "Sabah, Sarawak & Labuan",
+      "vesel_enjin_dalam": 2732,
+      "vesel_enjin_sangkut": 1461,
+      "jumlah_vesel": 4193
+    },
+    {
+      "tahun": 2008,
+      "negeri": "W.P. Labuan",
+      "kawasan_pantai": "Sabah, Sarawak & Labuan",
+      "vesel_enjin_dalam": 21,
+      "vesel_enjin_sangkut": 285,
+      "jumlah_vesel": 306
+    },
+    {
+      "tahun": 2008,
+      "negeri": "Johor",
+      "kawasan_pantai": "Pantai Timur Semenanjung",
+      "vesel_enjin_dalam": 680,
+      "vesel_enjin_sangkut": 1059,
+      "jumlah_vesel": 1739
+    },
+    {
+      "tahun": 2008,
+      "negeri": "Kelantan",
+      "kawasan_pantai": "Pantai Timur Semenanjung",
+      "vesel_enjin_dalam": 1110,
+      "vesel_enjin_sangkut": 322,
+      "jumlah_vesel": 1432
+    },
+    {
+      "tahun": 2008,
+      "negeri": "Pahang",
+      "kawasan_pantai": "Pantai Timur Semenanjung",
+      "vesel_enjin_dalam": 865,
+      "vesel_enjin_sangkut": 1009,
+      "jumlah_vesel": 1874
+    },
+    {
+      "tahun": 2008,
+      "negeri": "Terengganu",
+      "kawasan_pantai": "Pantai Timur Semenanjung",
+      "vesel_enjin_dalam": 1609,
+      "vesel_enjin_sangkut": 830,
+      "jumlah_vesel": 2439
+    },
+    {
+      "tahun": 2008,
+      "negeri": "Johor",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 538,
+      "vesel_enjin_sangkut": 2050,
+      "jumlah_vesel": 2588
+    },
+    {
+      "tahun": 2008,
+      "negeri": "Kedah",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 1156,
+      "vesel_enjin_sangkut": 1350,
+      "jumlah_vesel": 2506
+    },
+    {
+      "tahun": 2008,
+      "negeri": "Melaka",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 112,
+      "vesel_enjin_sangkut": 894,
+      "jumlah_vesel": 1006
+    },
+    {
+      "tahun": 2008,
+      "negeri": "Negeri Sembilan",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 37,
+      "vesel_enjin_sangkut": 266,
+      "jumlah_vesel": 303
+    },
+    {
+      "tahun": 2008,
+      "negeri": "Perak",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 3376,
+      "vesel_enjin_sangkut": 1507,
+      "jumlah_vesel": 4883
+    },
+    {
+      "tahun": 2008,
+      "negeri": "Perlis",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 579,
+      "vesel_enjin_sangkut": 296,
+      "jumlah_vesel": 875
+    },
+    {
+      "tahun": 2008,
+      "negeri": "Pulau Pinang",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 488,
+      "vesel_enjin_sangkut": 1685,
+      "jumlah_vesel": 2173
+    },
+    {
+      "tahun": 2008,
+      "negeri": "Selangor",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 1579,
+      "vesel_enjin_sangkut": 1979,
+      "jumlah_vesel": 3558
+    },
+    {
+      "tahun": 2009,
+      "negeri": "Malaysia",
+      "kawasan_pantai": "Semua",
+      "vesel_enjin_dalam": 17890,
+      "vesel_enjin_sangkut": 27857,
+      "jumlah_vesel": 45747
+    },
+    {
+      "tahun": 2009,
+      "negeri": "Sabah",
+      "kawasan_pantai": "Sabah, Sarawak & Labuan",
+      "vesel_enjin_dalam": 2886,
+      "vesel_enjin_sangkut": 6134,
+      "jumlah_vesel": 9020
+    },
+    {
+      "tahun": 2009,
+      "negeri": "Sarawak",
+      "kawasan_pantai": "Sabah, Sarawak & Labuan",
+      "vesel_enjin_dalam": 2864,
+      "vesel_enjin_sangkut": 3187,
+      "jumlah_vesel": 6051
+    },
+    {
+      "tahun": 2009,
+      "negeri": "W.P. Labuan",
+      "kawasan_pantai": "Sabah, Sarawak & Labuan",
+      "vesel_enjin_dalam": 21,
+      "vesel_enjin_sangkut": 266,
+      "jumlah_vesel": 287
+    },
+    {
+      "tahun": 2009,
+      "negeri": "Johor",
+      "kawasan_pantai": "Pantai Timur Semenanjung",
+      "vesel_enjin_dalam": 686,
+      "vesel_enjin_sangkut": 1381,
+      "jumlah_vesel": 2067
+    },
+    {
+      "tahun": 2009,
+      "negeri": "Kelantan",
+      "kawasan_pantai": "Pantai Timur Semenanjung",
+      "vesel_enjin_dalam": 1031,
+      "vesel_enjin_sangkut": 889,
+      "jumlah_vesel": 1920
+    },
+    {
+      "tahun": 2009,
+      "negeri": "Pahang",
+      "kawasan_pantai": "Pantai Timur Semenanjung",
+      "vesel_enjin_dalam": 1036,
+      "vesel_enjin_sangkut": 957,
+      "jumlah_vesel": 1993
+    },
+    {
+      "tahun": 2009,
+      "negeri": "Terengganu",
+      "kawasan_pantai": "Pantai Timur Semenanjung",
+      "vesel_enjin_dalam": 1510,
+      "vesel_enjin_sangkut": 1396,
+      "jumlah_vesel": 2906
+    },
+    {
+      "tahun": 2009,
+      "negeri": "Johor",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 545,
+      "vesel_enjin_sangkut": 2627,
+      "jumlah_vesel": 3172
+    },
+    {
+      "tahun": 2009,
+      "negeri": "Kedah",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 1036,
+      "vesel_enjin_sangkut": 2322,
+      "jumlah_vesel": 3358
+    },
+    {
+      "tahun": 2009,
+      "negeri": "Melaka",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 111,
+      "vesel_enjin_sangkut": 1046,
+      "jumlah_vesel": 1157
+    },
+    {
+      "tahun": 2009,
+      "negeri": "Negeri Sembilan",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 21,
+      "vesel_enjin_sangkut": 412,
+      "jumlah_vesel": 433
+    },
+    {
+      "tahun": 2009,
+      "negeri": "Perak",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 3463,
+      "vesel_enjin_sangkut": 1941,
+      "jumlah_vesel": 5404
+    },
+    {
+      "tahun": 2009,
+      "negeri": "Perlis",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 585,
+      "vesel_enjin_sangkut": 565,
+      "jumlah_vesel": 1150
+    },
+    {
+      "tahun": 2009,
+      "negeri": "Pulau Pinang",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 572,
+      "vesel_enjin_sangkut": 2389,
+      "jumlah_vesel": 2961
+    },
+    {
+      "tahun": 2009,
+      "negeri": "Selangor",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 1523,
+      "vesel_enjin_sangkut": 2345,
+      "jumlah_vesel": 3868
+    },
+    {
+      "tahun": 2010,
+      "negeri": "Malaysia",
+      "kawasan_pantai": "Semua",
+      "vesel_enjin_dalam": 17776,
+      "vesel_enjin_sangkut": 29003,
+      "jumlah_vesel": 46779
+    },
+    {
+      "tahun": 2010,
+      "negeri": "Sabah",
+      "kawasan_pantai": "Sabah, Sarawak & Labuan",
+      "vesel_enjin_dalam": 3152,
+      "vesel_enjin_sangkut": 6134,
+      "jumlah_vesel": 9286
+    },
+    {
+      "tahun": 2010,
+      "negeri": "Sarawak",
+      "kawasan_pantai": "Sabah, Sarawak & Labuan",
+      "vesel_enjin_dalam": 2365,
+      "vesel_enjin_sangkut": 3322,
+      "jumlah_vesel": 5687
+    },
+    {
+      "tahun": 2010,
+      "negeri": "W.P. Labuan",
+      "kawasan_pantai": "Sabah, Sarawak & Labuan",
+      "vesel_enjin_dalam": 11,
+      "vesel_enjin_sangkut": 292,
+      "jumlah_vesel": 303
+    },
+    {
+      "tahun": 2010,
+      "negeri": "Johor",
+      "kawasan_pantai": "Pantai Timur Semenanjung",
+      "vesel_enjin_dalam": 712,
+      "vesel_enjin_sangkut": 1423,
+      "jumlah_vesel": 2135
+    },
+    {
+      "tahun": 2010,
+      "negeri": "Kelantan",
+      "kawasan_pantai": "Pantai Timur Semenanjung",
+      "vesel_enjin_dalam": 1150,
+      "vesel_enjin_sangkut": 883,
+      "jumlah_vesel": 2033
+    },
+    {
+      "tahun": 2010,
+      "negeri": "Pahang",
+      "kawasan_pantai": "Pantai Timur Semenanjung",
+      "vesel_enjin_dalam": 976,
+      "vesel_enjin_sangkut": 1053,
+      "jumlah_vesel": 2029
+    },
+    {
+      "tahun": 2010,
+      "negeri": "Terengganu",
+      "kawasan_pantai": "Pantai Timur Semenanjung",
+      "vesel_enjin_dalam": 1517,
+      "vesel_enjin_sangkut": 1590,
+      "jumlah_vesel": 3107
+    },
+    {
+      "tahun": 2010,
+      "negeri": "Johor",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 526,
+      "vesel_enjin_sangkut": 2456,
+      "jumlah_vesel": 2982
+    },
+    {
+      "tahun": 2010,
+      "negeri": "Kedah",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 1067,
+      "vesel_enjin_sangkut": 2391,
+      "jumlah_vesel": 3458
+    },
+    {
+      "tahun": 2010,
+      "negeri": "Melaka",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 117,
+      "vesel_enjin_sangkut": 1021,
+      "jumlah_vesel": 1138
+    },
+    {
+      "tahun": 2010,
+      "negeri": "Negeri Sembilan",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 32,
+      "vesel_enjin_sangkut": 361,
+      "jumlah_vesel": 393
+    },
+    {
+      "tahun": 2010,
+      "negeri": "Perak",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 3498,
+      "vesel_enjin_sangkut": 2107,
+      "jumlah_vesel": 5605
+    },
+    {
+      "tahun": 2010,
+      "negeri": "Perlis",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 567,
+      "vesel_enjin_sangkut": 554,
+      "jumlah_vesel": 1121
+    },
+    {
+      "tahun": 2010,
+      "negeri": "Pulau Pinang",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 525,
+      "vesel_enjin_sangkut": 2832,
+      "jumlah_vesel": 3357
+    },
+    {
+      "tahun": 2010,
+      "negeri": "Selangor",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 1561,
+      "vesel_enjin_sangkut": 2584,
+      "jumlah_vesel": 4145
+    },
+    {
+      "tahun": 2011,
+      "negeri": "Malaysia",
+      "kawasan_pantai": "Semua",
+      "vesel_enjin_dalam": 17241,
+      "vesel_enjin_sangkut": 32790,
+      "jumlah_vesel": 50031
+    },
+    {
+      "tahun": 2011,
+      "negeri": "Sabah",
+      "kawasan_pantai": "Sabah, Sarawak & Labuan",
+      "vesel_enjin_dalam": 3244,
+      "vesel_enjin_sangkut": 9057,
+      "jumlah_vesel": 12301
+    },
+    {
+      "tahun": 2011,
+      "negeri": "Sarawak",
+      "kawasan_pantai": "Sabah, Sarawak & Labuan",
+      "vesel_enjin_dalam": 2313,
+      "vesel_enjin_sangkut": 3675,
+      "jumlah_vesel": 5988
+    },
+    {
+      "tahun": 2011,
+      "negeri": "W.P. Labuan",
+      "kawasan_pantai": "Sabah, Sarawak & Labuan",
+      "vesel_enjin_dalam": 23,
+      "vesel_enjin_sangkut": 297,
+      "jumlah_vesel": 320
+    },
+    {
+      "tahun": 2011,
+      "negeri": "Johor",
+      "kawasan_pantai": "Pantai Timur Semenanjung",
+      "vesel_enjin_dalam": 717,
+      "vesel_enjin_sangkut": 1717,
+      "jumlah_vesel": 2434
+    },
+    {
+      "tahun": 2011,
+      "negeri": "Kelantan",
+      "kawasan_pantai": "Pantai Timur Semenanjung",
+      "vesel_enjin_dalam": 975,
+      "vesel_enjin_sangkut": 1083,
+      "jumlah_vesel": 2058
+    },
+    {
+      "tahun": 2011,
+      "negeri": "Pahang",
+      "kawasan_pantai": "Pantai Timur Semenanjung",
+      "vesel_enjin_dalam": 973,
+      "vesel_enjin_sangkut": 1012,
+      "jumlah_vesel": 1985
+    },
+    {
+      "tahun": 2011,
+      "negeri": "Terengganu",
+      "kawasan_pantai": "Pantai Timur Semenanjung",
+      "vesel_enjin_dalam": 1490,
+      "vesel_enjin_sangkut": 1588,
+      "jumlah_vesel": 3078
+    },
+    {
+      "tahun": 2011,
+      "negeri": "Johor",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 501,
+      "vesel_enjin_sangkut": 2727,
+      "jumlah_vesel": 3228
+    },
+    {
+      "tahun": 2011,
+      "negeri": "Kedah",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 1009,
+      "vesel_enjin_sangkut": 2814,
+      "jumlah_vesel": 3823
+    },
+    {
+      "tahun": 2011,
+      "negeri": "Melaka",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 114,
+      "vesel_enjin_sangkut": 992,
+      "jumlah_vesel": 1106
+    },
+    {
+      "tahun": 2011,
+      "negeri": "Negeri Sembilan",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 30,
+      "vesel_enjin_sangkut": 334,
+      "jumlah_vesel": 364
+    },
+    {
+      "tahun": 2011,
+      "negeri": "Perak",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 3371,
+      "vesel_enjin_sangkut": 2168,
+      "jumlah_vesel": 5539
+    },
+    {
+      "tahun": 2011,
+      "negeri": "Perlis",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 577,
+      "vesel_enjin_sangkut": 490,
+      "jumlah_vesel": 1067
+    },
+    {
+      "tahun": 2011,
+      "negeri": "Pulau Pinang",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 470,
+      "vesel_enjin_sangkut": 2417,
+      "jumlah_vesel": 2887
+    },
+    {
+      "tahun": 2011,
+      "negeri": "Selangor",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 1434,
+      "vesel_enjin_sangkut": 2419,
+      "jumlah_vesel": 3853
+    },
+    {
+      "tahun": 2012,
+      "negeri": "Malaysia",
+      "kawasan_pantai": "Semua",
+      "vesel_enjin_dalam": 17156,
+      "vesel_enjin_sangkut": 34081,
+      "jumlah_vesel": 51237
+    },
+    {
+      "tahun": 2012,
+      "negeri": "Sabah",
+      "kawasan_pantai": "Sabah, Sarawak & Labuan",
+      "vesel_enjin_dalam": 3281,
+      "vesel_enjin_sangkut": 9503,
+      "jumlah_vesel": 12784
+    },
+    {
+      "tahun": 2012,
+      "negeri": "Sarawak",
+      "kawasan_pantai": "Sabah, Sarawak & Labuan",
+      "vesel_enjin_dalam": 2165,
+      "vesel_enjin_sangkut": 4406,
+      "jumlah_vesel": 6571
+    },
+    {
+      "tahun": 2012,
+      "negeri": "W.P. Labuan",
+      "kawasan_pantai": "Sabah, Sarawak & Labuan",
+      "vesel_enjin_dalam": 25,
+      "vesel_enjin_sangkut": 331,
+      "jumlah_vesel": 356
+    },
+    {
+      "tahun": 2012,
+      "negeri": "Johor",
+      "kawasan_pantai": "Pantai Timur Semenanjung",
+      "vesel_enjin_dalam": 689,
+      "vesel_enjin_sangkut": 1361,
+      "jumlah_vesel": 2050
+    },
+    {
+      "tahun": 2012,
+      "negeri": "Kelantan",
+      "kawasan_pantai": "Pantai Timur Semenanjung",
+      "vesel_enjin_dalam": 1049,
+      "vesel_enjin_sangkut": 949,
+      "jumlah_vesel": 1998
+    },
+    {
+      "tahun": 2012,
+      "negeri": "Pahang",
+      "kawasan_pantai": "Pantai Timur Semenanjung",
+      "vesel_enjin_dalam": 987,
+      "vesel_enjin_sangkut": 1013,
+      "jumlah_vesel": 2000
+    },
+    {
+      "tahun": 2012,
+      "negeri": "Terengganu",
+      "kawasan_pantai": "Pantai Timur Semenanjung",
+      "vesel_enjin_dalam": 1455,
+      "vesel_enjin_sangkut": 1875,
+      "jumlah_vesel": 3330
+    },
+    {
+      "tahun": 2012,
+      "negeri": "Johor",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 490,
+      "vesel_enjin_sangkut": 2390,
+      "jumlah_vesel": 2880
+    },
+    {
+      "tahun": 2012,
+      "negeri": "Kedah",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 1053,
+      "vesel_enjin_sangkut": 3678,
+      "jumlah_vesel": 4731
+    },
+    {
+      "tahun": 2012,
+      "negeri": "Melaka",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 106,
+      "vesel_enjin_sangkut": 949,
+      "jumlah_vesel": 1055
+    },
+    {
+      "tahun": 2012,
+      "negeri": "Negeri Sembilan",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 31,
+      "vesel_enjin_sangkut": 358,
+      "jumlah_vesel": 389
+    },
+    {
+      "tahun": 2012,
+      "negeri": "Perak",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 3451,
+      "vesel_enjin_sangkut": 2301,
+      "jumlah_vesel": 5752
+    },
+    {
+      "tahun": 2012,
+      "negeri": "Perlis",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 563,
+      "vesel_enjin_sangkut": 500,
+      "jumlah_vesel": 1063
+    },
+    {
+      "tahun": 2012,
+      "negeri": "Pulau Pinang",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 433,
+      "vesel_enjin_sangkut": 2537,
+      "jumlah_vesel": 2970
+    },
+    {
+      "tahun": 2012,
+      "negeri": "Selangor",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 1378,
+      "vesel_enjin_sangkut": 1930,
+      "jumlah_vesel": 3308
+    },
+    {
+      "tahun": 2013,
+      "negeri": "Malaysia",
+      "kawasan_pantai": "Semua",
+      "vesel_enjin_dalam": 17253,
+      "vesel_enjin_sangkut": 36828,
+      "jumlah_vesel": 54081
+    },
+    {
+      "tahun": 2013,
+      "negeri": "Sabah",
+      "kawasan_pantai": "Sabah, Sarawak & Labuan",
+      "vesel_enjin_dalam": 3281,
+      "vesel_enjin_sangkut": 9878,
+      "jumlah_vesel": 13159
+    },
+    {
+      "tahun": 2013,
+      "negeri": "Sarawak",
+      "kawasan_pantai": "Sabah, Sarawak & Labuan",
+      "vesel_enjin_dalam": 2029,
+      "vesel_enjin_sangkut": 5126,
+      "jumlah_vesel": 7155
+    },
+    {
+      "tahun": 2013,
+      "negeri": "W.P. Labuan",
+      "kawasan_pantai": "Sabah, Sarawak & Labuan",
+      "vesel_enjin_dalam": 26,
+      "vesel_enjin_sangkut": 331,
+      "jumlah_vesel": 357
+    },
+    {
+      "tahun": 2013,
+      "negeri": "Johor",
+      "kawasan_pantai": "Pantai Timur Semenanjung",
+      "vesel_enjin_dalam": 681,
+      "vesel_enjin_sangkut": 1304,
+      "jumlah_vesel": 1985
+    },
+    {
+      "tahun": 2013,
+      "negeri": "Kelantan",
+      "kawasan_pantai": "Pantai Timur Semenanjung",
+      "vesel_enjin_dalam": 1019,
+      "vesel_enjin_sangkut": 933,
+      "jumlah_vesel": 1952
+    },
+    {
+      "tahun": 2013,
+      "negeri": "Pahang",
+      "kawasan_pantai": "Pantai Timur Semenanjung",
+      "vesel_enjin_dalam": 989,
+      "vesel_enjin_sangkut": 1324,
+      "jumlah_vesel": 2313
+    },
+    {
+      "tahun": 2013,
+      "negeri": "Terengganu",
+      "kawasan_pantai": "Pantai Timur Semenanjung",
+      "vesel_enjin_dalam": 1440,
+      "vesel_enjin_sangkut": 2165,
+      "jumlah_vesel": 3605
+    },
+    {
+      "tahun": 2013,
+      "negeri": "Johor",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 450,
+      "vesel_enjin_sangkut": 2238,
+      "jumlah_vesel": 2688
+    },
+    {
+      "tahun": 2013,
+      "negeri": "Kedah",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 1066,
+      "vesel_enjin_sangkut": 3884,
+      "jumlah_vesel": 4950
+    },
+    {
+      "tahun": 2013,
+      "negeri": "Melaka",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 100,
+      "vesel_enjin_sangkut": 945,
+      "jumlah_vesel": 1045
+    },
+    {
+      "tahun": 2013,
+      "negeri": "Negeri Sembilan",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 27,
+      "vesel_enjin_sangkut": 370,
+      "jumlah_vesel": 397
+    },
+    {
+      "tahun": 2013,
+      "negeri": "Perak",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 3522,
+      "vesel_enjin_sangkut": 2765,
+      "jumlah_vesel": 6287
+    },
+    {
+      "tahun": 2013,
+      "negeri": "Perlis",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 599,
+      "vesel_enjin_sangkut": 567,
+      "jumlah_vesel": 1166
+    },
+    {
+      "tahun": 2013,
+      "negeri": "Pulau Pinang",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 426,
+      "vesel_enjin_sangkut": 2661,
+      "jumlah_vesel": 3087
+    },
+    {
+      "tahun": 2013,
+      "negeri": "Selangor",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 1598,
+      "vesel_enjin_sangkut": 2337,
+      "jumlah_vesel": 3935
+    },
+    {
+      "tahun": 2014,
+      "negeri": "Malaysia",
+      "kawasan_pantai": "Semua",
+      "vesel_enjin_dalam": 17092,
+      "vesel_enjin_sangkut": 37803,
+      "jumlah_vesel": 54895
+    },
+    {
+      "tahun": 2014,
+      "negeri": "Sabah",
+      "kawasan_pantai": "Sabah, Sarawak & Labuan",
+      "vesel_enjin_dalam": 3281,
+      "vesel_enjin_sangkut": 10028,
+      "jumlah_vesel": 13309
+    },
+    {
+      "tahun": 2014,
+      "negeri": "Sarawak",
+      "kawasan_pantai": "Sabah, Sarawak & Labuan",
+      "vesel_enjin_dalam": 2031,
+      "vesel_enjin_sangkut": 5193,
+      "jumlah_vesel": 7224
+    },
+    {
+      "tahun": 2014,
+      "negeri": "W.P. Labuan",
+      "kawasan_pantai": "Sabah, Sarawak & Labuan",
+      "vesel_enjin_dalam": 25,
+      "vesel_enjin_sangkut": 331,
+      "jumlah_vesel": 356
+    },
+    {
+      "tahun": 2014,
+      "negeri": "Johor",
+      "kawasan_pantai": "Pantai Timur Semenanjung",
+      "vesel_enjin_dalam": 685,
+      "vesel_enjin_sangkut": 1353,
+      "jumlah_vesel": 2038
+    },
+    {
+      "tahun": 2014,
+      "negeri": "Kelantan",
+      "kawasan_pantai": "Pantai Timur Semenanjung",
+      "vesel_enjin_dalam": 1019,
+      "vesel_enjin_sangkut": 926,
+      "jumlah_vesel": 1945
+    },
+    {
+      "tahun": 2014,
+      "negeri": "Pahang",
+      "kawasan_pantai": "Pantai Timur Semenanjung",
+      "vesel_enjin_dalam": 892,
+      "vesel_enjin_sangkut": 1204,
+      "jumlah_vesel": 2096
+    },
+    {
+      "tahun": 2014,
+      "negeri": "Terengganu",
+      "kawasan_pantai": "Pantai Timur Semenanjung",
+      "vesel_enjin_dalam": 1391,
+      "vesel_enjin_sangkut": 2034,
+      "jumlah_vesel": 3425
+    },
+    {
+      "tahun": 2014,
+      "negeri": "Johor",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 475,
+      "vesel_enjin_sangkut": 2534,
+      "jumlah_vesel": 3009
+    },
+    {
+      "tahun": 2014,
+      "negeri": "Kedah",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 1049,
+      "vesel_enjin_sangkut": 3915,
+      "jumlah_vesel": 4964
+    },
+    {
+      "tahun": 2014,
+      "negeri": "Melaka",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 89,
+      "vesel_enjin_sangkut": 910,
+      "jumlah_vesel": 999
+    },
+    {
+      "tahun": 2014,
+      "negeri": "Negeri Sembilan",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 27,
+      "vesel_enjin_sangkut": 361,
+      "jumlah_vesel": 388
+    },
+    {
+      "tahun": 2014,
+      "negeri": "Perak",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 3529,
+      "vesel_enjin_sangkut": 2762,
+      "jumlah_vesel": 6291
+    },
+    {
+      "tahun": 2014,
+      "negeri": "Perlis",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 535,
+      "vesel_enjin_sangkut": 530,
+      "jumlah_vesel": 1065
+    },
+    {
+      "tahun": 2014,
+      "negeri": "Pulau Pinang",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 552,
+      "vesel_enjin_sangkut": 3110,
+      "jumlah_vesel": 3662
+    },
+    {
+      "tahun": 2014,
+      "negeri": "Selangor",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 1512,
+      "vesel_enjin_sangkut": 2612,
+      "jumlah_vesel": 4124
+    },
+    {
+      "tahun": 2015,
+      "negeri": "Malaysia",
+      "kawasan_pantai": "Semua",
+      "vesel_enjin_dalam": 16740,
+      "vesel_enjin_sangkut": 36425,
+      "jumlah_vesel": 53165
+    },
+    {
+      "tahun": 2015,
+      "negeri": "Sabah",
+      "kawasan_pantai": "Sabah, Sarawak & Labuan",
+      "vesel_enjin_dalam": 3284,
+      "vesel_enjin_sangkut": 10160,
+      "jumlah_vesel": 13444
+    },
+    {
+      "tahun": 2015,
+      "negeri": "Sarawak",
+      "kawasan_pantai": "Sabah, Sarawak & Labuan",
+      "vesel_enjin_dalam": 2018,
+      "vesel_enjin_sangkut": 5160,
+      "jumlah_vesel": 7178
+    },
+    {
+      "tahun": 2015,
+      "negeri": "W.P. Labuan",
+      "kawasan_pantai": "Sabah, Sarawak & Labuan",
+      "vesel_enjin_dalam": 25,
+      "vesel_enjin_sangkut": 366,
+      "jumlah_vesel": 391
+    },
+    {
+      "tahun": 2015,
+      "negeri": "Johor",
+      "kawasan_pantai": "Pantai Timur Semenanjung",
+      "vesel_enjin_dalam": 714,
+      "vesel_enjin_sangkut": 1457,
+      "jumlah_vesel": 2171
+    },
+    {
+      "tahun": 2015,
+      "negeri": "Kelantan",
+      "kawasan_pantai": "Pantai Timur Semenanjung",
+      "vesel_enjin_dalam": 1005,
+      "vesel_enjin_sangkut": 982,
+      "jumlah_vesel": 1987
+    },
+    {
+      "tahun": 2015,
+      "negeri": "Pahang",
+      "kawasan_pantai": "Pantai Timur Semenanjung",
+      "vesel_enjin_dalam": 935,
+      "vesel_enjin_sangkut": 1187,
+      "jumlah_vesel": 2122
+    },
+    {
+      "tahun": 2015,
+      "negeri": "Terengganu",
+      "kawasan_pantai": "Pantai Timur Semenanjung",
+      "vesel_enjin_dalam": 1356,
+      "vesel_enjin_sangkut": 1931,
+      "jumlah_vesel": 3287
+    },
+    {
+      "tahun": 2015,
+      "negeri": "Johor",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 449,
+      "vesel_enjin_sangkut": 2303,
+      "jumlah_vesel": 2752
+    },
+    {
+      "tahun": 2015,
+      "negeri": "Kedah",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 1057,
+      "vesel_enjin_sangkut": 3970,
+      "jumlah_vesel": 5027
+    },
+    {
+      "tahun": 2015,
+      "negeri": "Melaka",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 92,
+      "vesel_enjin_sangkut": 849,
+      "jumlah_vesel": 941
+    },
+    {
+      "tahun": 2015,
+      "negeri": "Negeri Sembilan",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 27,
+      "vesel_enjin_sangkut": 352,
+      "jumlah_vesel": 379
+    },
+    {
+      "tahun": 2015,
+      "negeri": "Perak",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 3532,
+      "vesel_enjin_sangkut": 2739,
+      "jumlah_vesel": 6271
+    },
+    {
+      "tahun": 2015,
+      "negeri": "Perlis",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 475,
+      "vesel_enjin_sangkut": 488,
+      "jumlah_vesel": 963
+    },
+    {
+      "tahun": 2015,
+      "negeri": "Pulau Pinang",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 374,
+      "vesel_enjin_sangkut": 2333,
+      "jumlah_vesel": 2707
+    },
+    {
+      "tahun": 2015,
+      "negeri": "Selangor",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 1397,
+      "vesel_enjin_sangkut": 2148,
+      "jumlah_vesel": 3545
+    },
+    {
+      "tahun": 2016,
+      "negeri": "Malaysia",
+      "kawasan_pantai": "Semua",
+      "vesel_enjin_dalam": 15180,
+      "vesel_enjin_sangkut": 34987,
+      "jumlah_vesel": 50167
+    },
+    {
+      "tahun": 2016,
+      "negeri": "Sabah",
+      "kawasan_pantai": "Sabah, Sarawak & Labuan",
+      "vesel_enjin_dalam": 3284,
+      "vesel_enjin_sangkut": 10241,
+      "jumlah_vesel": 13525
+    },
+    {
+      "tahun": 2016,
+      "negeri": "Sarawak",
+      "kawasan_pantai": "Sabah, Sarawak & Labuan",
+      "vesel_enjin_dalam": 2009,
+      "vesel_enjin_sangkut": 5275,
+      "jumlah_vesel": 7284
+    },
+    {
+      "tahun": 2016,
+      "negeri": "W.P. Labuan",
+      "kawasan_pantai": "Sabah, Sarawak & Labuan",
+      "vesel_enjin_dalam": 25,
+      "vesel_enjin_sangkut": 331,
+      "jumlah_vesel": 356
+    },
+    {
+      "tahun": 2016,
+      "negeri": "Johor",
+      "kawasan_pantai": "Pantai Timur Semenanjung",
+      "vesel_enjin_dalam": 700,
+      "vesel_enjin_sangkut": 1471,
+      "jumlah_vesel": 2171
+    },
+    {
+      "tahun": 2016,
+      "negeri": "Kelantan",
+      "kawasan_pantai": "Pantai Timur Semenanjung",
+      "vesel_enjin_dalam": 913,
+      "vesel_enjin_sangkut": 973,
+      "jumlah_vesel": 1886
+    },
+    {
+      "tahun": 2016,
+      "negeri": "Pahang",
+      "kawasan_pantai": "Pantai Timur Semenanjung",
+      "vesel_enjin_dalam": 930,
+      "vesel_enjin_sangkut": 1067,
+      "jumlah_vesel": 1997
+    },
+    {
+      "tahun": 2016,
+      "negeri": "Terengganu",
+      "kawasan_pantai": "Pantai Timur Semenanjung",
+      "vesel_enjin_dalam": 1292,
+      "vesel_enjin_sangkut": 1714,
+      "jumlah_vesel": 3006
+    },
+    {
+      "tahun": 2016,
+      "negeri": "Johor",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 438,
+      "vesel_enjin_sangkut": 2279,
+      "jumlah_vesel": 2717
+    },
+    {
+      "tahun": 2016,
+      "negeri": "Kedah",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 666,
+      "vesel_enjin_sangkut": 4482,
+      "jumlah_vesel": 5148
+    },
+    {
+      "tahun": 2016,
+      "negeri": "Melaka",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 89,
+      "vesel_enjin_sangkut": 807,
+      "jumlah_vesel": 896
+    },
+    {
+      "tahun": 2016,
+      "negeri": "Negeri Sembilan",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 27,
+      "vesel_enjin_sangkut": 348,
+      "jumlah_vesel": 375
+    },
+    {
+      "tahun": 2016,
+      "negeri": "Perak",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 2593,
+      "vesel_enjin_sangkut": 766,
+      "jumlah_vesel": 3359
+    },
+    {
+      "tahun": 2016,
+      "negeri": "Perlis",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 437,
+      "vesel_enjin_sangkut": 512,
+      "jumlah_vesel": 949
+    },
+    {
+      "tahun": 2016,
+      "negeri": "Pulau Pinang",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 442,
+      "vesel_enjin_sangkut": 2463,
+      "jumlah_vesel": 2905
+    },
+    {
+      "tahun": 2016,
+      "negeri": "Selangor",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 1335,
+      "vesel_enjin_sangkut": 2258,
+      "jumlah_vesel": 3593
+    },
+    {
+      "tahun": 2017,
+      "negeri": "Malaysia",
+      "kawasan_pantai": "Semua",
+      "vesel_enjin_dalam": 15461,
+      "vesel_enjin_sangkut": 34085,
+      "jumlah_vesel": 49546
+    },
+    {
+      "tahun": 2017,
+      "negeri": "Sabah",
+      "kawasan_pantai": "Sabah, Sarawak & Labuan",
+      "vesel_enjin_dalam": 3297,
+      "vesel_enjin_sangkut": 10279,
+      "jumlah_vesel": 13576
+    },
+    {
+      "tahun": 2017,
+      "negeri": "Sarawak",
+      "kawasan_pantai": "Sabah, Sarawak & Labuan",
+      "vesel_enjin_dalam": 2082,
+      "vesel_enjin_sangkut": 4430,
+      "jumlah_vesel": 6512
+    },
+    {
+      "tahun": 2017,
+      "negeri": "W.P. Labuan",
+      "kawasan_pantai": "Sabah, Sarawak & Labuan",
+      "vesel_enjin_dalam": 3,
+      "vesel_enjin_sangkut": 273,
+      "jumlah_vesel": 276
+    },
+    {
+      "tahun": 2017,
+      "negeri": "Johor",
+      "kawasan_pantai": "Pantai Timur Semenanjung",
+      "vesel_enjin_dalam": 700,
+      "vesel_enjin_sangkut": 1458,
+      "jumlah_vesel": 2158
+    },
+    {
+      "tahun": 2017,
+      "negeri": "Kelantan",
+      "kawasan_pantai": "Pantai Timur Semenanjung",
+      "vesel_enjin_dalam": 776,
+      "vesel_enjin_sangkut": 919,
+      "jumlah_vesel": 1695
+    },
+    {
+      "tahun": 2017,
+      "negeri": "Pahang",
+      "kawasan_pantai": "Pantai Timur Semenanjung",
+      "vesel_enjin_dalam": 958,
+      "vesel_enjin_sangkut": 962,
+      "jumlah_vesel": 1920
+    },
+    {
+      "tahun": 2017,
+      "negeri": "Terengganu",
+      "kawasan_pantai": "Pantai Timur Semenanjung",
+      "vesel_enjin_dalam": 1245,
+      "vesel_enjin_sangkut": 1659,
+      "jumlah_vesel": 2904
+    },
+    {
+      "tahun": 2017,
+      "negeri": "Johor",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 450,
+      "vesel_enjin_sangkut": 2282,
+      "jumlah_vesel": 2732
+    },
+    {
+      "tahun": 2017,
+      "negeri": "Kedah",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 1015,
+      "vesel_enjin_sangkut": 3944,
+      "jumlah_vesel": 4959
+    },
+    {
+      "tahun": 2017,
+      "negeri": "Melaka",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 83,
+      "vesel_enjin_sangkut": 756,
+      "jumlah_vesel": 839
+    },
+    {
+      "tahun": 2017,
+      "negeri": "Negeri Sembilan",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 26,
+      "vesel_enjin_sangkut": 341,
+      "jumlah_vesel": 367
+    },
+    {
+      "tahun": 2017,
+      "negeri": "Perak",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 2753,
+      "vesel_enjin_sangkut": 1268,
+      "jumlah_vesel": 4021
+    },
+    {
+      "tahun": 2017,
+      "negeri": "Perlis",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 347,
+      "vesel_enjin_sangkut": 465,
+      "jumlah_vesel": 812
+    },
+    {
+      "tahun": 2017,
+      "negeri": "Pulau Pinang",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 438,
+      "vesel_enjin_sangkut": 2462,
+      "jumlah_vesel": 2900
+    },
+    {
+      "tahun": 2017,
+      "negeri": "Selangor",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 1288,
+      "vesel_enjin_sangkut": 2587,
+      "jumlah_vesel": 3875
+    },
+    {
+      "tahun": 2018,
+      "negeri": "Malaysia",
+      "kawasan_pantai": "Semua",
+      "vesel_enjin_dalam": 15285,
+      "vesel_enjin_sangkut": 34067,
+      "jumlah_vesel": 49352
+    },
+    {
+      "tahun": 2018,
+      "negeri": "Sabah",
+      "kawasan_pantai": "Sabah, Sarawak & Labuan",
+      "vesel_enjin_dalam": 3293,
+      "vesel_enjin_sangkut": 10617,
+      "jumlah_vesel": 13910
+    },
+    {
+      "tahun": 2018,
+      "negeri": "Sarawak",
+      "kawasan_pantai": "Sabah, Sarawak & Labuan",
+      "vesel_enjin_dalam": 2156,
+      "vesel_enjin_sangkut": 4174,
+      "jumlah_vesel": 6330
+    },
+    {
+      "tahun": 2018,
+      "negeri": "W.P. Labuan",
+      "kawasan_pantai": "Sabah, Sarawak & Labuan",
+      "vesel_enjin_dalam": 2,
+      "vesel_enjin_sangkut": 273,
+      "jumlah_vesel": 275
+    },
+    {
+      "tahun": 2018,
+      "negeri": "Johor",
+      "kawasan_pantai": "Pantai Timur Semenanjung",
+      "vesel_enjin_dalam": 616,
+      "vesel_enjin_sangkut": 1440,
+      "jumlah_vesel": 2056
+    },
+    {
+      "tahun": 2018,
+      "negeri": "Kelantan",
+      "kawasan_pantai": "Pantai Timur Semenanjung",
+      "vesel_enjin_dalam": 712,
+      "vesel_enjin_sangkut": 877,
+      "jumlah_vesel": 1589
+    },
+    {
+      "tahun": 2018,
+      "negeri": "Pahang",
+      "kawasan_pantai": "Pantai Timur Semenanjung",
+      "vesel_enjin_dalam": 912,
+      "vesel_enjin_sangkut": 893,
+      "jumlah_vesel": 1805
+    },
+    {
+      "tahun": 2018,
+      "negeri": "Terengganu",
+      "kawasan_pantai": "Pantai Timur Semenanjung",
+      "vesel_enjin_dalam": 1156,
+      "vesel_enjin_sangkut": 1422,
+      "jumlah_vesel": 2578
+    },
+    {
+      "tahun": 2018,
+      "negeri": "Johor",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 434,
+      "vesel_enjin_sangkut": 2263,
+      "jumlah_vesel": 2697
+    },
+    {
+      "tahun": 2018,
+      "negeri": "Kedah",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 929,
+      "vesel_enjin_sangkut": 4028,
+      "jumlah_vesel": 4957
+    },
+    {
+      "tahun": 2018,
+      "negeri": "Melaka",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 79,
+      "vesel_enjin_sangkut": 734,
+      "jumlah_vesel": 813
+    },
+    {
+      "tahun": 2018,
+      "negeri": "Negeri Sembilan",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 24,
+      "vesel_enjin_sangkut": 329,
+      "jumlah_vesel": 353
+    },
+    {
+      "tahun": 2018,
+      "negeri": "Perak",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 2906,
+      "vesel_enjin_sangkut": 1955,
+      "jumlah_vesel": 4861
+    },
+    {
+      "tahun": 2018,
+      "negeri": "Perlis",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 285,
+      "vesel_enjin_sangkut": 439,
+      "jumlah_vesel": 724
+    },
+    {
+      "tahun": 2018,
+      "negeri": "Pulau Pinang",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 435,
+      "vesel_enjin_sangkut": 2444,
+      "jumlah_vesel": 2879
+    },
+    {
+      "tahun": 2018,
+      "negeri": "Selangor",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 1346,
+      "vesel_enjin_sangkut": 2179,
+      "jumlah_vesel": 3525
+    },
+    {
+      "tahun": 2019,
+      "negeri": "Malaysia",
+      "kawasan_pantai": "Semua",
+      "vesel_enjin_dalam": 15412,
+      "vesel_enjin_sangkut": 32378,
+      "jumlah_vesel": 47790
+    },
+    {
+      "tahun": 2019,
+      "negeri": "Sabah",
+      "kawasan_pantai": "Sabah, Sarawak & Labuan",
+      "vesel_enjin_dalam": 3296,
+      "vesel_enjin_sangkut": 11142,
+      "jumlah_vesel": 14438
+    },
+    {
+      "tahun": 2019,
+      "negeri": "Sarawak",
+      "kawasan_pantai": "Sabah, Sarawak & Labuan",
+      "vesel_enjin_dalam": 2295,
+      "vesel_enjin_sangkut": 3148,
+      "jumlah_vesel": 5443
+    },
+    {
+      "tahun": 2019,
+      "negeri": "W.P. Labuan",
+      "kawasan_pantai": "Sabah, Sarawak & Labuan",
+      "vesel_enjin_dalam": 1,
+      "vesel_enjin_sangkut": 224,
+      "jumlah_vesel": 225
+    },
+    {
+      "tahun": 2019,
+      "negeri": "Johor",
+      "kawasan_pantai": "Pantai Timur Semenanjung",
+      "vesel_enjin_dalam": 616,
+      "vesel_enjin_sangkut": 1440,
+      "jumlah_vesel": 2056
+    },
+    {
+      "tahun": 2019,
+      "negeri": "Kelantan",
+      "kawasan_pantai": "Pantai Timur Semenanjung",
+      "vesel_enjin_dalam": 667,
+      "vesel_enjin_sangkut": 744,
+      "jumlah_vesel": 1411
+    },
+    {
+      "tahun": 2019,
+      "negeri": "Pahang",
+      "kawasan_pantai": "Pantai Timur Semenanjung",
+      "vesel_enjin_dalam": 901,
+      "vesel_enjin_sangkut": 674,
+      "jumlah_vesel": 1575
+    },
+    {
+      "tahun": 2019,
+      "negeri": "Terengganu",
+      "kawasan_pantai": "Pantai Timur Semenanjung",
+      "vesel_enjin_dalam": 1156,
+      "vesel_enjin_sangkut": 1398,
+      "jumlah_vesel": 2554
+    },
+    {
+      "tahun": 2019,
+      "negeri": "Johor",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 434,
+      "vesel_enjin_sangkut": 2263,
+      "jumlah_vesel": 2697
+    },
+    {
+      "tahun": 2019,
+      "negeri": "Kedah",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 952,
+      "vesel_enjin_sangkut": 3766,
+      "jumlah_vesel": 4718
+    },
+    {
+      "tahun": 2019,
+      "negeri": "Melaka",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 72,
+      "vesel_enjin_sangkut": 679,
+      "jumlah_vesel": 751
+    },
+    {
+      "tahun": 2019,
+      "negeri": "Negeri Sembilan",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 21,
+      "vesel_enjin_sangkut": 301,
+      "jumlah_vesel": 322
+    },
+    {
+      "tahun": 2019,
+      "negeri": "Perak",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 3153,
+      "vesel_enjin_sangkut": 2190,
+      "jumlah_vesel": 5343
+    },
+    {
+      "tahun": 2019,
+      "negeri": "Perlis",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 239,
+      "vesel_enjin_sangkut": 381,
+      "jumlah_vesel": 620
+    },
+    {
+      "tahun": 2019,
+      "negeri": "Pulau Pinang",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 315,
+      "vesel_enjin_sangkut": 2107,
+      "jumlah_vesel": 2422
+    },
+    {
+      "tahun": 2019,
+      "negeri": "Selangor",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 1294,
+      "vesel_enjin_sangkut": 1921,
+      "jumlah_vesel": 3215
+    },
+    {
+      "tahun": 2020,
+      "negeri": "Malaysia",
+      "kawasan_pantai": "Semua",
+      "vesel_enjin_dalam": 14587,
+      "vesel_enjin_sangkut": 31128,
+      "jumlah_vesel": 45715
+    },
+    {
+      "tahun": 2020,
+      "negeri": "Sabah",
+      "kawasan_pantai": "Sabah, Sarawak & Labuan",
+      "vesel_enjin_dalam": 3296,
+      "vesel_enjin_sangkut": 11227,
+      "jumlah_vesel": 14523
+    },
+    {
+      "tahun": 2020,
+      "negeri": "Sarawak",
+      "kawasan_pantai": "Sabah, Sarawak & Labuan",
+      "vesel_enjin_dalam": 1958,
+      "vesel_enjin_sangkut": 3145,
+      "jumlah_vesel": 5103
+    },
+    {
+      "tahun": 2020,
+      "negeri": "W.P. Labuan",
+      "kawasan_pantai": "Sabah, Sarawak & Labuan",
+      "vesel_enjin_dalam": 3,
+      "vesel_enjin_sangkut": 259,
+      "jumlah_vesel": 262
+    },
+    {
+      "tahun": 2020,
+      "negeri": "Johor",
+      "kawasan_pantai": "Pantai Timur Semenanjung",
+      "vesel_enjin_dalam": 522,
+      "vesel_enjin_sangkut": 1419,
+      "jumlah_vesel": 1941
+    },
+    {
+      "tahun": 2020,
+      "negeri": "Kelantan",
+      "kawasan_pantai": "Pantai Timur Semenanjung",
+      "vesel_enjin_dalam": 614,
+      "vesel_enjin_sangkut": 691,
+      "jumlah_vesel": 1305
+    },
+    {
+      "tahun": 2020,
+      "negeri": "Pahang",
+      "kawasan_pantai": "Pantai Timur Semenanjung",
+      "vesel_enjin_dalam": 870,
+      "vesel_enjin_sangkut": 761,
+      "jumlah_vesel": 1631
+    },
+    {
+      "tahun": 2020,
+      "negeri": "Terengganu",
+      "kawasan_pantai": "Pantai Timur Semenanjung",
+      "vesel_enjin_dalam": 1140,
+      "vesel_enjin_sangkut": 1305,
+      "jumlah_vesel": 2445
+    },
+    {
+      "tahun": 2020,
+      "negeri": "Johor",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 383,
+      "vesel_enjin_sangkut": 1910,
+      "jumlah_vesel": 2293
+    },
+    {
+      "tahun": 2020,
+      "negeri": "Kedah",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 914,
+      "vesel_enjin_sangkut": 2958,
+      "jumlah_vesel": 3872
+    },
+    {
+      "tahun": 2020,
+      "negeri": "Melaka",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 72,
+      "vesel_enjin_sangkut": 656,
+      "jumlah_vesel": 728
+    },
+    {
+      "tahun": 2020,
+      "negeri": "Negeri Sembilan",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 21,
+      "vesel_enjin_sangkut": 291,
+      "jumlah_vesel": 312
+    },
+    {
+      "tahun": 2020,
+      "negeri": "Perak",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 3130,
+      "vesel_enjin_sangkut": 2163,
+      "jumlah_vesel": 5293
+    },
+    {
+      "tahun": 2020,
+      "negeri": "Perlis",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 200,
+      "vesel_enjin_sangkut": 363,
+      "jumlah_vesel": 563
+    },
+    {
+      "tahun": 2020,
+      "negeri": "Pulau Pinang",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 282,
+      "vesel_enjin_sangkut": 2062,
+      "jumlah_vesel": 2344
+    },
+    {
+      "tahun": 2020,
+      "negeri": "Selangor",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 1182,
+      "vesel_enjin_sangkut": 1918,
+      "jumlah_vesel": 3100
+    },
+    {
+      "tahun": 2021,
+      "negeri": "Malaysia",
+      "kawasan_pantai": "Semua",
+      "vesel_enjin_dalam": 13859,
+      "vesel_enjin_sangkut": 31545,
+      "jumlah_vesel": 45404
+    },
+    {
+      "tahun": 2021,
+      "negeri": "Sabah",
+      "kawasan_pantai": "Sabah, Sarawak & Labuan",
+      "vesel_enjin_dalam": 3292,
+      "vesel_enjin_sangkut": 11398,
+      "jumlah_vesel": 14690
+    },
+    {
+      "tahun": 2021,
+      "negeri": "Sarawak",
+      "kawasan_pantai": "Sabah, Sarawak & Labuan",
+      "vesel_enjin_dalam": 1677,
+      "vesel_enjin_sangkut": 3202,
+      "jumlah_vesel": 4879
+    },
+    {
+      "tahun": 2021,
+      "negeri": "W.P. Labuan",
+      "kawasan_pantai": "Sabah, Sarawak & Labuan",
+      "vesel_enjin_dalam": 1,
+      "vesel_enjin_sangkut": 356,
+      "jumlah_vesel": 357
+    },
+    {
+      "tahun": 2021,
+      "negeri": "Johor",
+      "kawasan_pantai": "Pantai Timur Semenanjung",
+      "vesel_enjin_dalam": 658,
+      "vesel_enjin_sangkut": 1098,
+      "jumlah_vesel": 1756
+    },
+    {
+      "tahun": 2021,
+      "negeri": "Kelantan",
+      "kawasan_pantai": "Pantai Timur Semenanjung",
+      "vesel_enjin_dalam": 582,
+      "vesel_enjin_sangkut": 728,
+      "jumlah_vesel": 1310
+    },
+    {
+      "tahun": 2021,
+      "negeri": "Pahang",
+      "kawasan_pantai": "Pantai Timur Semenanjung",
+      "vesel_enjin_dalam": 723,
+      "vesel_enjin_sangkut": 670,
+      "jumlah_vesel": 1393
+    },
+    {
+      "tahun": 2021,
+      "negeri": "Terengganu",
+      "kawasan_pantai": "Pantai Timur Semenanjung",
+      "vesel_enjin_dalam": 1063,
+      "vesel_enjin_sangkut": 1735,
+      "jumlah_vesel": 2798
+    },
+    {
+      "tahun": 2021,
+      "negeri": "Johor",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 403,
+      "vesel_enjin_sangkut": 1788,
+      "jumlah_vesel": 2191
+    },
+    {
+      "tahun": 2021,
+      "negeri": "Kedah",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 916,
+      "vesel_enjin_sangkut": 3032,
+      "jumlah_vesel": 3948
+    },
+    {
+      "tahun": 2021,
+      "negeri": "Melaka",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 67,
+      "vesel_enjin_sangkut": 767,
+      "jumlah_vesel": 834
+    },
+    {
+      "tahun": 2021,
+      "negeri": "Negeri Sembilan",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 22,
+      "vesel_enjin_sangkut": 303,
+      "jumlah_vesel": 325
+    },
+    {
+      "tahun": 2021,
+      "negeri": "Perak",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 2700,
+      "vesel_enjin_sangkut": 2291,
+      "jumlah_vesel": 4991
+    },
+    {
+      "tahun": 2021,
+      "negeri": "Perlis",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 170,
+      "vesel_enjin_sangkut": 299,
+      "jumlah_vesel": 469
+    },
+    {
+      "tahun": 2021,
+      "negeri": "Pulau Pinang",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 278,
+      "vesel_enjin_sangkut": 2233,
+      "jumlah_vesel": 2511
+    },
+    {
+      "tahun": 2021,
+      "negeri": "Selangor",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 1307,
+      "vesel_enjin_sangkut": 1645,
+      "jumlah_vesel": 2952
+    },
+    {
+      "tahun": 2022,
+      "negeri": "Malaysia",
+      "kawasan_pantai": "Semua",
+      "vesel_enjin_dalam": 13794,
+      "vesel_enjin_sangkut": 31722,
+      "jumlah_vesel": 45516
+    },
+    {
+      "tahun": 2022,
+      "negeri": "Sabah",
+      "kawasan_pantai": "Sabah, Sarawak & Labuan",
+      "vesel_enjin_dalam": 3260,
+      "vesel_enjin_sangkut": 11721,
+      "jumlah_vesel": 14981
+    },
+    {
+      "tahun": 2022,
+      "negeri": "Sarawak",
+      "kawasan_pantai": "Sabah, Sarawak & Labuan",
+      "vesel_enjin_dalam": 1552,
+      "vesel_enjin_sangkut": 3439,
+      "jumlah_vesel": 4991
+    },
+    {
+      "tahun": 2022,
+      "negeri": "W.P. Labuan",
+      "kawasan_pantai": "Sabah, Sarawak & Labuan",
+      "vesel_enjin_dalam": 0,
+      "vesel_enjin_sangkut": 335,
+      "jumlah_vesel": 335
+    },
+    {
+      "tahun": 2022,
+      "negeri": "Johor",
+      "kawasan_pantai": "Pantai Timur Semenanjung",
+      "vesel_enjin_dalam": 514,
+      "vesel_enjin_sangkut": 1017,
+      "jumlah_vesel": 1531
+    },
+    {
+      "tahun": 2022,
+      "negeri": "Kelantan",
+      "kawasan_pantai": "Pantai Timur Semenanjung",
+      "vesel_enjin_dalam": 605,
+      "vesel_enjin_sangkut": 734,
+      "jumlah_vesel": 1339
+    },
+    {
+      "tahun": 2022,
+      "negeri": "Pahang",
+      "kawasan_pantai": "Pantai Timur Semenanjung",
+      "vesel_enjin_dalam": 835,
+      "vesel_enjin_sangkut": 661,
+      "jumlah_vesel": 1496
+    },
+    {
+      "tahun": 2022,
+      "negeri": "Terengganu",
+      "kawasan_pantai": "Pantai Timur Semenanjung",
+      "vesel_enjin_dalam": 1025,
+      "vesel_enjin_sangkut": 1687,
+      "jumlah_vesel": 2712
+    },
+    {
+      "tahun": 2022,
+      "negeri": "Johor",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 372,
+      "vesel_enjin_sangkut": 1771,
+      "jumlah_vesel": 2143
+    },
+    {
+      "tahun": 2022,
+      "negeri": "Kedah",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 836,
+      "vesel_enjin_sangkut": 3061,
+      "jumlah_vesel": 3897
+    },
+    {
+      "tahun": 2022,
+      "negeri": "Melaka",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 58,
+      "vesel_enjin_sangkut": 742,
+      "jumlah_vesel": 800
+    },
+    {
+      "tahun": 2022,
+      "negeri": "Negeri Sembilan",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 22,
+      "vesel_enjin_sangkut": 327,
+      "jumlah_vesel": 349
+    },
+    {
+      "tahun": 2022,
+      "negeri": "Perak",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 2990,
+      "vesel_enjin_sangkut": 2219,
+      "jumlah_vesel": 5209
+    },
+    {
+      "tahun": 2022,
+      "negeri": "Perlis",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 134,
+      "vesel_enjin_sangkut": 309,
+      "jumlah_vesel": 443
+    },
+    {
+      "tahun": 2022,
+      "negeri": "Pulau Pinang",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 275,
+      "vesel_enjin_sangkut": 2018,
+      "jumlah_vesel": 2293
+    },
+    {
+      "tahun": 2022,
+      "negeri": "Selangor",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 1316,
+      "vesel_enjin_sangkut": 1681,
+      "jumlah_vesel": 2997
+    },
+    {
+      "tahun": 2023,
+      "negeri": "Malaysia",
+      "kawasan_pantai": "Semua",
+      "vesel_enjin_dalam": 13774,
+      "vesel_enjin_sangkut": 32300,
+      "jumlah_vesel": 46074
+    },
+    {
+      "tahun": 2023,
+      "negeri": "Sabah",
+      "kawasan_pantai": "Sabah, Sarawak & Labuan",
+      "vesel_enjin_dalam": 3281,
+      "vesel_enjin_sangkut": 12100,
+      "jumlah_vesel": 15381
+    },
+    {
+      "tahun": 2023,
+      "negeri": "Sarawak",
+      "kawasan_pantai": "Sabah, Sarawak & Labuan",
+      "vesel_enjin_dalam": 1500,
+      "vesel_enjin_sangkut": 3306,
+      "jumlah_vesel": 4806
+    },
+    {
+      "tahun": 2023,
+      "negeri": "W.P. Labuan",
+      "kawasan_pantai": "Sabah, Sarawak & Labuan",
+      "vesel_enjin_dalam": 0,
+      "vesel_enjin_sangkut": 280,
+      "jumlah_vesel": 280
+    },
+    {
+      "tahun": 2023,
+      "negeri": "Johor",
+      "kawasan_pantai": "Pantai Timur Semenanjung",
+      "vesel_enjin_dalam": 529,
+      "vesel_enjin_sangkut": 1202,
+      "jumlah_vesel": 1731
+    },
+    {
+      "tahun": 2023,
+      "negeri": "Kelantan",
+      "kawasan_pantai": "Pantai Timur Semenanjung",
+      "vesel_enjin_dalam": 609,
+      "vesel_enjin_sangkut": 708,
+      "jumlah_vesel": 1317
+    },
+    {
+      "tahun": 2023,
+      "negeri": "Pahang",
+      "kawasan_pantai": "Pantai Timur Semenanjung",
+      "vesel_enjin_dalam": 879,
+      "vesel_enjin_sangkut": 652,
+      "jumlah_vesel": 1531
+    },
+    {
+      "tahun": 2023,
+      "negeri": "Terengganu",
+      "kawasan_pantai": "Pantai Timur Semenanjung",
+      "vesel_enjin_dalam": 1048,
+      "vesel_enjin_sangkut": 1630,
+      "jumlah_vesel": 2678
+    },
+    {
+      "tahun": 2023,
+      "negeri": "Johor",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 392,
+      "vesel_enjin_sangkut": 2062,
+      "jumlah_vesel": 2454
+    },
+    {
+      "tahun": 2023,
+      "negeri": "Kedah",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 821,
+      "vesel_enjin_sangkut": 2988,
+      "jumlah_vesel": 3809
+    },
+    {
+      "tahun": 2023,
+      "negeri": "Melaka",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 62,
+      "vesel_enjin_sangkut": 766,
+      "jumlah_vesel": 828
+    },
+    {
+      "tahun": 2023,
+      "negeri": "Negeri Sembilan",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 22,
+      "vesel_enjin_sangkut": 337,
+      "jumlah_vesel": 359
+    },
+    {
+      "tahun": 2023,
+      "negeri": "Perak",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 3030,
+      "vesel_enjin_sangkut": 2268,
+      "jumlah_vesel": 5298
+    },
+    {
+      "tahun": 2023,
+      "negeri": "Perlis",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 168,
+      "vesel_enjin_sangkut": 318,
+      "jumlah_vesel": 486
+    },
+    {
+      "tahun": 2023,
+      "negeri": "Pulau Pinang",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 241,
+      "vesel_enjin_sangkut": 2038,
+      "jumlah_vesel": 2279
+    },
+    {
+      "tahun": 2023,
+      "negeri": "Selangor",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 1192,
+      "vesel_enjin_sangkut": 1645,
+      "jumlah_vesel": 2837
+    },
+    {
+      "tahun": 2024,
+      "negeri": "Malaysia",
+      "kawasan_pantai": "Semua",
+      "vesel_enjin_dalam": 12604,
+      "vesel_enjin_sangkut": 29616,
+      "jumlah_vesel": 42220
+    },
+    {
+      "tahun": 2024,
+      "negeri": "Sabah",
+      "kawasan_pantai": "Sabah, Sarawak & Labuan",
+      "vesel_enjin_dalam": 2665,
+      "vesel_enjin_sangkut": 10088,
+      "jumlah_vesel": 12753
+    },
+    {
+      "tahun": 2024,
+      "negeri": "Sarawak",
+      "kawasan_pantai": "Sabah, Sarawak & Labuan",
+      "vesel_enjin_dalam": 1502,
+      "vesel_enjin_sangkut": 3657,
+      "jumlah_vesel": 5159
+    },
+    {
+      "tahun": 2024,
+      "negeri": "W.P. Labuan",
+      "kawasan_pantai": "Sabah, Sarawak & Labuan",
+      "vesel_enjin_dalam": 0,
+      "vesel_enjin_sangkut": 284,
+      "jumlah_vesel": 284
+    },
+    {
+      "tahun": 2024,
+      "negeri": "Johor",
+      "kawasan_pantai": "Pantai Timur Semenanjung",
+      "vesel_enjin_dalam": 486,
+      "vesel_enjin_sangkut": 1084,
+      "jumlah_vesel": 1570
+    },
+    {
+      "tahun": 2024,
+      "negeri": "Kelantan",
+      "kawasan_pantai": "Pantai Timur Semenanjung",
+      "vesel_enjin_dalam": 595,
+      "vesel_enjin_sangkut": 656,
+      "jumlah_vesel": 1251
+    },
+    {
+      "tahun": 2024,
+      "negeri": "Pahang",
+      "kawasan_pantai": "Pantai Timur Semenanjung",
+      "vesel_enjin_dalam": 806,
+      "vesel_enjin_sangkut": 590,
+      "jumlah_vesel": 1396
+    },
+    {
+      "tahun": 2024,
+      "negeri": "Terengganu",
+      "kawasan_pantai": "Pantai Timur Semenanjung",
+      "vesel_enjin_dalam": 1010,
+      "vesel_enjin_sangkut": 1516,
+      "jumlah_vesel": 2526
+    },
+    {
+      "tahun": 2024,
+      "negeri": "Johor",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 360,
+      "vesel_enjin_sangkut": 1892,
+      "jumlah_vesel": 2252
+    },
+    {
+      "tahun": 2024,
+      "negeri": "Kedah",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 846,
+      "vesel_enjin_sangkut": 2886,
+      "jumlah_vesel": 3732
+    },
+    {
+      "tahun": 2024,
+      "negeri": "Melaka",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 60,
+      "vesel_enjin_sangkut": 722,
+      "jumlah_vesel": 782
+    },
+    {
+      "tahun": 2024,
+      "negeri": "Negeri Sembilan",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 23,
+      "vesel_enjin_sangkut": 343,
+      "jumlah_vesel": 366
+    },
+    {
+      "tahun": 2024,
+      "negeri": "Perak",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 2524,
+      "vesel_enjin_sangkut": 2094,
+      "jumlah_vesel": 4618
+    },
+    {
+      "tahun": 2024,
+      "negeri": "Perlis",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 147,
+      "vesel_enjin_sangkut": 314,
+      "jumlah_vesel": 461
+    },
+    {
+      "tahun": 2024,
+      "negeri": "Pulau Pinang",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 248,
+      "vesel_enjin_sangkut": 1920,
+      "jumlah_vesel": 2168
+    },
+    {
+      "tahun": 2024,
+      "negeri": "Selangor",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 1332,
+      "vesel_enjin_sangkut": 1570,
+      "jumlah_vesel": 2902
+    },
+    {
+      "tahun": 2025,
+      "negeri": "Malaysia",
+      "kawasan_pantai": "Semua",
+      "vesel_enjin_dalam": 12201,
+      "vesel_enjin_sangkut": 26845,
+      "jumlah_vesel": 39359
+    },
+    {
+      "tahun": 2025,
+      "negeri": "Sabah",
+      "kawasan_pantai": "Sabah, Sarawak & Labuan",
+      "vesel_enjin_dalam": 2663,
+      "vesel_enjin_sangkut": 10088,
+      "jumlah_vesel": 12751
+    },
+    {
+      "tahun": 2025,
+      "negeri": "Sarawak",
+      "kawasan_pantai": "Sabah, Sarawak & Labuan",
+      "vesel_enjin_dalam": 1304,
+      "vesel_enjin_sangkut": 3002,
+      "jumlah_vesel": 4504
+    },
+    {
+      "tahun": 2025,
+      "negeri": "W.P. Labuan",
+      "kawasan_pantai": "Sabah, Sarawak & Labuan",
+      "vesel_enjin_dalam": 0,
+      "vesel_enjin_sangkut": 275,
+      "jumlah_vesel": 275
+    },
+    {
+      "tahun": 2025,
+      "negeri": "Johor",
+      "kawasan_pantai": "Pantai Timur Semenanjung",
+      "vesel_enjin_dalam": 617,
+      "vesel_enjin_sangkut": 1068,
+      "jumlah_vesel": 1685
+    },
+    {
+      "tahun": 2025,
+      "negeri": "Kelantan",
+      "kawasan_pantai": "Pantai Timur Semenanjung",
+      "vesel_enjin_dalam": 551,
+      "vesel_enjin_sangkut": 614,
+      "jumlah_vesel": 1196
+    },
+    {
+      "tahun": 2025,
+      "negeri": "Pahang",
+      "kawasan_pantai": "Pantai Timur Semenanjung",
+      "vesel_enjin_dalam": 870,
+      "vesel_enjin_sangkut": 619,
+      "jumlah_vesel": 1489
+    },
+    {
+      "tahun": 2025,
+      "negeri": "Terengganu",
+      "kawasan_pantai": "Pantai Timur Semenanjung",
+      "vesel_enjin_dalam": 981,
+      "vesel_enjin_sangkut": 1427,
+      "jumlah_vesel": 2408
+    },
+    {
+      "tahun": 2025,
+      "negeri": "Johor",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 356,
+      "vesel_enjin_sangkut": 1778,
+      "jumlah_vesel": 2134
+    },
+    {
+      "tahun": 2025,
+      "negeri": "Kedah",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 512,
+      "vesel_enjin_sangkut": 1605,
+      "jumlah_vesel": 2117
+    },
+    {
+      "tahun": 2025,
+      "negeri": "Melaka",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 53,
+      "vesel_enjin_sangkut": 671,
+      "jumlah_vesel": 724
+    },
+    {
+      "tahun": 2025,
+      "negeri": "Negeri Sembilan",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 25,
+      "vesel_enjin_sangkut": 344,
+      "jumlah_vesel": 369
+    },
+    {
+      "tahun": 2025,
+      "negeri": "Perak",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 2391,
+      "vesel_enjin_sangkut": 1878,
+      "jumlah_vesel": 4269
+    },
+    {
+      "tahun": 2025,
+      "negeri": "Perlis",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 126,
+      "vesel_enjin_sangkut": 199,
+      "jumlah_vesel": 409
+    },
+    {
+      "tahun": 2025,
+      "negeri": "Pulau Pinang",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 243,
+      "vesel_enjin_sangkut": 2184,
+      "jumlah_vesel": 2427
+    },
+    {
+      "tahun": 2025,
+      "negeri": "Selangor",
+      "kawasan_pantai": "Pantai Barat Semenanjung",
+      "vesel_enjin_dalam": 1509,
+      "vesel_enjin_sangkut": 1093,
+      "jumlah_vesel": 2602
+    }
+  ],
+  "meta": {
+    "title": "Bilangan Vesel Penangkapan Ikan Berlesen mengikut Negeri (2005–2025) - Muat turun percuma",
+    "description": "Bilangan tahunan vesel penangkapan ikan berlesen di Malaysia mengikut negeri dan jenis enjin (enjin dalam dan enjin sangkut; jumlah termasuk semua jenis) bagi tempoh 2005–2025, data Jabatan Perikanan Malaysia. Mengandungi 336 rekod. Muat turun dalam format Excel, CSV, PDF.",
+    "seo_title": "Bilangan Vesel Penangkapan Ikan Berlesen mengikut Negeri (2005–2025) | ListBase",
+    "seo_description": "Muat turun Bilangan Vesel Penangkapan Ikan Berlesen mengikut Negeri (2005–2025) — 336 rekod. Tersedia dalam format Excel, CSV, PDF.",
+    "key_takeaways": [
+      "Mengandungi 336 rekod / 6 medan",
+      "Muat turun percuma dalam format Excel, CSV dan PDF",
+      "Sumber data: https://data.gov.my/data-catalogue/fishing_vessels"
+    ]
+  }
+}
