@@ -1,0 +1,3148 @@
+{
+  "id": "ms-peranti-penggunaan-internet-negeri",
+  "name": "Penggunaan Internet mengikut Jenis Peranti dan Negeri (2019–2025)",
+  "title": "Penggunaan Internet mengikut Jenis Peranti dan Negeri (2019–2025)",
+  "description": "Peratus individu pengguna Internet di Malaysia mengikut jenis peranti yang digunakan (telefon bimbit, komputer, tablet, lain-lain), negeri dan strata bandar/luar bandar, daripada Survei Penggunaan dan Capaian ICT oleh Individu dan Isi Rumah (DOSM).",
+  "category": "tech",
+  "source": "https://data.gov.my/data-catalogue/icths_internet_device",
+  "source_url": "https://data.gov.my/data-catalogue/icths_internet_device",
+  "updated": "2026-12",
+  "record_count": 343,
+  "columns": [
+    {
+      "key": "tahun",
+      "label": "Tahun",
+      "type": "number"
+    },
+    {
+      "key": "negeri",
+      "label": "Negeri",
+      "type": "string"
+    },
+    {
+      "key": "strata",
+      "label": "Strata",
+      "type": "string"
+    },
+    {
+      "key": "telefon_bimbit_pct",
+      "label": "Telefon Bimbit Pct",
+      "type": "number"
+    },
+    {
+      "key": "komputer_pct",
+      "label": "Komputer Pct",
+      "type": "number"
+    },
+    {
+      "key": "tablet_pct",
+      "label": "Tablet Pct",
+      "type": "number"
+    },
+    {
+      "key": "lain_lain_pct",
+      "label": "Lain Lain Pct",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "tahun": 2019,
+      "negeri": "Malaysia",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 99.6,
+      "komputer_pct": 35.6,
+      "tablet_pct": 13,
+      "lain_lain_pct": 7
+    },
+    {
+      "tahun": 2020,
+      "negeri": "Malaysia",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 99.6,
+      "komputer_pct": 37.8,
+      "tablet_pct": 14.1,
+      "lain_lain_pct": 7.4
+    },
+    {
+      "tahun": 2021,
+      "negeri": "Malaysia",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 99.7,
+      "komputer_pct": 45.1,
+      "tablet_pct": 30.9,
+      "lain_lain_pct": 18
+    },
+    {
+      "tahun": 2022,
+      "negeri": "Malaysia",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 98.8,
+      "komputer_pct": 38.4,
+      "tablet_pct": 26.2,
+      "lain_lain_pct": 13.1
+    },
+    {
+      "tahun": 2023,
+      "negeri": "Malaysia",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 99,
+      "komputer_pct": 38.7,
+      "tablet_pct": 26.5,
+      "lain_lain_pct": 13.5
+    },
+    {
+      "tahun": 2024,
+      "negeri": "Malaysia",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 99.3,
+      "komputer_pct": 39,
+      "tablet_pct": 26.9,
+      "lain_lain_pct": 14
+    },
+    {
+      "tahun": 2025,
+      "negeri": "Malaysia",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 99.4,
+      "komputer_pct": 39.5,
+      "tablet_pct": 27.4,
+      "lain_lain_pct": 14.4
+    },
+    {
+      "tahun": 2019,
+      "negeri": "Malaysia",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 99.6,
+      "komputer_pct": 39.6,
+      "tablet_pct": 14.7,
+      "lain_lain_pct": 7.9
+    },
+    {
+      "tahun": 2020,
+      "negeri": "Malaysia",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 99.6,
+      "komputer_pct": 41.7,
+      "tablet_pct": 16,
+      "lain_lain_pct": 8.5
+    },
+    {
+      "tahun": 2021,
+      "negeri": "Malaysia",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 99.7,
+      "komputer_pct": 49.6,
+      "tablet_pct": 33.2,
+      "lain_lain_pct": 19.9
+    },
+    {
+      "tahun": 2022,
+      "negeri": "Malaysia",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 98.8,
+      "komputer_pct": 42.4,
+      "tablet_pct": 28.9,
+      "lain_lain_pct": 15.3
+    },
+    {
+      "tahun": 2023,
+      "negeri": "Malaysia",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 99,
+      "komputer_pct": 42.7,
+      "tablet_pct": 29.2,
+      "lain_lain_pct": 15.6
+    },
+    {
+      "tahun": 2024,
+      "negeri": "Malaysia",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 99.3,
+      "komputer_pct": 43.3,
+      "tablet_pct": 29.7,
+      "lain_lain_pct": 16.2
+    },
+    {
+      "tahun": 2025,
+      "negeri": "Malaysia",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 99.4,
+      "komputer_pct": 43.6,
+      "tablet_pct": 30.1,
+      "lain_lain_pct": 16.5
+    },
+    {
+      "tahun": 2019,
+      "negeri": "Malaysia",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 99.6,
+      "komputer_pct": 18.8,
+      "tablet_pct": 5.6,
+      "lain_lain_pct": 3.2
+    },
+    {
+      "tahun": 2020,
+      "negeri": "Malaysia",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 99.7,
+      "komputer_pct": 21.5,
+      "tablet_pct": 6.4,
+      "lain_lain_pct": 2.7
+    },
+    {
+      "tahun": 2021,
+      "negeri": "Malaysia",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 99.6,
+      "komputer_pct": 28.5,
+      "tablet_pct": 22.5,
+      "lain_lain_pct": 11.1
+    },
+    {
+      "tahun": 2022,
+      "negeri": "Malaysia",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 98.6,
+      "komputer_pct": 25.4,
+      "tablet_pct": 17.7,
+      "lain_lain_pct": 6.2
+    },
+    {
+      "tahun": 2023,
+      "negeri": "Malaysia",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 98.8,
+      "komputer_pct": 26,
+      "tablet_pct": 18.1,
+      "lain_lain_pct": 6.8
+    },
+    {
+      "tahun": 2024,
+      "negeri": "Malaysia",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 99.2,
+      "komputer_pct": 26.7,
+      "tablet_pct": 18.7,
+      "lain_lain_pct": 7.6
+    },
+    {
+      "tahun": 2025,
+      "negeri": "Malaysia",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 99.3,
+      "komputer_pct": 27.2,
+      "tablet_pct": 19.2,
+      "lain_lain_pct": 8
+    },
+    {
+      "tahun": 2019,
+      "negeri": "Johor",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 99.9,
+      "komputer_pct": 29.6,
+      "tablet_pct": 11.1,
+      "lain_lain_pct": 4.2
+    },
+    {
+      "tahun": 2020,
+      "negeri": "Johor",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 99.8,
+      "komputer_pct": 32.5,
+      "tablet_pct": 10.4,
+      "lain_lain_pct": 2.3
+    },
+    {
+      "tahun": 2021,
+      "negeri": "Johor",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 99.8,
+      "komputer_pct": 46.9,
+      "tablet_pct": 30.4,
+      "lain_lain_pct": 12.3
+    },
+    {
+      "tahun": 2022,
+      "negeri": "Johor",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 99.2,
+      "komputer_pct": 44.6,
+      "tablet_pct": 23.2,
+      "lain_lain_pct": 14.2
+    },
+    {
+      "tahun": 2023,
+      "negeri": "Johor",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 99.4,
+      "komputer_pct": 44.7,
+      "tablet_pct": 23.5,
+      "lain_lain_pct": 14.5
+    },
+    {
+      "tahun": 2024,
+      "negeri": "Johor",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 99.7,
+      "komputer_pct": 44.9,
+      "tablet_pct": 24.2,
+      "lain_lain_pct": 15.1
+    },
+    {
+      "tahun": 2025,
+      "negeri": "Johor",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 99.7,
+      "komputer_pct": 45.4,
+      "tablet_pct": 24.5,
+      "lain_lain_pct": 15.4
+    },
+    {
+      "tahun": 2019,
+      "negeri": "Johor",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 99.9,
+      "komputer_pct": 31.5,
+      "tablet_pct": 11.5,
+      "lain_lain_pct": 3.6
+    },
+    {
+      "tahun": 2020,
+      "negeri": "Johor",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 99.7,
+      "komputer_pct": 33.4,
+      "tablet_pct": 10.6,
+      "lain_lain_pct": 2.4
+    },
+    {
+      "tahun": 2021,
+      "negeri": "Johor",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 99.8,
+      "komputer_pct": 51.3,
+      "tablet_pct": 32.5,
+      "lain_lain_pct": 13
+    },
+    {
+      "tahun": 2022,
+      "negeri": "Johor",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 99.2,
+      "komputer_pct": 45.8,
+      "tablet_pct": 23,
+      "lain_lain_pct": 14.8
+    },
+    {
+      "tahun": 2023,
+      "negeri": "Johor",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 99.4,
+      "komputer_pct": 46.1,
+      "tablet_pct": 23.4,
+      "lain_lain_pct": 15.1
+    },
+    {
+      "tahun": 2024,
+      "negeri": "Johor",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 99.7,
+      "komputer_pct": 46.4,
+      "tablet_pct": 24,
+      "lain_lain_pct": 15.6
+    },
+    {
+      "tahun": 2025,
+      "negeri": "Johor",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 99.7,
+      "komputer_pct": 46.8,
+      "tablet_pct": 24.4,
+      "lain_lain_pct": 15.9
+    },
+    {
+      "tahun": 2019,
+      "negeri": "Johor",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 99.8,
+      "komputer_pct": 22.3,
+      "tablet_pct": 9.3,
+      "lain_lain_pct": 6.4
+    },
+    {
+      "tahun": 2020,
+      "negeri": "Johor",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 99.8,
+      "komputer_pct": 29,
+      "tablet_pct": 9.4,
+      "lain_lain_pct": 2.2
+    },
+    {
+      "tahun": 2021,
+      "negeri": "Johor",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 99.9,
+      "komputer_pct": 32.4,
+      "tablet_pct": 23.7,
+      "lain_lain_pct": 10.1
+    },
+    {
+      "tahun": 2022,
+      "negeri": "Johor",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 99.4,
+      "komputer_pct": 40,
+      "tablet_pct": 23.8,
+      "lain_lain_pct": 12.4
+    },
+    {
+      "tahun": 2023,
+      "negeri": "Johor",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 99.6,
+      "komputer_pct": 40.3,
+      "tablet_pct": 24.1,
+      "lain_lain_pct": 12.8
+    },
+    {
+      "tahun": 2024,
+      "negeri": "Johor",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 99.9,
+      "komputer_pct": 40.7,
+      "tablet_pct": 24.7,
+      "lain_lain_pct": 13.6
+    },
+    {
+      "tahun": 2025,
+      "negeri": "Johor",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 99.8,
+      "komputer_pct": 41,
+      "tablet_pct": 25,
+      "lain_lain_pct": 14
+    },
+    {
+      "tahun": 2019,
+      "negeri": "Kedah",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 99.4,
+      "komputer_pct": 25.7,
+      "tablet_pct": 5.5,
+      "lain_lain_pct": 4.4
+    },
+    {
+      "tahun": 2020,
+      "negeri": "Kedah",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 99.6,
+      "komputer_pct": 25.7,
+      "tablet_pct": 5.3,
+      "lain_lain_pct": 3.2
+    },
+    {
+      "tahun": 2021,
+      "negeri": "Kedah",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 99.7,
+      "komputer_pct": 46.4,
+      "tablet_pct": 28.7,
+      "lain_lain_pct": 13
+    },
+    {
+      "tahun": 2022,
+      "negeri": "Kedah",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 99.6,
+      "komputer_pct": 29.5,
+      "tablet_pct": 19.8,
+      "lain_lain_pct": 5.3
+    },
+    {
+      "tahun": 2023,
+      "negeri": "Kedah",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 99.7,
+      "komputer_pct": 30,
+      "tablet_pct": 20.3,
+      "lain_lain_pct": 5.6
+    },
+    {
+      "tahun": 2024,
+      "negeri": "Kedah",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 99.9,
+      "komputer_pct": 30.1,
+      "tablet_pct": 20.7,
+      "lain_lain_pct": 5.9
+    },
+    {
+      "tahun": 2025,
+      "negeri": "Kedah",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 99.8,
+      "komputer_pct": 30.7,
+      "tablet_pct": 21.2,
+      "lain_lain_pct": 6.3
+    },
+    {
+      "tahun": 2019,
+      "negeri": "Kedah",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 99.5,
+      "komputer_pct": 27.8,
+      "tablet_pct": 6.2,
+      "lain_lain_pct": 5
+    },
+    {
+      "tahun": 2020,
+      "negeri": "Kedah",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 99.6,
+      "komputer_pct": 28,
+      "tablet_pct": 6,
+      "lain_lain_pct": 3.9
+    },
+    {
+      "tahun": 2021,
+      "negeri": "Kedah",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 99.7,
+      "komputer_pct": 50.3,
+      "tablet_pct": 29.9,
+      "lain_lain_pct": 14
+    },
+    {
+      "tahun": 2022,
+      "negeri": "Kedah",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 99.7,
+      "komputer_pct": 34.7,
+      "tablet_pct": 24,
+      "lain_lain_pct": 6.5
+    },
+    {
+      "tahun": 2023,
+      "negeri": "Kedah",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 99.8,
+      "komputer_pct": 35,
+      "tablet_pct": 24.3,
+      "lain_lain_pct": 6.8
+    },
+    {
+      "tahun": 2024,
+      "negeri": "Kedah",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 99.9,
+      "komputer_pct": 35.3,
+      "tablet_pct": 25,
+      "lain_lain_pct": 7.1
+    },
+    {
+      "tahun": 2025,
+      "negeri": "Kedah",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 99.8,
+      "komputer_pct": 35.6,
+      "tablet_pct": 25.3,
+      "lain_lain_pct": 7.4
+    },
+    {
+      "tahun": 2019,
+      "negeri": "Kedah",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 99.1,
+      "komputer_pct": 19.2,
+      "tablet_pct": 3.3,
+      "lain_lain_pct": 2.5
+    },
+    {
+      "tahun": 2020,
+      "negeri": "Kedah",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 99.7,
+      "komputer_pct": 19.3,
+      "tablet_pct": 3.2,
+      "lain_lain_pct": 1.1
+    },
+    {
+      "tahun": 2021,
+      "negeri": "Kedah",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 99.7,
+      "komputer_pct": 34.5,
+      "tablet_pct": 25.2,
+      "lain_lain_pct": 9.9
+    },
+    {
+      "tahun": 2022,
+      "negeri": "Kedah",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 99.5,
+      "komputer_pct": 19.2,
+      "tablet_pct": 11.7,
+      "lain_lain_pct": 2.9
+    },
+    {
+      "tahun": 2023,
+      "negeri": "Kedah",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 99.6,
+      "komputer_pct": 19.5,
+      "tablet_pct": 11.9,
+      "lain_lain_pct": 3.2
+    },
+    {
+      "tahun": 2024,
+      "negeri": "Kedah",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 99.8,
+      "komputer_pct": 20,
+      "tablet_pct": 12.4,
+      "lain_lain_pct": 3.6
+    },
+    {
+      "tahun": 2025,
+      "negeri": "Kedah",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 99.8,
+      "komputer_pct": 20.4,
+      "tablet_pct": 12.8,
+      "lain_lain_pct": 4
+    },
+    {
+      "tahun": 2019,
+      "negeri": "Kelantan",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 99.4,
+      "komputer_pct": 21.8,
+      "tablet_pct": 4.5,
+      "lain_lain_pct": 1.4
+    },
+    {
+      "tahun": 2020,
+      "negeri": "Kelantan",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 99.6,
+      "komputer_pct": 22,
+      "tablet_pct": 4.4,
+      "lain_lain_pct": 2.4
+    },
+    {
+      "tahun": 2021,
+      "negeri": "Kelantan",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 99.6,
+      "komputer_pct": 40.6,
+      "tablet_pct": 30.7,
+      "lain_lain_pct": 15.2
+    },
+    {
+      "tahun": 2022,
+      "negeri": "Kelantan",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 97.5,
+      "komputer_pct": 30.8,
+      "tablet_pct": 20.8,
+      "lain_lain_pct": 2.3
+    },
+    {
+      "tahun": 2023,
+      "negeri": "Kelantan",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 97.7,
+      "komputer_pct": 31.1,
+      "tablet_pct": 21,
+      "lain_lain_pct": 2.6
+    },
+    {
+      "tahun": 2024,
+      "negeri": "Kelantan",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 98.2,
+      "komputer_pct": 31.8,
+      "tablet_pct": 21.4,
+      "lain_lain_pct": 3.2
+    },
+    {
+      "tahun": 2025,
+      "negeri": "Kelantan",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 98.6,
+      "komputer_pct": 32.3,
+      "tablet_pct": 21.8,
+      "lain_lain_pct": 3.6
+    },
+    {
+      "tahun": 2019,
+      "negeri": "Kelantan",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 99.3,
+      "komputer_pct": 26.2,
+      "tablet_pct": 5.6,
+      "lain_lain_pct": 2
+    },
+    {
+      "tahun": 2020,
+      "negeri": "Kelantan",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 99.5,
+      "komputer_pct": 25.9,
+      "tablet_pct": 4.9,
+      "lain_lain_pct": 3.2
+    },
+    {
+      "tahun": 2021,
+      "negeri": "Kelantan",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 99.5,
+      "komputer_pct": 45.7,
+      "tablet_pct": 32.8,
+      "lain_lain_pct": 17.2
+    },
+    {
+      "tahun": 2022,
+      "negeri": "Kelantan",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 97.2,
+      "komputer_pct": 35.7,
+      "tablet_pct": 27.4,
+      "lain_lain_pct": 3.3
+    },
+    {
+      "tahun": 2023,
+      "negeri": "Kelantan",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 97.4,
+      "komputer_pct": 36,
+      "tablet_pct": 27.7,
+      "lain_lain_pct": 3.6
+    },
+    {
+      "tahun": 2024,
+      "negeri": "Kelantan",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 97.8,
+      "komputer_pct": 36.8,
+      "tablet_pct": 28.1,
+      "lain_lain_pct": 4.2
+    },
+    {
+      "tahun": 2025,
+      "negeri": "Kelantan",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 98.2,
+      "komputer_pct": 37.2,
+      "tablet_pct": 28.6,
+      "lain_lain_pct": 4.6
+    },
+    {
+      "tahun": 2019,
+      "negeri": "Kelantan",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 99.6,
+      "komputer_pct": 15.9,
+      "tablet_pct": 3,
+      "lain_lain_pct": 0.7
+    },
+    {
+      "tahun": 2020,
+      "negeri": "Kelantan",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 99.6,
+      "komputer_pct": 16.9,
+      "tablet_pct": 3.7,
+      "lain_lain_pct": 1.2
+    },
+    {
+      "tahun": 2021,
+      "negeri": "Kelantan",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 99.8,
+      "komputer_pct": 34.3,
+      "tablet_pct": 28.1,
+      "lain_lain_pct": 12.8
+    },
+    {
+      "tahun": 2022,
+      "negeri": "Kelantan",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 97.8,
+      "komputer_pct": 26.7,
+      "tablet_pct": 15.2,
+      "lain_lain_pct": 1.4
+    },
+    {
+      "tahun": 2023,
+      "negeri": "Kelantan",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 98,
+      "komputer_pct": 27.1,
+      "tablet_pct": 15.5,
+      "lain_lain_pct": 1.7
+    },
+    {
+      "tahun": 2024,
+      "negeri": "Kelantan",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 98.6,
+      "komputer_pct": 27.8,
+      "tablet_pct": 15.8,
+      "lain_lain_pct": 2.4
+    },
+    {
+      "tahun": 2025,
+      "negeri": "Kelantan",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 99,
+      "komputer_pct": 28.2,
+      "tablet_pct": 16.1,
+      "lain_lain_pct": 2.7
+    },
+    {
+      "tahun": 2019,
+      "negeri": "Melaka",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 99.2,
+      "komputer_pct": 28.7,
+      "tablet_pct": 8.4,
+      "lain_lain_pct": 6.9
+    },
+    {
+      "tahun": 2020,
+      "negeri": "Melaka",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 99.5,
+      "komputer_pct": 36.8,
+      "tablet_pct": 10.8,
+      "lain_lain_pct": 6.7
+    },
+    {
+      "tahun": 2021,
+      "negeri": "Melaka",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 99.6,
+      "komputer_pct": 48.7,
+      "tablet_pct": 30.9,
+      "lain_lain_pct": 24.5
+    },
+    {
+      "tahun": 2022,
+      "negeri": "Melaka",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 98.7,
+      "komputer_pct": 30.7,
+      "tablet_pct": 21.5,
+      "lain_lain_pct": 5.5
+    },
+    {
+      "tahun": 2023,
+      "negeri": "Melaka",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 98.9,
+      "komputer_pct": 30.8,
+      "tablet_pct": 21.7,
+      "lain_lain_pct": 5.8
+    },
+    {
+      "tahun": 2024,
+      "negeri": "Melaka",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 99.4,
+      "komputer_pct": 31.2,
+      "tablet_pct": 22.2,
+      "lain_lain_pct": 6.1
+    },
+    {
+      "tahun": 2025,
+      "negeri": "Melaka",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 99.4,
+      "komputer_pct": 31.4,
+      "tablet_pct": 22.3,
+      "lain_lain_pct": 6.5
+    },
+    {
+      "tahun": 2019,
+      "negeri": "Melaka",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 99.2,
+      "komputer_pct": 28.9,
+      "tablet_pct": 8.6,
+      "lain_lain_pct": 7
+    },
+    {
+      "tahun": 2020,
+      "negeri": "Melaka",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 99.6,
+      "komputer_pct": 37.5,
+      "tablet_pct": 10.9,
+      "lain_lain_pct": 7
+    },
+    {
+      "tahun": 2021,
+      "negeri": "Melaka",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 99.6,
+      "komputer_pct": 50.5,
+      "tablet_pct": 31.9,
+      "lain_lain_pct": 25.5
+    },
+    {
+      "tahun": 2022,
+      "negeri": "Melaka",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 98.6,
+      "komputer_pct": 31.7,
+      "tablet_pct": 22.7,
+      "lain_lain_pct": 5.9
+    },
+    {
+      "tahun": 2023,
+      "negeri": "Melaka",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 98.8,
+      "komputer_pct": 32,
+      "tablet_pct": 23,
+      "lain_lain_pct": 6.2
+    },
+    {
+      "tahun": 2024,
+      "negeri": "Melaka",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 99.3,
+      "komputer_pct": 32.4,
+      "tablet_pct": 23.4,
+      "lain_lain_pct": 6.5
+    },
+    {
+      "tahun": 2025,
+      "negeri": "Melaka",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 99.3,
+      "komputer_pct": 32.7,
+      "tablet_pct": 23.7,
+      "lain_lain_pct": 6.9
+    },
+    {
+      "tahun": 2019,
+      "negeri": "Melaka",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 98,
+      "komputer_pct": 24.8,
+      "tablet_pct": 5.5,
+      "lain_lain_pct": 5.2
+    },
+    {
+      "tahun": 2020,
+      "negeri": "Melaka",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 99,
+      "komputer_pct": 26.5,
+      "tablet_pct": 9.1,
+      "lain_lain_pct": 2.9
+    },
+    {
+      "tahun": 2021,
+      "negeri": "Melaka",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 99,
+      "komputer_pct": 25.1,
+      "tablet_pct": 17.5,
+      "lain_lain_pct": 12
+    },
+    {
+      "tahun": 2022,
+      "negeri": "Melaka",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 99.7,
+      "komputer_pct": 20,
+      "tablet_pct": 10.1,
+      "lain_lain_pct": 1.9
+    },
+    {
+      "tahun": 2023,
+      "negeri": "Melaka",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 99.8,
+      "komputer_pct": 20.3,
+      "tablet_pct": 10.4,
+      "lain_lain_pct": 2.4
+    },
+    {
+      "tahun": 2024,
+      "negeri": "Melaka",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 99.9,
+      "komputer_pct": 20.7,
+      "tablet_pct": 11,
+      "lain_lain_pct": 2.7
+    },
+    {
+      "tahun": 2025,
+      "negeri": "Melaka",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 100,
+      "komputer_pct": 21,
+      "tablet_pct": 11.1,
+      "lain_lain_pct": 3
+    },
+    {
+      "tahun": 2019,
+      "negeri": "Negeri Sembilan",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 99.5,
+      "komputer_pct": 31.2,
+      "tablet_pct": 11.1,
+      "lain_lain_pct": 8.1
+    },
+    {
+      "tahun": 2020,
+      "negeri": "Negeri Sembilan",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 99.5,
+      "komputer_pct": 34.7,
+      "tablet_pct": 14.1,
+      "lain_lain_pct": 4.1
+    },
+    {
+      "tahun": 2021,
+      "negeri": "Negeri Sembilan",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 99.8,
+      "komputer_pct": 50.6,
+      "tablet_pct": 30,
+      "lain_lain_pct": 19.2
+    },
+    {
+      "tahun": 2022,
+      "negeri": "Negeri Sembilan",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 99.7,
+      "komputer_pct": 31,
+      "tablet_pct": 21.2,
+      "lain_lain_pct": 1.8
+    },
+    {
+      "tahun": 2023,
+      "negeri": "Negeri Sembilan",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 99.8,
+      "komputer_pct": 31.5,
+      "tablet_pct": 21.7,
+      "lain_lain_pct": 2.2
+    },
+    {
+      "tahun": 2024,
+      "negeri": "Negeri Sembilan",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 99.9,
+      "komputer_pct": 31.5,
+      "tablet_pct": 21.9,
+      "lain_lain_pct": 2.6
+    },
+    {
+      "tahun": 2025,
+      "negeri": "Negeri Sembilan",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 99.9,
+      "komputer_pct": 32.2,
+      "tablet_pct": 22.4,
+      "lain_lain_pct": 2.9
+    },
+    {
+      "tahun": 2019,
+      "negeri": "Negeri Sembilan",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 99.4,
+      "komputer_pct": 36.1,
+      "tablet_pct": 13.5,
+      "lain_lain_pct": 9.4
+    },
+    {
+      "tahun": 2020,
+      "negeri": "Negeri Sembilan",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 99.4,
+      "komputer_pct": 37.7,
+      "tablet_pct": 16,
+      "lain_lain_pct": 5
+    },
+    {
+      "tahun": 2021,
+      "negeri": "Negeri Sembilan",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 99.8,
+      "komputer_pct": 57.1,
+      "tablet_pct": 34.1,
+      "lain_lain_pct": 22
+    },
+    {
+      "tahun": 2022,
+      "negeri": "Negeri Sembilan",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 99.9,
+      "komputer_pct": 35.4,
+      "tablet_pct": 24.1,
+      "lain_lain_pct": 2.1
+    },
+    {
+      "tahun": 2023,
+      "negeri": "Negeri Sembilan",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 99.9,
+      "komputer_pct": 35.7,
+      "tablet_pct": 24.4,
+      "lain_lain_pct": 2.5
+    },
+    {
+      "tahun": 2024,
+      "negeri": "Negeri Sembilan",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 100,
+      "komputer_pct": 36.2,
+      "tablet_pct": 24.9,
+      "lain_lain_pct": 2.8
+    },
+    {
+      "tahun": 2025,
+      "negeri": "Negeri Sembilan",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 100,
+      "komputer_pct": 36.5,
+      "tablet_pct": 25.2,
+      "lain_lain_pct": 3.1
+    },
+    {
+      "tahun": 2019,
+      "negeri": "Negeri Sembilan",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 99.9,
+      "komputer_pct": 16,
+      "tablet_pct": 3.7,
+      "lain_lain_pct": 4
+    },
+    {
+      "tahun": 2020,
+      "negeri": "Negeri Sembilan",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 99.8,
+      "komputer_pct": 23.5,
+      "tablet_pct": 7.3,
+      "lain_lain_pct": 0.8
+    },
+    {
+      "tahun": 2021,
+      "negeri": "Negeri Sembilan",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 99.8,
+      "komputer_pct": 30.6,
+      "tablet_pct": 17.6,
+      "lain_lain_pct": 10.5
+    },
+    {
+      "tahun": 2022,
+      "negeri": "Negeri Sembilan",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 99.3,
+      "komputer_pct": 20.8,
+      "tablet_pct": 14.7,
+      "lain_lain_pct": 1.2
+    },
+    {
+      "tahun": 2023,
+      "negeri": "Negeri Sembilan",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 99.5,
+      "komputer_pct": 21.1,
+      "tablet_pct": 15,
+      "lain_lain_pct": 1.7
+    },
+    {
+      "tahun": 2024,
+      "negeri": "Negeri Sembilan",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 99.8,
+      "komputer_pct": 21.6,
+      "tablet_pct": 15.4,
+      "lain_lain_pct": 2.1
+    },
+    {
+      "tahun": 2025,
+      "negeri": "Negeri Sembilan",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 99.9,
+      "komputer_pct": 22,
+      "tablet_pct": 15.8,
+      "lain_lain_pct": 2.5
+    },
+    {
+      "tahun": 2019,
+      "negeri": "Pahang",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 99.5,
+      "komputer_pct": 31.2,
+      "tablet_pct": 8.4,
+      "lain_lain_pct": 5.5
+    },
+    {
+      "tahun": 2020,
+      "negeri": "Pahang",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 99.4,
+      "komputer_pct": 31.9,
+      "tablet_pct": 9.1,
+      "lain_lain_pct": 2.5
+    },
+    {
+      "tahun": 2021,
+      "negeri": "Pahang",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 99.6,
+      "komputer_pct": 40.8,
+      "tablet_pct": 30.3,
+      "lain_lain_pct": 17.5
+    },
+    {
+      "tahun": 2022,
+      "negeri": "Pahang",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 98.6,
+      "komputer_pct": 32,
+      "tablet_pct": 22.8,
+      "lain_lain_pct": 2.7
+    },
+    {
+      "tahun": 2023,
+      "negeri": "Pahang",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 98.6,
+      "komputer_pct": 32.3,
+      "tablet_pct": 23.2,
+      "lain_lain_pct": 3.4
+    },
+    {
+      "tahun": 2024,
+      "negeri": "Pahang",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 99.1,
+      "komputer_pct": 32.7,
+      "tablet_pct": 23.7,
+      "lain_lain_pct": 4
+    },
+    {
+      "tahun": 2025,
+      "negeri": "Pahang",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 99.2,
+      "komputer_pct": 32.9,
+      "tablet_pct": 23.9,
+      "lain_lain_pct": 4.4
+    },
+    {
+      "tahun": 2019,
+      "negeri": "Pahang",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 99.6,
+      "komputer_pct": 37.7,
+      "tablet_pct": 9.5,
+      "lain_lain_pct": 5.4
+    },
+    {
+      "tahun": 2020,
+      "negeri": "Pahang",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 99.4,
+      "komputer_pct": 38.2,
+      "tablet_pct": 10.8,
+      "lain_lain_pct": 3.2
+    },
+    {
+      "tahun": 2021,
+      "negeri": "Pahang",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 99.7,
+      "komputer_pct": 48.8,
+      "tablet_pct": 34.7,
+      "lain_lain_pct": 20.9
+    },
+    {
+      "tahun": 2022,
+      "negeri": "Pahang",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 99.4,
+      "komputer_pct": 37.4,
+      "tablet_pct": 28.7,
+      "lain_lain_pct": 3.9
+    },
+    {
+      "tahun": 2023,
+      "negeri": "Pahang",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 99.5,
+      "komputer_pct": 37.8,
+      "tablet_pct": 29.5,
+      "lain_lain_pct": 4.5
+    },
+    {
+      "tahun": 2024,
+      "negeri": "Pahang",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 99.9,
+      "komputer_pct": 38.3,
+      "tablet_pct": 30,
+      "lain_lain_pct": 5.3
+    },
+    {
+      "tahun": 2025,
+      "negeri": "Pahang",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 99.9,
+      "komputer_pct": 38.6,
+      "tablet_pct": 30.4,
+      "lain_lain_pct": 5.6
+    },
+    {
+      "tahun": 2019,
+      "negeri": "Pahang",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 99.2,
+      "komputer_pct": 19.2,
+      "tablet_pct": 6.4,
+      "lain_lain_pct": 5.6
+    },
+    {
+      "tahun": 2020,
+      "negeri": "Pahang",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 99.5,
+      "komputer_pct": 20.5,
+      "tablet_pct": 6.1,
+      "lain_lain_pct": 1.2
+    },
+    {
+      "tahun": 2021,
+      "negeri": "Pahang",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 99.5,
+      "komputer_pct": 28.1,
+      "tablet_pct": 23.4,
+      "lain_lain_pct": 12.1
+    },
+    {
+      "tahun": 2022,
+      "negeri": "Pahang",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 97.6,
+      "komputer_pct": 25.6,
+      "tablet_pct": 15.7,
+      "lain_lain_pct": 1.3
+    },
+    {
+      "tahun": 2023,
+      "negeri": "Pahang",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 97.7,
+      "komputer_pct": 25.9,
+      "tablet_pct": 15.9,
+      "lain_lain_pct": 2.2
+    },
+    {
+      "tahun": 2024,
+      "negeri": "Pahang",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 98.1,
+      "komputer_pct": 26.3,
+      "tablet_pct": 16.5,
+      "lain_lain_pct": 2.6
+    },
+    {
+      "tahun": 2025,
+      "negeri": "Pahang",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 98.4,
+      "komputer_pct": 26.6,
+      "tablet_pct": 16.8,
+      "lain_lain_pct": 3
+    },
+    {
+      "tahun": 2019,
+      "negeri": "Perak",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 99.2,
+      "komputer_pct": 29,
+      "tablet_pct": 8.8,
+      "lain_lain_pct": 3.1
+    },
+    {
+      "tahun": 2020,
+      "negeri": "Perak",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 99.2,
+      "komputer_pct": 33.4,
+      "tablet_pct": 15.1,
+      "lain_lain_pct": 1.5
+    },
+    {
+      "tahun": 2021,
+      "negeri": "Perak",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 98.9,
+      "komputer_pct": 41.7,
+      "tablet_pct": 28.7,
+      "lain_lain_pct": 15.7
+    },
+    {
+      "tahun": 2022,
+      "negeri": "Perak",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 98.9,
+      "komputer_pct": 36.5,
+      "tablet_pct": 16.9,
+      "lain_lain_pct": 22.8
+    },
+    {
+      "tahun": 2023,
+      "negeri": "Perak",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 99.1,
+      "komputer_pct": 36.8,
+      "tablet_pct": 17.7,
+      "lain_lain_pct": 23
+    },
+    {
+      "tahun": 2024,
+      "negeri": "Perak",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 99.6,
+      "komputer_pct": 37.1,
+      "tablet_pct": 18.3,
+      "lain_lain_pct": 23.1
+    },
+    {
+      "tahun": 2025,
+      "negeri": "Perak",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 99.7,
+      "komputer_pct": 37.7,
+      "tablet_pct": 18.8,
+      "lain_lain_pct": 23.6
+    },
+    {
+      "tahun": 2019,
+      "negeri": "Perak",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 99.1,
+      "komputer_pct": 31.4,
+      "tablet_pct": 9.7,
+      "lain_lain_pct": 3.5
+    },
+    {
+      "tahun": 2020,
+      "negeri": "Perak",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 99.2,
+      "komputer_pct": 35.6,
+      "tablet_pct": 16.3,
+      "lain_lain_pct": 1.6
+    },
+    {
+      "tahun": 2021,
+      "negeri": "Perak",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 99.1,
+      "komputer_pct": 44.5,
+      "tablet_pct": 29.8,
+      "lain_lain_pct": 17
+    },
+    {
+      "tahun": 2022,
+      "negeri": "Perak",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 99.3,
+      "komputer_pct": 37.7,
+      "tablet_pct": 16.8,
+      "lain_lain_pct": 24.9
+    },
+    {
+      "tahun": 2023,
+      "negeri": "Perak",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 99.4,
+      "komputer_pct": 37.9,
+      "tablet_pct": 17.6,
+      "lain_lain_pct": 25.2
+    },
+    {
+      "tahun": 2024,
+      "negeri": "Perak",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 99.9,
+      "komputer_pct": 38.4,
+      "tablet_pct": 18.3,
+      "lain_lain_pct": 25.5
+    },
+    {
+      "tahun": 2025,
+      "negeri": "Perak",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 99.9,
+      "komputer_pct": 39,
+      "tablet_pct": 18.7,
+      "lain_lain_pct": 25.8
+    },
+    {
+      "tahun": 2019,
+      "negeri": "Perak",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 99.4,
+      "komputer_pct": 19.2,
+      "tablet_pct": 5,
+      "lain_lain_pct": 1.5
+    },
+    {
+      "tahun": 2020,
+      "negeri": "Perak",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 99.3,
+      "komputer_pct": 23.6,
+      "tablet_pct": 9.8,
+      "lain_lain_pct": 1
+    },
+    {
+      "tahun": 2021,
+      "negeri": "Perak",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 98.4,
+      "komputer_pct": 29.9,
+      "tablet_pct": 24,
+      "lain_lain_pct": 10.1
+    },
+    {
+      "tahun": 2022,
+      "negeri": "Perak",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 97.9,
+      "komputer_pct": 33.1,
+      "tablet_pct": 17.3,
+      "lain_lain_pct": 16.9
+    },
+    {
+      "tahun": 2023,
+      "negeri": "Perak",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 98.1,
+      "komputer_pct": 33.8,
+      "tablet_pct": 17.7,
+      "lain_lain_pct": 17
+    },
+    {
+      "tahun": 2024,
+      "negeri": "Perak",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 98.7,
+      "komputer_pct": 34.1,
+      "tablet_pct": 18.3,
+      "lain_lain_pct": 17.8
+    },
+    {
+      "tahun": 2025,
+      "negeri": "Perak",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 99.3,
+      "komputer_pct": 34.6,
+      "tablet_pct": 18.8,
+      "lain_lain_pct": 18.2
+    },
+    {
+      "tahun": 2019,
+      "negeri": "Perlis",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 99.5,
+      "komputer_pct": 35.1,
+      "tablet_pct": 7.3,
+      "lain_lain_pct": 5.9
+    },
+    {
+      "tahun": 2020,
+      "negeri": "Perlis",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 99.7,
+      "komputer_pct": 37.8,
+      "tablet_pct": 12.7,
+      "lain_lain_pct": 3.5
+    },
+    {
+      "tahun": 2021,
+      "negeri": "Perlis",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 99.9,
+      "komputer_pct": 36.9,
+      "tablet_pct": 27,
+      "lain_lain_pct": 16.6
+    },
+    {
+      "tahun": 2022,
+      "negeri": "Perlis",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 91,
+      "komputer_pct": 26.3,
+      "tablet_pct": 33.8,
+      "lain_lain_pct": 18.4
+    },
+    {
+      "tahun": 2023,
+      "negeri": "Perlis",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 91.2,
+      "komputer_pct": 26.9,
+      "tablet_pct": 34.5,
+      "lain_lain_pct": 18.7
+    },
+    {
+      "tahun": 2024,
+      "negeri": "Perlis",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 91.7,
+      "komputer_pct": 27.2,
+      "tablet_pct": 34.8,
+      "lain_lain_pct": 19.2
+    },
+    {
+      "tahun": 2025,
+      "negeri": "Perlis",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 92.2,
+      "komputer_pct": 27.8,
+      "tablet_pct": 35.3,
+      "lain_lain_pct": 19.7
+    },
+    {
+      "tahun": 2019,
+      "negeri": "Perlis",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 99.8,
+      "komputer_pct": 40.3,
+      "tablet_pct": 9.2,
+      "lain_lain_pct": 7.8
+    },
+    {
+      "tahun": 2020,
+      "negeri": "Perlis",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 99.8,
+      "komputer_pct": 42.3,
+      "tablet_pct": 16.4,
+      "lain_lain_pct": 4.5
+    },
+    {
+      "tahun": 2021,
+      "negeri": "Perlis",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 99.9,
+      "komputer_pct": 41.1,
+      "tablet_pct": 29.9,
+      "lain_lain_pct": 18.7
+    },
+    {
+      "tahun": 2022,
+      "negeri": "Perlis",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 92.6,
+      "komputer_pct": 30.9,
+      "tablet_pct": 38.2,
+      "lain_lain_pct": 19.9
+    },
+    {
+      "tahun": 2023,
+      "negeri": "Perlis",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 92.5,
+      "komputer_pct": 31.3,
+      "tablet_pct": 38.8,
+      "lain_lain_pct": 20.3
+    },
+    {
+      "tahun": 2024,
+      "negeri": "Perlis",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 92.9,
+      "komputer_pct": 31.8,
+      "tablet_pct": 39.1,
+      "lain_lain_pct": 20.7
+    },
+    {
+      "tahun": 2025,
+      "negeri": "Perlis",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 93.4,
+      "komputer_pct": 32.3,
+      "tablet_pct": 39.5,
+      "lain_lain_pct": 21.2
+    },
+    {
+      "tahun": 2019,
+      "negeri": "Perlis",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 99,
+      "komputer_pct": 24.6,
+      "tablet_pct": 3.3,
+      "lain_lain_pct": 2
+    },
+    {
+      "tahun": 2020,
+      "negeri": "Perlis",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 99.4,
+      "komputer_pct": 26.7,
+      "tablet_pct": 3.7,
+      "lain_lain_pct": 1
+    },
+    {
+      "tahun": 2021,
+      "negeri": "Perlis",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 99.7,
+      "komputer_pct": 26.6,
+      "tablet_pct": 20.2,
+      "lain_lain_pct": 11.6
+    },
+    {
+      "tahun": 2022,
+      "negeri": "Perlis",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 89,
+      "komputer_pct": 20.7,
+      "tablet_pct": 28.3,
+      "lain_lain_pct": 16.5
+    },
+    {
+      "tahun": 2023,
+      "negeri": "Perlis",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 89.7,
+      "komputer_pct": 21.5,
+      "tablet_pct": 29.2,
+      "lain_lain_pct": 16.8
+    },
+    {
+      "tahun": 2024,
+      "negeri": "Perlis",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 90.1,
+      "komputer_pct": 21.5,
+      "tablet_pct": 29.6,
+      "lain_lain_pct": 17.3
+    },
+    {
+      "tahun": 2025,
+      "negeri": "Perlis",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 90.6,
+      "komputer_pct": 22.1,
+      "tablet_pct": 30.1,
+      "lain_lain_pct": 17.7
+    },
+    {
+      "tahun": 2019,
+      "negeri": "Pulau Pinang",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 99.6,
+      "komputer_pct": 39.4,
+      "tablet_pct": 9.2,
+      "lain_lain_pct": 2.7
+    },
+    {
+      "tahun": 2020,
+      "negeri": "Pulau Pinang",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 99.7,
+      "komputer_pct": 40.9,
+      "tablet_pct": 12.4,
+      "lain_lain_pct": 10.4
+    },
+    {
+      "tahun": 2021,
+      "negeri": "Pulau Pinang",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 99.9,
+      "komputer_pct": 46.4,
+      "tablet_pct": 31.8,
+      "lain_lain_pct": 17
+    },
+    {
+      "tahun": 2022,
+      "negeri": "Pulau Pinang",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 99.4,
+      "komputer_pct": 43.2,
+      "tablet_pct": 31.8,
+      "lain_lain_pct": 5.7
+    },
+    {
+      "tahun": 2023,
+      "negeri": "Pulau Pinang",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 99.6,
+      "komputer_pct": 44.1,
+      "tablet_pct": 32,
+      "lain_lain_pct": 5.9
+    },
+    {
+      "tahun": 2024,
+      "negeri": "Pulau Pinang",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 99.9,
+      "komputer_pct": 44.5,
+      "tablet_pct": 32.4,
+      "lain_lain_pct": 6.5
+    },
+    {
+      "tahun": 2025,
+      "negeri": "Pulau Pinang",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 99.9,
+      "komputer_pct": 45.1,
+      "tablet_pct": 32.9,
+      "lain_lain_pct": 7
+    },
+    {
+      "tahun": 2019,
+      "negeri": "Pulau Pinang",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 99.7,
+      "komputer_pct": 39.9,
+      "tablet_pct": 9.3,
+      "lain_lain_pct": 2.7
+    },
+    {
+      "tahun": 2020,
+      "negeri": "Pulau Pinang",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 99.7,
+      "komputer_pct": 41.5,
+      "tablet_pct": 12.3,
+      "lain_lain_pct": 10.3
+    },
+    {
+      "tahun": 2021,
+      "negeri": "Pulau Pinang",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 99.9,
+      "komputer_pct": 46.4,
+      "tablet_pct": 31.8,
+      "lain_lain_pct": 16.9
+    },
+    {
+      "tahun": 2022,
+      "negeri": "Pulau Pinang",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 99.4,
+      "komputer_pct": 44,
+      "tablet_pct": 32.2,
+      "lain_lain_pct": 5.9
+    },
+    {
+      "tahun": 2023,
+      "negeri": "Pulau Pinang",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 99.6,
+      "komputer_pct": 44.7,
+      "tablet_pct": 32.3,
+      "lain_lain_pct": 6.1
+    },
+    {
+      "tahun": 2024,
+      "negeri": "Pulau Pinang",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 99.9,
+      "komputer_pct": 45.2,
+      "tablet_pct": 32.7,
+      "lain_lain_pct": 6.7
+    },
+    {
+      "tahun": 2025,
+      "negeri": "Pulau Pinang",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 99.9,
+      "komputer_pct": 45.8,
+      "tablet_pct": 33.2,
+      "lain_lain_pct": 7.2
+    },
+    {
+      "tahun": 2019,
+      "negeri": "Pulau Pinang",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 97.7,
+      "komputer_pct": 27.7,
+      "tablet_pct": 6.6,
+      "lain_lain_pct": 2.2
+    },
+    {
+      "tahun": 2020,
+      "negeri": "Pulau Pinang",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 99.5,
+      "komputer_pct": 27.7,
+      "tablet_pct": 15,
+      "lain_lain_pct": 13.2
+    },
+    {
+      "tahun": 2021,
+      "negeri": "Pulau Pinang",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 99.7,
+      "komputer_pct": 44.3,
+      "tablet_pct": 30.8,
+      "lain_lain_pct": 18
+    },
+    {
+      "tahun": 2022,
+      "negeri": "Pulau Pinang",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 99.9,
+      "komputer_pct": 35.6,
+      "tablet_pct": 27.6,
+      "lain_lain_pct": 3.5
+    },
+    {
+      "tahun": 2023,
+      "negeri": "Pulau Pinang",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 99.9,
+      "komputer_pct": 36.3,
+      "tablet_pct": 28.3,
+      "lain_lain_pct": 4
+    },
+    {
+      "tahun": 2024,
+      "negeri": "Pulau Pinang",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 100,
+      "komputer_pct": 36.8,
+      "tablet_pct": 28.6,
+      "lain_lain_pct": 4.3
+    },
+    {
+      "tahun": 2025,
+      "negeri": "Pulau Pinang",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 100,
+      "komputer_pct": 37.3,
+      "tablet_pct": 29,
+      "lain_lain_pct": 5
+    },
+    {
+      "tahun": 2019,
+      "negeri": "Sabah",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 99.8,
+      "komputer_pct": 23.7,
+      "tablet_pct": 10,
+      "lain_lain_pct": 2.4
+    },
+    {
+      "tahun": 2020,
+      "negeri": "Sabah",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 99.7,
+      "komputer_pct": 24,
+      "tablet_pct": 8.6,
+      "lain_lain_pct": 4.6
+    },
+    {
+      "tahun": 2021,
+      "negeri": "Sabah",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 99.8,
+      "komputer_pct": 28.8,
+      "tablet_pct": 22.4,
+      "lain_lain_pct": 16.6
+    },
+    {
+      "tahun": 2022,
+      "negeri": "Sabah",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 99.3,
+      "komputer_pct": 24.8,
+      "tablet_pct": 16.5,
+      "lain_lain_pct": 10.5
+    },
+    {
+      "tahun": 2023,
+      "negeri": "Sabah",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 99.5,
+      "komputer_pct": 25.2,
+      "tablet_pct": 16.9,
+      "lain_lain_pct": 11
+    },
+    {
+      "tahun": 2024,
+      "negeri": "Sabah",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 99.5,
+      "komputer_pct": 25.9,
+      "tablet_pct": 17.4,
+      "lain_lain_pct": 11.5
+    },
+    {
+      "tahun": 2025,
+      "negeri": "Sabah",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 99.5,
+      "komputer_pct": 26.4,
+      "tablet_pct": 18,
+      "lain_lain_pct": 12
+    },
+    {
+      "tahun": 2019,
+      "negeri": "Sabah",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 99.8,
+      "komputer_pct": 29.9,
+      "tablet_pct": 13.4,
+      "lain_lain_pct": 3.2
+    },
+    {
+      "tahun": 2020,
+      "negeri": "Sabah",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 99.6,
+      "komputer_pct": 29.2,
+      "tablet_pct": 11.2,
+      "lain_lain_pct": 5.3
+    },
+    {
+      "tahun": 2021,
+      "negeri": "Sabah",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 99.8,
+      "komputer_pct": 34,
+      "tablet_pct": 26.2,
+      "lain_lain_pct": 21.5
+    },
+    {
+      "tahun": 2022,
+      "negeri": "Sabah",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 99.2,
+      "komputer_pct": 29.9,
+      "tablet_pct": 18.6,
+      "lain_lain_pct": 14.7
+    },
+    {
+      "tahun": 2023,
+      "negeri": "Sabah",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 99.4,
+      "komputer_pct": 30.2,
+      "tablet_pct": 19,
+      "lain_lain_pct": 15.2
+    },
+    {
+      "tahun": 2024,
+      "negeri": "Sabah",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 99.3,
+      "komputer_pct": 31.2,
+      "tablet_pct": 19.6,
+      "lain_lain_pct": 15.7
+    },
+    {
+      "tahun": 2025,
+      "negeri": "Sabah",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 99.4,
+      "komputer_pct": 31.8,
+      "tablet_pct": 20.2,
+      "lain_lain_pct": 16.3
+    },
+    {
+      "tahun": 2019,
+      "negeri": "Sabah",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 99.8,
+      "komputer_pct": 13.1,
+      "tablet_pct": 4.3,
+      "lain_lain_pct": 1.1
+    },
+    {
+      "tahun": 2020,
+      "negeri": "Sabah",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 99.8,
+      "komputer_pct": 13.5,
+      "tablet_pct": 3.3,
+      "lain_lain_pct": 3.1
+    },
+    {
+      "tahun": 2021,
+      "negeri": "Sabah",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 99.8,
+      "komputer_pct": 20,
+      "tablet_pct": 15.8,
+      "lain_lain_pct": 8.4
+    },
+    {
+      "tahun": 2022,
+      "negeri": "Sabah",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 99.5,
+      "komputer_pct": 18.6,
+      "tablet_pct": 14,
+      "lain_lain_pct": 5.4
+    },
+    {
+      "tahun": 2023,
+      "negeri": "Sabah",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 99.6,
+      "komputer_pct": 19,
+      "tablet_pct": 14.3,
+      "lain_lain_pct": 5.8
+    },
+    {
+      "tahun": 2024,
+      "negeri": "Sabah",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 99.7,
+      "komputer_pct": 19.3,
+      "tablet_pct": 14.7,
+      "lain_lain_pct": 6.3
+    },
+    {
+      "tahun": 2025,
+      "negeri": "Sabah",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 99.6,
+      "komputer_pct": 20,
+      "tablet_pct": 15.3,
+      "lain_lain_pct": 6.8
+    },
+    {
+      "tahun": 2019,
+      "negeri": "Sarawak",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 99.7,
+      "komputer_pct": 31.7,
+      "tablet_pct": 10.2,
+      "lain_lain_pct": 4
+    },
+    {
+      "tahun": 2020,
+      "negeri": "Sarawak",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 99.6,
+      "komputer_pct": 32.1,
+      "tablet_pct": 11,
+      "lain_lain_pct": 12.3
+    },
+    {
+      "tahun": 2021,
+      "negeri": "Sarawak",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 99.8,
+      "komputer_pct": 35,
+      "tablet_pct": 29.4,
+      "lain_lain_pct": 14.9
+    },
+    {
+      "tahun": 2022,
+      "negeri": "Sarawak",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 99.1,
+      "komputer_pct": 29.4,
+      "tablet_pct": 19.1,
+      "lain_lain_pct": 6.2
+    },
+    {
+      "tahun": 2023,
+      "negeri": "Sarawak",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 99.2,
+      "komputer_pct": 29.8,
+      "tablet_pct": 19.4,
+      "lain_lain_pct": 6.6
+    },
+    {
+      "tahun": 2024,
+      "negeri": "Sarawak",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 99.5,
+      "komputer_pct": 29.9,
+      "tablet_pct": 19.9,
+      "lain_lain_pct": 7.1
+    },
+    {
+      "tahun": 2025,
+      "negeri": "Sarawak",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 99.6,
+      "komputer_pct": 31,
+      "tablet_pct": 20.6,
+      "lain_lain_pct": 7.7
+    },
+    {
+      "tahun": 2019,
+      "negeri": "Sarawak",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 99.6,
+      "komputer_pct": 38.4,
+      "tablet_pct": 12.8,
+      "lain_lain_pct": 5.2
+    },
+    {
+      "tahun": 2020,
+      "negeri": "Sarawak",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 99.6,
+      "komputer_pct": 38.6,
+      "tablet_pct": 14,
+      "lain_lain_pct": 16.6
+    },
+    {
+      "tahun": 2021,
+      "negeri": "Sarawak",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 99.8,
+      "komputer_pct": 43.3,
+      "tablet_pct": 35,
+      "lain_lain_pct": 17.6
+    },
+    {
+      "tahun": 2022,
+      "negeri": "Sarawak",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 99.1,
+      "komputer_pct": 37,
+      "tablet_pct": 21.4,
+      "lain_lain_pct": 7.6
+    },
+    {
+      "tahun": 2023,
+      "negeri": "Sarawak",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 99.2,
+      "komputer_pct": 37.5,
+      "tablet_pct": 21.7,
+      "lain_lain_pct": 8
+    },
+    {
+      "tahun": 2024,
+      "negeri": "Sarawak",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 99.6,
+      "komputer_pct": 38.3,
+      "tablet_pct": 22.3,
+      "lain_lain_pct": 8.7
+    },
+    {
+      "tahun": 2025,
+      "negeri": "Sarawak",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 99.7,
+      "komputer_pct": 38.8,
+      "tablet_pct": 22.9,
+      "lain_lain_pct": 9.2
+    },
+    {
+      "tahun": 2019,
+      "negeri": "Sarawak",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 99.8,
+      "komputer_pct": 17.7,
+      "tablet_pct": 4.8,
+      "lain_lain_pct": 1.5
+    },
+    {
+      "tahun": 2020,
+      "negeri": "Sarawak",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 99.7,
+      "komputer_pct": 17.8,
+      "tablet_pct": 4.3,
+      "lain_lain_pct": 2.8
+    },
+    {
+      "tahun": 2021,
+      "negeri": "Sarawak",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 99.7,
+      "komputer_pct": 20.3,
+      "tablet_pct": 19.5,
+      "lain_lain_pct": 10.1
+    },
+    {
+      "tahun": 2022,
+      "negeri": "Sarawak",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 99.1,
+      "komputer_pct": 17.8,
+      "tablet_pct": 15.6,
+      "lain_lain_pct": 4.1
+    },
+    {
+      "tahun": 2023,
+      "negeri": "Sarawak",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 99.2,
+      "komputer_pct": 18.2,
+      "tablet_pct": 16,
+      "lain_lain_pct": 4.5
+    },
+    {
+      "tahun": 2024,
+      "negeri": "Sarawak",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 99.3,
+      "komputer_pct": 19,
+      "tablet_pct": 16.7,
+      "lain_lain_pct": 4.9
+    },
+    {
+      "tahun": 2025,
+      "negeri": "Sarawak",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 99.4,
+      "komputer_pct": 19.7,
+      "tablet_pct": 17.3,
+      "lain_lain_pct": 5.4
+    },
+    {
+      "tahun": 2019,
+      "negeri": "Selangor",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 99.7,
+      "komputer_pct": 50.2,
+      "tablet_pct": 20.9,
+      "lain_lain_pct": 14.1
+    },
+    {
+      "tahun": 2020,
+      "negeri": "Selangor",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 99.8,
+      "komputer_pct": 52.2,
+      "tablet_pct": 21.4,
+      "lain_lain_pct": 12.1
+    },
+    {
+      "tahun": 2021,
+      "negeri": "Selangor",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 99.9,
+      "komputer_pct": 53.3,
+      "tablet_pct": 35.9,
+      "lain_lain_pct": 24.6
+    },
+    {
+      "tahun": 2022,
+      "negeri": "Selangor",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 99.3,
+      "komputer_pct": 49.9,
+      "tablet_pct": 37.3,
+      "lain_lain_pct": 25.2
+    },
+    {
+      "tahun": 2023,
+      "negeri": "Selangor",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 99.4,
+      "komputer_pct": 50,
+      "tablet_pct": 37.4,
+      "lain_lain_pct": 25.5
+    },
+    {
+      "tahun": 2024,
+      "negeri": "Selangor",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 100,
+      "komputer_pct": 50.4,
+      "tablet_pct": 37.7,
+      "lain_lain_pct": 25.8
+    },
+    {
+      "tahun": 2025,
+      "negeri": "Selangor",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 100,
+      "komputer_pct": 50.8,
+      "tablet_pct": 38,
+      "lain_lain_pct": 26.3
+    },
+    {
+      "tahun": 2019,
+      "negeri": "Selangor",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 99.7,
+      "komputer_pct": 51,
+      "tablet_pct": 21.4,
+      "lain_lain_pct": 14.2
+    },
+    {
+      "tahun": 2020,
+      "negeri": "Selangor",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 99.8,
+      "komputer_pct": 52.8,
+      "tablet_pct": 21.8,
+      "lain_lain_pct": 12.2
+    },
+    {
+      "tahun": 2021,
+      "negeri": "Selangor",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 99.9,
+      "komputer_pct": 54,
+      "tablet_pct": 36.2,
+      "lain_lain_pct": 25
+    },
+    {
+      "tahun": 2022,
+      "negeri": "Selangor",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 99.4,
+      "komputer_pct": 50.2,
+      "tablet_pct": 37.5,
+      "lain_lain_pct": 25.4
+    },
+    {
+      "tahun": 2023,
+      "negeri": "Selangor",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 99.4,
+      "komputer_pct": 50.4,
+      "tablet_pct": 37.7,
+      "lain_lain_pct": 25.6
+    },
+    {
+      "tahun": 2024,
+      "negeri": "Selangor",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 100,
+      "komputer_pct": 50.8,
+      "tablet_pct": 38,
+      "lain_lain_pct": 26
+    },
+    {
+      "tahun": 2025,
+      "negeri": "Selangor",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 100,
+      "komputer_pct": 51.2,
+      "tablet_pct": 38.4,
+      "lain_lain_pct": 26.5
+    },
+    {
+      "tahun": 2019,
+      "negeri": "Selangor",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 99.7,
+      "komputer_pct": 33.9,
+      "tablet_pct": 10.4,
+      "lain_lain_pct": 11.9
+    },
+    {
+      "tahun": 2020,
+      "negeri": "Selangor",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 99.9,
+      "komputer_pct": 41.2,
+      "tablet_pct": 14.2,
+      "lain_lain_pct": 10.4
+    },
+    {
+      "tahun": 2021,
+      "negeri": "Selangor",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 99.3,
+      "komputer_pct": 40.7,
+      "tablet_pct": 30.2,
+      "lain_lain_pct": 17.4
+    },
+    {
+      "tahun": 2022,
+      "negeri": "Selangor",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 97.9,
+      "komputer_pct": 41.9,
+      "tablet_pct": 30.2,
+      "lain_lain_pct": 21.3
+    },
+    {
+      "tahun": 2023,
+      "negeri": "Selangor",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 98.8,
+      "komputer_pct": 42.3,
+      "tablet_pct": 30.7,
+      "lain_lain_pct": 21.7
+    },
+    {
+      "tahun": 2024,
+      "negeri": "Selangor",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 99.3,
+      "komputer_pct": 43.1,
+      "tablet_pct": 31.5,
+      "lain_lain_pct": 22.1
+    },
+    {
+      "tahun": 2025,
+      "negeri": "Selangor",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 99.4,
+      "komputer_pct": 43.7,
+      "tablet_pct": 31.9,
+      "lain_lain_pct": 22.6
+    },
+    {
+      "tahun": 2019,
+      "negeri": "Terengganu",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 99.4,
+      "komputer_pct": 38.2,
+      "tablet_pct": 11.3,
+      "lain_lain_pct": 4.7
+    },
+    {
+      "tahun": 2020,
+      "negeri": "Terengganu",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 99.6,
+      "komputer_pct": 37.2,
+      "tablet_pct": 15.2,
+      "lain_lain_pct": 6.5
+    },
+    {
+      "tahun": 2021,
+      "negeri": "Terengganu",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 99.7,
+      "komputer_pct": 46.3,
+      "tablet_pct": 35.2,
+      "lain_lain_pct": 20.2
+    },
+    {
+      "tahun": 2022,
+      "negeri": "Terengganu",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 99.4,
+      "komputer_pct": 24.2,
+      "tablet_pct": 28.1,
+      "lain_lain_pct": 3
+    },
+    {
+      "tahun": 2023,
+      "negeri": "Terengganu",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 99.4,
+      "komputer_pct": 24.6,
+      "tablet_pct": 28.5,
+      "lain_lain_pct": 3.4
+    },
+    {
+      "tahun": 2024,
+      "negeri": "Terengganu",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 99.8,
+      "komputer_pct": 25.1,
+      "tablet_pct": 28.7,
+      "lain_lain_pct": 3.7
+    },
+    {
+      "tahun": 2025,
+      "negeri": "Terengganu",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 99.8,
+      "komputer_pct": 25.5,
+      "tablet_pct": 29.2,
+      "lain_lain_pct": 4.1
+    },
+    {
+      "tahun": 2019,
+      "negeri": "Terengganu",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 99.4,
+      "komputer_pct": 43,
+      "tablet_pct": 11.9,
+      "lain_lain_pct": 5.8
+    },
+    {
+      "tahun": 2020,
+      "negeri": "Terengganu",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 99.5,
+      "komputer_pct": 41.8,
+      "tablet_pct": 17.9,
+      "lain_lain_pct": 8
+    },
+    {
+      "tahun": 2021,
+      "negeri": "Terengganu",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 99.7,
+      "komputer_pct": 49.1,
+      "tablet_pct": 36.7,
+      "lain_lain_pct": 20.9
+    },
+    {
+      "tahun": 2022,
+      "negeri": "Terengganu",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 99.6,
+      "komputer_pct": 25,
+      "tablet_pct": 26,
+      "lain_lain_pct": 3.4
+    },
+    {
+      "tahun": 2023,
+      "negeri": "Terengganu",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 99.6,
+      "komputer_pct": 25.5,
+      "tablet_pct": 26.3,
+      "lain_lain_pct": 3.7
+    },
+    {
+      "tahun": 2024,
+      "negeri": "Terengganu",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 99.9,
+      "komputer_pct": 25.9,
+      "tablet_pct": 26.6,
+      "lain_lain_pct": 4
+    },
+    {
+      "tahun": 2025,
+      "negeri": "Terengganu",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 99.9,
+      "komputer_pct": 26.3,
+      "tablet_pct": 27.2,
+      "lain_lain_pct": 4.4
+    },
+    {
+      "tahun": 2019,
+      "negeri": "Terengganu",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 99.5,
+      "komputer_pct": 25.2,
+      "tablet_pct": 9.8,
+      "lain_lain_pct": 2
+    },
+    {
+      "tahun": 2020,
+      "negeri": "Terengganu",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 99.8,
+      "komputer_pct": 26.5,
+      "tablet_pct": 9,
+      "lain_lain_pct": 3.2
+    },
+    {
+      "tahun": 2021,
+      "negeri": "Terengganu",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 99.9,
+      "komputer_pct": 39.7,
+      "tablet_pct": 31.5,
+      "lain_lain_pct": 18.5
+    },
+    {
+      "tahun": 2022,
+      "negeri": "Terengganu",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 99,
+      "komputer_pct": 22.8,
+      "tablet_pct": 31.9,
+      "lain_lain_pct": 2.3
+    },
+    {
+      "tahun": 2023,
+      "negeri": "Terengganu",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 99.1,
+      "komputer_pct": 23.2,
+      "tablet_pct": 32.2,
+      "lain_lain_pct": 2.8
+    },
+    {
+      "tahun": 2024,
+      "negeri": "Terengganu",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 99.5,
+      "komputer_pct": 23.6,
+      "tablet_pct": 32.5,
+      "lain_lain_pct": 3.1
+    },
+    {
+      "tahun": 2025,
+      "negeri": "Terengganu",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 99.6,
+      "komputer_pct": 24,
+      "tablet_pct": 32.9,
+      "lain_lain_pct": 3.5
+    },
+    {
+      "tahun": 2019,
+      "negeri": "W.P. Kuala Lumpur",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 99.1,
+      "komputer_pct": 52.4,
+      "tablet_pct": 26.1,
+      "lain_lain_pct": 16.2
+    },
+    {
+      "tahun": 2020,
+      "negeri": "W.P. Kuala Lumpur",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 98.9,
+      "komputer_pct": 62,
+      "tablet_pct": 29.9,
+      "lain_lain_pct": 17.2
+    },
+    {
+      "tahun": 2021,
+      "negeri": "W.P. Kuala Lumpur",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 99.2,
+      "komputer_pct": 64.3,
+      "tablet_pct": 36.6,
+      "lain_lain_pct": 20.4
+    },
+    {
+      "tahun": 2022,
+      "negeri": "W.P. Kuala Lumpur",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 94.8,
+      "komputer_pct": 49.7,
+      "tablet_pct": 37.7,
+      "lain_lain_pct": 15.1
+    },
+    {
+      "tahun": 2023,
+      "negeri": "W.P. Kuala Lumpur",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 95.6,
+      "komputer_pct": 50.4,
+      "tablet_pct": 38.1,
+      "lain_lain_pct": 15.8
+    },
+    {
+      "tahun": 2024,
+      "negeri": "W.P. Kuala Lumpur",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 95.9,
+      "komputer_pct": 50.8,
+      "tablet_pct": 38.4,
+      "lain_lain_pct": 16.4
+    },
+    {
+      "tahun": 2025,
+      "negeri": "W.P. Kuala Lumpur",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 96.4,
+      "komputer_pct": 51.3,
+      "tablet_pct": 38.9,
+      "lain_lain_pct": 16.8
+    },
+    {
+      "tahun": 2019,
+      "negeri": "W.P. Kuala Lumpur",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 99.1,
+      "komputer_pct": 52.4,
+      "tablet_pct": 26.1,
+      "lain_lain_pct": 16.2
+    },
+    {
+      "tahun": 2020,
+      "negeri": "W.P. Kuala Lumpur",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 98.9,
+      "komputer_pct": 62,
+      "tablet_pct": 29.9,
+      "lain_lain_pct": 17.2
+    },
+    {
+      "tahun": 2021,
+      "negeri": "W.P. Kuala Lumpur",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 99.2,
+      "komputer_pct": 64.3,
+      "tablet_pct": 36.6,
+      "lain_lain_pct": 20.4
+    },
+    {
+      "tahun": 2022,
+      "negeri": "W.P. Kuala Lumpur",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 94.8,
+      "komputer_pct": 49.7,
+      "tablet_pct": 37.7,
+      "lain_lain_pct": 15.1
+    },
+    {
+      "tahun": 2023,
+      "negeri": "W.P. Kuala Lumpur",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 95.6,
+      "komputer_pct": 50.4,
+      "tablet_pct": 38.1,
+      "lain_lain_pct": 15.8
+    },
+    {
+      "tahun": 2024,
+      "negeri": "W.P. Kuala Lumpur",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 95.9,
+      "komputer_pct": 50.8,
+      "tablet_pct": 38.4,
+      "lain_lain_pct": 16.4
+    },
+    {
+      "tahun": 2025,
+      "negeri": "W.P. Kuala Lumpur",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 96.4,
+      "komputer_pct": 51.3,
+      "tablet_pct": 38.9,
+      "lain_lain_pct": 16.8
+    },
+    {
+      "tahun": 2019,
+      "negeri": "W.P. Labuan",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 99.8,
+      "komputer_pct": 45.8,
+      "tablet_pct": 24,
+      "lain_lain_pct": 22
+    },
+    {
+      "tahun": 2020,
+      "negeri": "W.P. Labuan",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 99.5,
+      "komputer_pct": 49.7,
+      "tablet_pct": 33,
+      "lain_lain_pct": 27
+    },
+    {
+      "tahun": 2021,
+      "negeri": "W.P. Labuan",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 99.5,
+      "komputer_pct": 60,
+      "tablet_pct": 36.4,
+      "lain_lain_pct": 39.5
+    },
+    {
+      "tahun": 2022,
+      "negeri": "W.P. Labuan",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 92.2,
+      "komputer_pct": 69.5,
+      "tablet_pct": 34.7,
+      "lain_lain_pct": 9.7
+    },
+    {
+      "tahun": 2023,
+      "negeri": "W.P. Labuan",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 93.5,
+      "komputer_pct": 72.6,
+      "tablet_pct": 35.3,
+      "lain_lain_pct": 10.4
+    },
+    {
+      "tahun": 2024,
+      "negeri": "W.P. Labuan",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 93.7,
+      "komputer_pct": 72.2,
+      "tablet_pct": 35.6,
+      "lain_lain_pct": 10.7
+    },
+    {
+      "tahun": 2025,
+      "negeri": "W.P. Labuan",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 94,
+      "komputer_pct": 72.3,
+      "tablet_pct": 36.2,
+      "lain_lain_pct": 11.2
+    },
+    {
+      "tahun": 2019,
+      "negeri": "W.P. Labuan",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 99.9,
+      "komputer_pct": 49.4,
+      "tablet_pct": 26.1,
+      "lain_lain_pct": 23.3
+    },
+    {
+      "tahun": 2020,
+      "negeri": "W.P. Labuan",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 99.5,
+      "komputer_pct": 53.5,
+      "tablet_pct": 32.8,
+      "lain_lain_pct": 25.7
+    },
+    {
+      "tahun": 2021,
+      "negeri": "W.P. Labuan",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 99.6,
+      "komputer_pct": 62.8,
+      "tablet_pct": 36.3,
+      "lain_lain_pct": 42.4
+    },
+    {
+      "tahun": 2022,
+      "negeri": "W.P. Labuan",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 94.2,
+      "komputer_pct": 76.7,
+      "tablet_pct": 34.7,
+      "lain_lain_pct": 10.4
+    },
+    {
+      "tahun": 2023,
+      "negeri": "W.P. Labuan",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 94.7,
+      "komputer_pct": 77,
+      "tablet_pct": 35.3,
+      "lain_lain_pct": 10.9
+    },
+    {
+      "tahun": 2024,
+      "negeri": "W.P. Labuan",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 95.2,
+      "komputer_pct": 77.8,
+      "tablet_pct": 35.6,
+      "lain_lain_pct": 11.3
+    },
+    {
+      "tahun": 2025,
+      "negeri": "W.P. Labuan",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 95.7,
+      "komputer_pct": 78.5,
+      "tablet_pct": 36.2,
+      "lain_lain_pct": 11.8
+    },
+    {
+      "tahun": 2019,
+      "negeri": "W.P. Labuan",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 99.6,
+      "komputer_pct": 30,
+      "tablet_pct": 14.7,
+      "lain_lain_pct": 16.4
+    },
+    {
+      "tahun": 2020,
+      "negeri": "W.P. Labuan",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 99.7,
+      "komputer_pct": 27.3,
+      "tablet_pct": 34.3,
+      "lain_lain_pct": 34.8
+    },
+    {
+      "tahun": 2021,
+      "negeri": "W.P. Labuan",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 99,
+      "komputer_pct": 45.5,
+      "tablet_pct": 37,
+      "lain_lain_pct": 24.4
+    },
+    {
+      "tahun": 2022,
+      "negeri": "W.P. Labuan",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 76.1,
+      "komputer_pct": 12.6,
+      "tablet_pct": 34.3,
+      "lain_lain_pct": 3.9
+    },
+    {
+      "tahun": 2023,
+      "negeri": "W.P. Labuan",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 76.7,
+      "komputer_pct": 13,
+      "tablet_pct": 35.1,
+      "lain_lain_pct": 4
+    },
+    {
+      "tahun": 2024,
+      "negeri": "W.P. Labuan",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 77.7,
+      "komputer_pct": 13.8,
+      "tablet_pct": 35.6,
+      "lain_lain_pct": 4.3
+    },
+    {
+      "tahun": 2025,
+      "negeri": "W.P. Labuan",
+      "strata": "Luar bandar",
+      "telefon_bimbit_pct": 78.2,
+      "komputer_pct": 14.5,
+      "tablet_pct": 36.2,
+      "lain_lain_pct": 4.9
+    },
+    {
+      "tahun": 2019,
+      "negeri": "W.P. Putrajaya",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 99.4,
+      "komputer_pct": 59.9,
+      "tablet_pct": 28.1,
+      "lain_lain_pct": 12.6
+    },
+    {
+      "tahun": 2020,
+      "negeri": "W.P. Putrajaya",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 99.8,
+      "komputer_pct": 70.7,
+      "tablet_pct": 35.9,
+      "lain_lain_pct": 28.6
+    },
+    {
+      "tahun": 2021,
+      "negeri": "W.P. Putrajaya",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 99.7,
+      "komputer_pct": 77.8,
+      "tablet_pct": 52,
+      "lain_lain_pct": 40.6
+    },
+    {
+      "tahun": 2022,
+      "negeri": "W.P. Putrajaya",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 97.9,
+      "komputer_pct": 74.8,
+      "tablet_pct": 56.4,
+      "lain_lain_pct": 21.6
+    },
+    {
+      "tahun": 2023,
+      "negeri": "W.P. Putrajaya",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 98,
+      "komputer_pct": 75,
+      "tablet_pct": 56.7,
+      "lain_lain_pct": 22.2
+    },
+    {
+      "tahun": 2024,
+      "negeri": "W.P. Putrajaya",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 98.4,
+      "komputer_pct": 75.3,
+      "tablet_pct": 57,
+      "lain_lain_pct": 22.6
+    },
+    {
+      "tahun": 2025,
+      "negeri": "W.P. Putrajaya",
+      "strata": "Keseluruhan",
+      "telefon_bimbit_pct": 98.9,
+      "komputer_pct": 75.9,
+      "tablet_pct": 57.6,
+      "lain_lain_pct": 23
+    },
+    {
+      "tahun": 2019,
+      "negeri": "W.P. Putrajaya",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 99.4,
+      "komputer_pct": 59.9,
+      "tablet_pct": 28.1,
+      "lain_lain_pct": 12.6
+    },
+    {
+      "tahun": 2020,
+      "negeri": "W.P. Putrajaya",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 99.8,
+      "komputer_pct": 70.7,
+      "tablet_pct": 35.9,
+      "lain_lain_pct": 28.6
+    },
+    {
+      "tahun": 2021,
+      "negeri": "W.P. Putrajaya",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 99.7,
+      "komputer_pct": 77.8,
+      "tablet_pct": 52,
+      "lain_lain_pct": 40.6
+    },
+    {
+      "tahun": 2022,
+      "negeri": "W.P. Putrajaya",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 97.9,
+      "komputer_pct": 74.8,
+      "tablet_pct": 56.4,
+      "lain_lain_pct": 21.6
+    },
+    {
+      "tahun": 2023,
+      "negeri": "W.P. Putrajaya",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 98,
+      "komputer_pct": 75,
+      "tablet_pct": 56.7,
+      "lain_lain_pct": 22.2
+    },
+    {
+      "tahun": 2024,
+      "negeri": "W.P. Putrajaya",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 98.4,
+      "komputer_pct": 75.3,
+      "tablet_pct": 57,
+      "lain_lain_pct": 22.6
+    },
+    {
+      "tahun": 2025,
+      "negeri": "W.P. Putrajaya",
+      "strata": "Bandar",
+      "telefon_bimbit_pct": 98.9,
+      "komputer_pct": 75.9,
+      "tablet_pct": 57.6,
+      "lain_lain_pct": 23
+    }
+  ],
+  "meta": {
+    "title": "Penggunaan Internet mengikut Jenis Peranti dan Negeri (2019–2025) - Muat turun percuma",
+    "description": "Peratus individu pengguna Internet di Malaysia mengikut jenis peranti yang digunakan (telefon bimbit, komputer, tablet, lain-lain), negeri dan strata bandar/luar bandar, daripada Survei Penggunaan dan Capaian ICT oleh Individu dan Isi Rumah (DOSM). Mengandungi 343 rekod. Muat turun dalam format Excel, CSV, PDF.",
+    "seo_title": "Penggunaan Internet mengikut Jenis Peranti dan Negeri (2019–2025) | ListBase",
+    "seo_description": "Muat turun Penggunaan Internet mengikut Jenis Peranti dan Negeri (2019–2025) — 343 rekod. Tersedia dalam format Excel, CSV, PDF.",
+    "key_takeaways": [
+      "Mengandungi 343 rekod / 7 medan",
+      "Muat turun percuma dalam format Excel, CSV dan PDF",
+      "Sumber data: https://data.gov.my/data-catalogue/icths_internet_device"
+    ]
+  }
+}
