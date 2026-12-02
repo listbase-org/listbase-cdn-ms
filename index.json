@@ -1,8 +1,8 @@
 {
   "lang": "ms",
-  "generated": "2026-12-02T02:28:04.012Z",
-  "total_datasets": 763,
-  "total_records": 567710,
+  "generated": "2026-12-02T02:28:13.901Z",
+  "total_datasets": 764,
+  "total_records": 567725,
   "categories": [
     {
       "id": "agriculture",
@@ -26,7 +26,7 @@
     },
     {
       "id": "environment",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "finance",
@@ -3898,6 +3898,51 @@
         "xlsx": {
           "name": "ms-pencemaran-udara-bulanan_MS.xlsx",
           "size": 10709
+        }
+      }
+    },
+    {
+      "id": "ms-pengeluaran-air-negeri-2000-2022",
+      "name": "Pengeluaran Air Terawat mengikut Negeri (2000–2022)",
+      "category": "environment",
+      "record_count": 15,
+      "columns": [
+        "negeri",
+        "tahun_2000",
+        "tahun_2001",
+        "tahun_2002",
+        "tahun_2003",
+        "tahun_2004",
+        "tahun_2005",
+        "tahun_2006",
+        "tahun_2007",
+        "tahun_2008",
+        "tahun_2009",
+        "tahun_2010",
+        "tahun_2011",
+        "tahun_2012",
+        "tahun_2013",
+        "tahun_2014",
+        "tahun_2015",
+        "tahun_2016",
+        "tahun_2017",
+        "tahun_2018",
+        "tahun_2019",
+        "tahun_2020",
+        "tahun_2021",
+        "tahun_2022"
+      ],
+      "source": "https://data.gov.my/data-catalogue/water_production",
+      "updated": "2026-12",
+      "size": 12985,
+      "files": {
+        "csv": {
+          "name": "ms-pengeluaran-air-negeri-2000-2022_MS.csv",
+          "size": 2680
+        },
+        "xlsx": {
+          "name": "ms-pengeluaran-air-negeri-2000-2022_MS.xlsx",
+          "size": 8736
         }
       }
     },
