@@ -1,0 +1,1696 @@
+{
+  "id": "ms-guru-sekolah-kerajaan-mengikut-daerah-2025",
+  "name": "Guru di Sekolah Kerajaan mengikut Negeri dan Daerah (2025)",
+  "title": "Guru di Sekolah Kerajaan mengikut Negeri dan Daerah (2025)",
+  "description": "Bilangan guru di sekolah rendah dan menengah kerajaan Malaysia mengikut negeri, daerah dan jantina pada 30 Jun 2025. Sumber: data.gov.my (Kementerian Pendidikan Malaysia).",
+  "category": "education",
+  "source": "https://data.gov.my/data-catalogue/teachers_district",
+  "source_url": "https://data.gov.my/data-catalogue/teachers_district",
+  "updated": "2026-12",
+  "record_count": 163,
+  "columns": [
+    {
+      "key": "negeri",
+      "label": "Negeri",
+      "type": "string"
+    },
+    {
+      "key": "daerah",
+      "label": "Daerah",
+      "type": "string"
+    },
+    {
+      "key": "guru_rendah",
+      "label": "Guru Rendah",
+      "type": "number"
+    },
+    {
+      "key": "guru_rendah_lelaki",
+      "label": "Guru Rendah Lelaki",
+      "type": "number"
+    },
+    {
+      "key": "guru_rendah_perempuan",
+      "label": "Guru Rendah Perempuan",
+      "type": "number"
+    },
+    {
+      "key": "guru_menengah",
+      "label": "Guru Menengah",
+      "type": "number"
+    },
+    {
+      "key": "guru_menengah_lelaki",
+      "label": "Guru Menengah Lelaki",
+      "type": "number"
+    },
+    {
+      "key": "guru_menengah_perempuan",
+      "label": "Guru Menengah Perempuan",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "negeri": "Malaysia",
+      "daerah": "Semua daerah",
+      "guru_rendah": 236976,
+      "guru_rendah_lelaki": 67655,
+      "guru_rendah_perempuan": 169321,
+      "guru_menengah": 180486,
+      "guru_menengah_lelaki": 48245,
+      "guru_menengah_perempuan": 132241
+    },
+    {
+      "negeri": "Johor",
+      "daerah": "Semua daerah",
+      "guru_rendah": 27722,
+      "guru_rendah_lelaki": 7554,
+      "guru_rendah_perempuan": 20168,
+      "guru_menengah": 21154,
+      "guru_menengah_lelaki": 5404,
+      "guru_menengah_perempuan": 15750
+    },
+    {
+      "negeri": "Johor",
+      "daerah": "Batu Pahat",
+      "guru_rendah": 3458,
+      "guru_rendah_lelaki": 1000,
+      "guru_rendah_perempuan": 2458,
+      "guru_menengah": 2504,
+      "guru_menengah_lelaki": 700,
+      "guru_menengah_perempuan": 1804
+    },
+    {
+      "negeri": "Johor",
+      "daerah": "Johor Bahru",
+      "guru_rendah": 5066,
+      "guru_rendah_lelaki": 1214,
+      "guru_rendah_perempuan": 3852,
+      "guru_menengah": 3900,
+      "guru_menengah_lelaki": 774,
+      "guru_menengah_perempuan": 3126
+    },
+    {
+      "negeri": "Johor",
+      "daerah": "Kluang",
+      "guru_rendah": 2334,
+      "guru_rendah_lelaki": 635,
+      "guru_rendah_perempuan": 1699,
+      "guru_menengah": 1885,
+      "guru_menengah_lelaki": 547,
+      "guru_menengah_perempuan": 1338
+    },
+    {
+      "negeri": "Johor",
+      "daerah": "Kota Tinggi",
+      "guru_rendah": 1902,
+      "guru_rendah_lelaki": 616,
+      "guru_rendah_perempuan": 1286,
+      "guru_menengah": 1462,
+      "guru_menengah_lelaki": 445,
+      "guru_menengah_perempuan": 1017
+    },
+    {
+      "negeri": "Johor",
+      "daerah": "Kulai",
+      "guru_rendah": 2480,
+      "guru_rendah_lelaki": 636,
+      "guru_rendah_perempuan": 1844,
+      "guru_menengah": 1843,
+      "guru_menengah_lelaki": 433,
+      "guru_menengah_perempuan": 1410
+    },
+    {
+      "negeri": "Johor",
+      "daerah": "Mersing",
+      "guru_rendah": 843,
+      "guru_rendah_lelaki": 297,
+      "guru_rendah_perempuan": 546,
+      "guru_menengah": 572,
+      "guru_menengah_lelaki": 174,
+      "guru_menengah_perempuan": 398
+    },
+    {
+      "negeri": "Johor",
+      "daerah": "Muar",
+      "guru_rendah": 2253,
+      "guru_rendah_lelaki": 623,
+      "guru_rendah_perempuan": 1630,
+      "guru_menengah": 1905,
+      "guru_menengah_lelaki": 571,
+      "guru_menengah_perempuan": 1334
+    },
+    {
+      "negeri": "Johor",
+      "daerah": "Pontian",
+      "guru_rendah": 1670,
+      "guru_rendah_lelaki": 485,
+      "guru_rendah_perempuan": 1185,
+      "guru_menengah": 1199,
+      "guru_menengah_lelaki": 330,
+      "guru_menengah_perempuan": 869
+    },
+    {
+      "negeri": "Johor",
+      "daerah": "Segamat",
+      "guru_rendah": 1833,
+      "guru_rendah_lelaki": 546,
+      "guru_rendah_perempuan": 1287,
+      "guru_menengah": 1399,
+      "guru_menengah_lelaki": 455,
+      "guru_menengah_perempuan": 944
+    },
+    {
+      "negeri": "Johor",
+      "daerah": "Tangkak",
+      "guru_rendah": 1268,
+      "guru_rendah_lelaki": 346,
+      "guru_rendah_perempuan": 922,
+      "guru_menengah": 974,
+      "guru_menengah_lelaki": 296,
+      "guru_menengah_perempuan": 678
+    },
+    {
+      "negeri": "Johor",
+      "daerah": "Pasir Gudang",
+      "guru_rendah": 4615,
+      "guru_rendah_lelaki": 1156,
+      "guru_rendah_perempuan": 3459,
+      "guru_menengah": 3511,
+      "guru_menengah_lelaki": 679,
+      "guru_menengah_perempuan": 2832
+    },
+    {
+      "negeri": "Kedah",
+      "daerah": "Semua daerah",
+      "guru_rendah": 16962,
+      "guru_rendah_lelaki": 4784,
+      "guru_rendah_perempuan": 12178,
+      "guru_menengah": 13318,
+      "guru_menengah_lelaki": 3619,
+      "guru_menengah_perempuan": 9699
+    },
+    {
+      "negeri": "Kedah",
+      "daerah": "Baling",
+      "guru_rendah": 1427,
+      "guru_rendah_lelaki": 454,
+      "guru_rendah_perempuan": 973,
+      "guru_menengah": 980,
+      "guru_menengah_lelaki": 305,
+      "guru_menengah_perempuan": 675
+    },
+    {
+      "negeri": "Kedah",
+      "daerah": "Kota Setar",
+      "guru_rendah": 3172,
+      "guru_rendah_lelaki": 852,
+      "guru_rendah_perempuan": 2320,
+      "guru_menengah": 2729,
+      "guru_menengah_lelaki": 753,
+      "guru_menengah_perempuan": 1976
+    },
+    {
+      "negeri": "Kedah",
+      "daerah": "Kuala Muda",
+      "guru_rendah": 3266,
+      "guru_rendah_lelaki": 835,
+      "guru_rendah_perempuan": 2431,
+      "guru_menengah": 2477,
+      "guru_menengah_lelaki": 617,
+      "guru_menengah_perempuan": 1860
+    },
+    {
+      "negeri": "Kedah",
+      "daerah": "Kubang Pasu",
+      "guru_rendah": 2012,
+      "guru_rendah_lelaki": 550,
+      "guru_rendah_perempuan": 1462,
+      "guru_menengah": 1562,
+      "guru_menengah_lelaki": 437,
+      "guru_menengah_perempuan": 1125
+    },
+    {
+      "negeri": "Kedah",
+      "daerah": "Langkawi",
+      "guru_rendah": 843,
+      "guru_rendah_lelaki": 268,
+      "guru_rendah_perempuan": 575,
+      "guru_menengah": 675,
+      "guru_menengah_lelaki": 182,
+      "guru_menengah_perempuan": 493
+    },
+    {
+      "negeri": "Kedah",
+      "daerah": "Padang Terap",
+      "guru_rendah": 660,
+      "guru_rendah_lelaki": 213,
+      "guru_rendah_perempuan": 447,
+      "guru_menengah": 524,
+      "guru_menengah_lelaki": 156,
+      "guru_menengah_perempuan": 368
+    },
+    {
+      "negeri": "Kedah",
+      "daerah": "Pendang",
+      "guru_rendah": 1048,
+      "guru_rendah_lelaki": 317,
+      "guru_rendah_perempuan": 731,
+      "guru_menengah": 816,
+      "guru_menengah_lelaki": 220,
+      "guru_menengah_perempuan": 596
+    },
+    {
+      "negeri": "Kedah",
+      "daerah": "Sik",
+      "guru_rendah": 644,
+      "guru_rendah_lelaki": 206,
+      "guru_rendah_perempuan": 438,
+      "guru_menengah": 479,
+      "guru_menengah_lelaki": 147,
+      "guru_menengah_perempuan": 332
+    },
+    {
+      "negeri": "Kedah",
+      "daerah": "Yan",
+      "guru_rendah": 1174,
+      "guru_rendah_lelaki": 340,
+      "guru_rendah_perempuan": 834,
+      "guru_menengah": 1006,
+      "guru_menengah_lelaki": 278,
+      "guru_menengah_perempuan": 728
+    },
+    {
+      "negeri": "Kedah",
+      "daerah": "Kulim/Bandar Baharu",
+      "guru_rendah": 2716,
+      "guru_rendah_lelaki": 749,
+      "guru_rendah_perempuan": 1967,
+      "guru_menengah": 2070,
+      "guru_menengah_lelaki": 524,
+      "guru_menengah_perempuan": 1546
+    },
+    {
+      "negeri": "Kelantan",
+      "daerah": "Semua daerah",
+      "guru_rendah": 15970,
+      "guru_rendah_lelaki": 5408,
+      "guru_rendah_perempuan": 10562,
+      "guru_menengah": 12429,
+      "guru_menengah_lelaki": 3911,
+      "guru_menengah_perempuan": 8518
+    },
+    {
+      "negeri": "Kelantan",
+      "daerah": "Bachok",
+      "guru_rendah": 1431,
+      "guru_rendah_lelaki": 450,
+      "guru_rendah_perempuan": 981,
+      "guru_menengah": 1290,
+      "guru_menengah_lelaki": 398,
+      "guru_menengah_perempuan": 892
+    },
+    {
+      "negeri": "Kelantan",
+      "daerah": "Gua Musang",
+      "guru_rendah": 1201,
+      "guru_rendah_lelaki": 544,
+      "guru_rendah_perempuan": 657,
+      "guru_menengah": 677,
+      "guru_menengah_lelaki": 209,
+      "guru_menengah_perempuan": 468
+    },
+    {
+      "negeri": "Kelantan",
+      "daerah": "Jeli",
+      "guru_rendah": 517,
+      "guru_rendah_lelaki": 172,
+      "guru_rendah_perempuan": 345,
+      "guru_menengah": 375,
+      "guru_menengah_lelaki": 126,
+      "guru_menengah_perempuan": 249
+    },
+    {
+      "negeri": "Kelantan",
+      "daerah": "Kota Bharu",
+      "guru_rendah": 4508,
+      "guru_rendah_lelaki": 1387,
+      "guru_rendah_perempuan": 3121,
+      "guru_menengah": 3493,
+      "guru_menengah_lelaki": 1089,
+      "guru_menengah_perempuan": 2404
+    },
+    {
+      "negeri": "Kelantan",
+      "daerah": "Kuala Krai",
+      "guru_rendah": 1246,
+      "guru_rendah_lelaki": 462,
+      "guru_rendah_perempuan": 784,
+      "guru_menengah": 951,
+      "guru_menengah_lelaki": 333,
+      "guru_menengah_perempuan": 618
+    },
+    {
+      "negeri": "Kelantan",
+      "daerah": "Machang",
+      "guru_rendah": 953,
+      "guru_rendah_lelaki": 306,
+      "guru_rendah_perempuan": 647,
+      "guru_menengah": 750,
+      "guru_menengah_lelaki": 229,
+      "guru_menengah_perempuan": 521
+    },
+    {
+      "negeri": "Kelantan",
+      "daerah": "Pasir Mas",
+      "guru_rendah": 1947,
+      "guru_rendah_lelaki": 671,
+      "guru_rendah_perempuan": 1276,
+      "guru_menengah": 1588,
+      "guru_menengah_lelaki": 486,
+      "guru_menengah_perempuan": 1102
+    },
+    {
+      "negeri": "Kelantan",
+      "daerah": "Tanah Merah",
+      "guru_rendah": 1244,
+      "guru_rendah_lelaki": 432,
+      "guru_rendah_perempuan": 812,
+      "guru_menengah": 1136,
+      "guru_menengah_lelaki": 363,
+      "guru_menengah_perempuan": 773
+    },
+    {
+      "negeri": "Kelantan",
+      "daerah": "Tumpat",
+      "guru_rendah": 1574,
+      "guru_rendah_lelaki": 541,
+      "guru_rendah_perempuan": 1033,
+      "guru_menengah": 1060,
+      "guru_menengah_lelaki": 304,
+      "guru_menengah_perempuan": 756
+    },
+    {
+      "negeri": "Kelantan",
+      "daerah": "Pasir Putih",
+      "guru_rendah": 1349,
+      "guru_rendah_lelaki": 443,
+      "guru_rendah_perempuan": 906,
+      "guru_menengah": 1109,
+      "guru_menengah_lelaki": 374,
+      "guru_menengah_perempuan": 735
+    },
+    {
+      "negeri": "Melaka",
+      "daerah": "Semua daerah",
+      "guru_rendah": 7734,
+      "guru_rendah_lelaki": 1993,
+      "guru_rendah_perempuan": 5741,
+      "guru_menengah": 6074,
+      "guru_menengah_lelaki": 1557,
+      "guru_menengah_perempuan": 4517
+    },
+    {
+      "negeri": "Melaka",
+      "daerah": "Alor Gajah",
+      "guru_rendah": 2120,
+      "guru_rendah_lelaki": 561,
+      "guru_rendah_perempuan": 1559,
+      "guru_menengah": 1525,
+      "guru_menengah_lelaki": 376,
+      "guru_menengah_perempuan": 1149
+    },
+    {
+      "negeri": "Melaka",
+      "daerah": "Jasin",
+      "guru_rendah": 1565,
+      "guru_rendah_lelaki": 429,
+      "guru_rendah_perempuan": 1136,
+      "guru_menengah": 1325,
+      "guru_menengah_lelaki": 416,
+      "guru_menengah_perempuan": 909
+    },
+    {
+      "negeri": "Melaka",
+      "daerah": "Melaka Tengah",
+      "guru_rendah": 4049,
+      "guru_rendah_lelaki": 1003,
+      "guru_rendah_perempuan": 3046,
+      "guru_menengah": 3224,
+      "guru_menengah_lelaki": 765,
+      "guru_menengah_perempuan": 2459
+    },
+    {
+      "negeri": "Negeri Sembilan",
+      "daerah": "Semua daerah",
+      "guru_rendah": 9697,
+      "guru_rendah_lelaki": 2348,
+      "guru_rendah_perempuan": 7349,
+      "guru_menengah": 7950,
+      "guru_menengah_lelaki": 1998,
+      "guru_menengah_perempuan": 5952
+    },
+    {
+      "negeri": "Negeri Sembilan",
+      "daerah": "Kuala Pilah",
+      "guru_rendah": 805,
+      "guru_rendah_lelaki": 244,
+      "guru_rendah_perempuan": 561,
+      "guru_menengah": 748,
+      "guru_menengah_lelaki": 248,
+      "guru_menengah_perempuan": 500
+    },
+    {
+      "negeri": "Negeri Sembilan",
+      "daerah": "Port Dickson",
+      "guru_rendah": 1246,
+      "guru_rendah_lelaki": 277,
+      "guru_rendah_perempuan": 969,
+      "guru_menengah": 882,
+      "guru_menengah_lelaki": 206,
+      "guru_menengah_perempuan": 676
+    },
+    {
+      "negeri": "Negeri Sembilan",
+      "daerah": "Rembau",
+      "guru_rendah": 554,
+      "guru_rendah_lelaki": 154,
+      "guru_rendah_perempuan": 400,
+      "guru_menengah": 780,
+      "guru_menengah_lelaki": 246,
+      "guru_menengah_perempuan": 534
+    },
+    {
+      "negeri": "Negeri Sembilan",
+      "daerah": "Seremban",
+      "guru_rendah": 4567,
+      "guru_rendah_lelaki": 910,
+      "guru_rendah_perempuan": 3657,
+      "guru_menengah": 3667,
+      "guru_menengah_lelaki": 727,
+      "guru_menengah_perempuan": 2940
+    },
+    {
+      "negeri": "Negeri Sembilan",
+      "daerah": "Tampin",
+      "guru_rendah": 891,
+      "guru_rendah_lelaki": 256,
+      "guru_rendah_perempuan": 635,
+      "guru_menengah": 613,
+      "guru_menengah_lelaki": 177,
+      "guru_menengah_perempuan": 436
+    },
+    {
+      "negeri": "Negeri Sembilan",
+      "daerah": "Jempol/Jelebu",
+      "guru_rendah": 1634,
+      "guru_rendah_lelaki": 507,
+      "guru_rendah_perempuan": 1127,
+      "guru_menengah": 1260,
+      "guru_menengah_lelaki": 394,
+      "guru_menengah_perempuan": 866
+    },
+    {
+      "negeri": "Pahang",
+      "daerah": "Semua daerah",
+      "guru_rendah": 14196,
+      "guru_rendah_lelaki": 4239,
+      "guru_rendah_perempuan": 9957,
+      "guru_menengah": 11345,
+      "guru_menengah_lelaki": 3228,
+      "guru_menengah_perempuan": 8117
+    },
+    {
+      "negeri": "Pahang",
+      "daerah": "Bentong",
+      "guru_rendah": 904,
+      "guru_rendah_lelaki": 230,
+      "guru_rendah_perempuan": 674,
+      "guru_menengah": 949,
+      "guru_menengah_lelaki": 304,
+      "guru_menengah_perempuan": 645
+    },
+    {
+      "negeri": "Pahang",
+      "daerah": "Bera",
+      "guru_rendah": 917,
+      "guru_rendah_lelaki": 289,
+      "guru_rendah_perempuan": 628,
+      "guru_menengah": 565,
+      "guru_menengah_lelaki": 178,
+      "guru_menengah_perempuan": 387
+    },
+    {
+      "negeri": "Pahang",
+      "daerah": "Cameron Highlands",
+      "guru_rendah": 419,
+      "guru_rendah_lelaki": 122,
+      "guru_rendah_perempuan": 297,
+      "guru_menengah": 191,
+      "guru_menengah_lelaki": 55,
+      "guru_menengah_perempuan": 136
+    },
+    {
+      "negeri": "Pahang",
+      "daerah": "Jerantut",
+      "guru_rendah": 1079,
+      "guru_rendah_lelaki": 385,
+      "guru_rendah_perempuan": 694,
+      "guru_menengah": 775,
+      "guru_menengah_lelaki": 254,
+      "guru_menengah_perempuan": 521
+    },
+    {
+      "negeri": "Pahang",
+      "daerah": "Kuantan",
+      "guru_rendah": 3896,
+      "guru_rendah_lelaki": 962,
+      "guru_rendah_perempuan": 2934,
+      "guru_menengah": 3238,
+      "guru_menengah_lelaki": 696,
+      "guru_menengah_perempuan": 2542
+    },
+    {
+      "negeri": "Pahang",
+      "daerah": "Lipis",
+      "guru_rendah": 968,
+      "guru_rendah_lelaki": 328,
+      "guru_rendah_perempuan": 640,
+      "guru_menengah": 795,
+      "guru_menengah_lelaki": 265,
+      "guru_menengah_perempuan": 530
+    },
+    {
+      "negeri": "Pahang",
+      "daerah": "Maran",
+      "guru_rendah": 1150,
+      "guru_rendah_lelaki": 392,
+      "guru_rendah_perempuan": 758,
+      "guru_menengah": 947,
+      "guru_menengah_lelaki": 285,
+      "guru_menengah_perempuan": 662
+    },
+    {
+      "negeri": "Pahang",
+      "daerah": "Pekan",
+      "guru_rendah": 1251,
+      "guru_rendah_lelaki": 376,
+      "guru_rendah_perempuan": 875,
+      "guru_menengah": 878,
+      "guru_menengah_lelaki": 247,
+      "guru_menengah_perempuan": 631
+    },
+    {
+      "negeri": "Pahang",
+      "daerah": "Raub",
+      "guru_rendah": 861,
+      "guru_rendah_lelaki": 253,
+      "guru_rendah_perempuan": 608,
+      "guru_menengah": 622,
+      "guru_menengah_lelaki": 195,
+      "guru_menengah_perempuan": 427
+    },
+    {
+      "negeri": "Pahang",
+      "daerah": "Rompin",
+      "guru_rendah": 1159,
+      "guru_rendah_lelaki": 428,
+      "guru_rendah_perempuan": 731,
+      "guru_menengah": 1069,
+      "guru_menengah_lelaki": 358,
+      "guru_menengah_perempuan": 711
+    },
+    {
+      "negeri": "Pahang",
+      "daerah": "Temerloh",
+      "guru_rendah": 1592,
+      "guru_rendah_lelaki": 474,
+      "guru_rendah_perempuan": 1118,
+      "guru_menengah": 1316,
+      "guru_menengah_lelaki": 391,
+      "guru_menengah_perempuan": 925
+    },
+    {
+      "negeri": "Perak",
+      "daerah": "Semua daerah",
+      "guru_rendah": 20721,
+      "guru_rendah_lelaki": 5828,
+      "guru_rendah_perempuan": 14893,
+      "guru_menengah": 16964,
+      "guru_menengah_lelaki": 4800,
+      "guru_menengah_perempuan": 12164
+    },
+    {
+      "negeri": "Perak",
+      "daerah": "Bagan Datuk",
+      "guru_rendah": 840,
+      "guru_rendah_lelaki": 268,
+      "guru_rendah_perempuan": 572,
+      "guru_menengah": 554,
+      "guru_menengah_lelaki": 196,
+      "guru_menengah_perempuan": 358
+    },
+    {
+      "negeri": "Perak",
+      "daerah": "Batang Padang",
+      "guru_rendah": 1271,
+      "guru_rendah_lelaki": 366,
+      "guru_rendah_perempuan": 905,
+      "guru_menengah": 856,
+      "guru_menengah_lelaki": 265,
+      "guru_menengah_perempuan": 591
+    },
+    {
+      "negeri": "Perak",
+      "daerah": "Hilir Perak",
+      "guru_rendah": 1217,
+      "guru_rendah_lelaki": 360,
+      "guru_rendah_perempuan": 857,
+      "guru_menengah": 1086,
+      "guru_menengah_lelaki": 320,
+      "guru_menengah_perempuan": 766
+    },
+    {
+      "negeri": "Perak",
+      "daerah": "Hulu Perak",
+      "guru_rendah": 1186,
+      "guru_rendah_lelaki": 478,
+      "guru_rendah_perempuan": 708,
+      "guru_menengah": 779,
+      "guru_menengah_lelaki": 240,
+      "guru_menengah_perempuan": 539
+    },
+    {
+      "negeri": "Perak",
+      "daerah": "Kerian",
+      "guru_rendah": 1683,
+      "guru_rendah_lelaki": 508,
+      "guru_rendah_perempuan": 1175,
+      "guru_menengah": 1584,
+      "guru_menengah_lelaki": 522,
+      "guru_menengah_perempuan": 1062
+    },
+    {
+      "negeri": "Perak",
+      "daerah": "Kuala Kangsar",
+      "guru_rendah": 1851,
+      "guru_rendah_lelaki": 598,
+      "guru_rendah_perempuan": 1253,
+      "guru_menengah": 1593,
+      "guru_menengah_lelaki": 491,
+      "guru_menengah_perempuan": 1102
+    },
+    {
+      "negeri": "Perak",
+      "daerah": "Muallim",
+      "guru_rendah": 750,
+      "guru_rendah_lelaki": 211,
+      "guru_rendah_perempuan": 539,
+      "guru_menengah": 656,
+      "guru_menengah_lelaki": 162,
+      "guru_menengah_perempuan": 494
+    },
+    {
+      "negeri": "Perak",
+      "daerah": "Perak Tengah",
+      "guru_rendah": 1169,
+      "guru_rendah_lelaki": 364,
+      "guru_rendah_perempuan": 805,
+      "guru_menengah": 960,
+      "guru_menengah_lelaki": 315,
+      "guru_menengah_perempuan": 645
+    },
+    {
+      "negeri": "Perak",
+      "daerah": "Kinta Selatan",
+      "guru_rendah": 1518,
+      "guru_rendah_lelaki": 401,
+      "guru_rendah_perempuan": 1117,
+      "guru_menengah": 1046,
+      "guru_menengah_lelaki": 288,
+      "guru_menengah_perempuan": 758
+    },
+    {
+      "negeri": "Perak",
+      "daerah": "Kinta Utara",
+      "guru_rendah": 4261,
+      "guru_rendah_lelaki": 1008,
+      "guru_rendah_perempuan": 3253,
+      "guru_menengah": 4027,
+      "guru_menengah_lelaki": 1019,
+      "guru_menengah_perempuan": 3008
+    },
+    {
+      "negeri": "Perak",
+      "daerah": "Larut/Matang/Selama",
+      "guru_rendah": 2766,
+      "guru_rendah_lelaki": 796,
+      "guru_rendah_perempuan": 1970,
+      "guru_menengah": 2279,
+      "guru_menengah_lelaki": 675,
+      "guru_menengah_perempuan": 1604
+    },
+    {
+      "negeri": "Perak",
+      "daerah": "Manjung",
+      "guru_rendah": 2209,
+      "guru_rendah_lelaki": 470,
+      "guru_rendah_perempuan": 1739,
+      "guru_menengah": 1544,
+      "guru_menengah_lelaki": 307,
+      "guru_menengah_perempuan": 1237
+    },
+    {
+      "negeri": "Perlis",
+      "daerah": "Semua daerah",
+      "guru_rendah": 2410,
+      "guru_rendah_lelaki": 695,
+      "guru_rendah_perempuan": 1715,
+      "guru_menengah": 2288,
+      "guru_menengah_lelaki": 728,
+      "guru_menengah_perempuan": 1560
+    },
+    {
+      "negeri": "Perlis",
+      "daerah": "Perlis",
+      "guru_rendah": 2410,
+      "guru_rendah_lelaki": 695,
+      "guru_rendah_perempuan": 1715,
+      "guru_menengah": 2288,
+      "guru_menengah_lelaki": 728,
+      "guru_menengah_perempuan": 1560
+    },
+    {
+      "negeri": "Pulau Pinang",
+      "daerah": "Semua daerah",
+      "guru_rendah": 10355,
+      "guru_rendah_lelaki": 2321,
+      "guru_rendah_perempuan": 8034,
+      "guru_menengah": 8857,
+      "guru_menengah_lelaki": 2059,
+      "guru_menengah_perempuan": 6798
+    },
+    {
+      "negeri": "Pulau Pinang",
+      "daerah": "Barat Daya",
+      "guru_rendah": 1518,
+      "guru_rendah_lelaki": 394,
+      "guru_rendah_perempuan": 1124,
+      "guru_menengah": 897,
+      "guru_menengah_lelaki": 203,
+      "guru_menengah_perempuan": 694
+    },
+    {
+      "negeri": "Pulau Pinang",
+      "daerah": "Seberang Perai Selatan",
+      "guru_rendah": 1430,
+      "guru_rendah_lelaki": 321,
+      "guru_rendah_perempuan": 1109,
+      "guru_menengah": 1273,
+      "guru_menengah_lelaki": 341,
+      "guru_menengah_perempuan": 932
+    },
+    {
+      "negeri": "Pulau Pinang",
+      "daerah": "Seberang Perai Tengah",
+      "guru_rendah": 2548,
+      "guru_rendah_lelaki": 542,
+      "guru_rendah_perempuan": 2006,
+      "guru_menengah": 2172,
+      "guru_menengah_lelaki": 472,
+      "guru_menengah_perempuan": 1700
+    },
+    {
+      "negeri": "Pulau Pinang",
+      "daerah": "Seberang Perai Utara",
+      "guru_rendah": 2535,
+      "guru_rendah_lelaki": 588,
+      "guru_rendah_perempuan": 1947,
+      "guru_menengah": 2164,
+      "guru_menengah_lelaki": 537,
+      "guru_menengah_perempuan": 1627
+    },
+    {
+      "negeri": "Pulau Pinang",
+      "daerah": "Timur Laut",
+      "guru_rendah": 2324,
+      "guru_rendah_lelaki": 476,
+      "guru_rendah_perempuan": 1848,
+      "guru_menengah": 2351,
+      "guru_menengah_lelaki": 506,
+      "guru_menengah_perempuan": 1845
+    },
+    {
+      "negeri": "Sabah",
+      "daerah": "Semua daerah",
+      "guru_rendah": 26655,
+      "guru_rendah_lelaki": 9486,
+      "guru_rendah_perempuan": 17169,
+      "guru_menengah": 17273,
+      "guru_menengah_lelaki": 5958,
+      "guru_menengah_perempuan": 11315
+    },
+    {
+      "negeri": "Sabah",
+      "daerah": "Beaufort",
+      "guru_rendah": 1013,
+      "guru_rendah_lelaki": 359,
+      "guru_rendah_perempuan": 654,
+      "guru_menengah": 675,
+      "guru_menengah_lelaki": 272,
+      "guru_menengah_perempuan": 403
+    },
+    {
+      "negeri": "Sabah",
+      "daerah": "Beluran",
+      "guru_rendah": 764,
+      "guru_rendah_lelaki": 347,
+      "guru_rendah_perempuan": 417,
+      "guru_menengah": 312,
+      "guru_menengah_lelaki": 127,
+      "guru_menengah_perempuan": 185
+    },
+    {
+      "negeri": "Sabah",
+      "daerah": "Keningau",
+      "guru_rendah": 1676,
+      "guru_rendah_lelaki": 690,
+      "guru_rendah_perempuan": 986,
+      "guru_menengah": 1225,
+      "guru_menengah_lelaki": 502,
+      "guru_menengah_perempuan": 723
+    },
+    {
+      "negeri": "Sabah",
+      "daerah": "Kinabatangan",
+      "guru_rendah": 640,
+      "guru_rendah_lelaki": 302,
+      "guru_rendah_perempuan": 338,
+      "guru_menengah": 238,
+      "guru_menengah_lelaki": 78,
+      "guru_menengah_perempuan": 160
+    },
+    {
+      "negeri": "Sabah",
+      "daerah": "Kota Belud",
+      "guru_rendah": 1218,
+      "guru_rendah_lelaki": 431,
+      "guru_rendah_perempuan": 787,
+      "guru_menengah": 748,
+      "guru_menengah_lelaki": 255,
+      "guru_menengah_perempuan": 493
+    },
+    {
+      "negeri": "Sabah",
+      "daerah": "Kota Kinabalu",
+      "guru_rendah": 2595,
+      "guru_rendah_lelaki": 627,
+      "guru_rendah_perempuan": 1968,
+      "guru_menengah": 2029,
+      "guru_menengah_lelaki": 629,
+      "guru_menengah_perempuan": 1400
+    },
+    {
+      "negeri": "Sabah",
+      "daerah": "Kota Marudu",
+      "guru_rendah": 871,
+      "guru_rendah_lelaki": 353,
+      "guru_rendah_perempuan": 518,
+      "guru_menengah": 603,
+      "guru_menengah_lelaki": 226,
+      "guru_menengah_perempuan": 377
+    },
+    {
+      "negeri": "Sabah",
+      "daerah": "Kuala Penyu",
+      "guru_rendah": 418,
+      "guru_rendah_lelaki": 161,
+      "guru_rendah_perempuan": 257,
+      "guru_menengah": 186,
+      "guru_menengah_lelaki": 69,
+      "guru_menengah_perempuan": 117
+    },
+    {
+      "negeri": "Sabah",
+      "daerah": "Kudat",
+      "guru_rendah": 1120,
+      "guru_rendah_lelaki": 436,
+      "guru_rendah_perempuan": 684,
+      "guru_menengah": 825,
+      "guru_menengah_lelaki": 345,
+      "guru_menengah_perempuan": 480
+    },
+    {
+      "negeri": "Sabah",
+      "daerah": "Kunak",
+      "guru_rendah": 489,
+      "guru_rendah_lelaki": 173,
+      "guru_rendah_perempuan": 316,
+      "guru_menengah": 292,
+      "guru_menengah_lelaki": 80,
+      "guru_menengah_perempuan": 212
+    },
+    {
+      "negeri": "Sabah",
+      "daerah": "Lahad Datu",
+      "guru_rendah": 1382,
+      "guru_rendah_lelaki": 469,
+      "guru_rendah_perempuan": 913,
+      "guru_menengah": 1032,
+      "guru_menengah_lelaki": 302,
+      "guru_menengah_perempuan": 730
+    },
+    {
+      "negeri": "Sabah",
+      "daerah": "Papar",
+      "guru_rendah": 1286,
+      "guru_rendah_lelaki": 381,
+      "guru_rendah_perempuan": 905,
+      "guru_menengah": 859,
+      "guru_menengah_lelaki": 236,
+      "guru_menengah_perempuan": 623
+    },
+    {
+      "negeri": "Sabah",
+      "daerah": "Penampang",
+      "guru_rendah": 1076,
+      "guru_rendah_lelaki": 268,
+      "guru_rendah_perempuan": 808,
+      "guru_menengah": 760,
+      "guru_menengah_lelaki": 174,
+      "guru_menengah_perempuan": 586
+    },
+    {
+      "negeri": "Sabah",
+      "daerah": "Pitas",
+      "guru_rendah": 638,
+      "guru_rendah_lelaki": 304,
+      "guru_rendah_perempuan": 334,
+      "guru_menengah": 363,
+      "guru_menengah_lelaki": 155,
+      "guru_menengah_perempuan": 208
+    },
+    {
+      "negeri": "Sabah",
+      "daerah": "Ranau",
+      "guru_rendah": 1261,
+      "guru_rendah_lelaki": 523,
+      "guru_rendah_perempuan": 738,
+      "guru_menengah": 739,
+      "guru_menengah_lelaki": 308,
+      "guru_menengah_perempuan": 431
+    },
+    {
+      "negeri": "Sabah",
+      "daerah": "Sandakan",
+      "guru_rendah": 2136,
+      "guru_rendah_lelaki": 676,
+      "guru_rendah_perempuan": 1460,
+      "guru_menengah": 1564,
+      "guru_menengah_lelaki": 489,
+      "guru_menengah_perempuan": 1075
+    },
+    {
+      "negeri": "Sabah",
+      "daerah": "Semporna",
+      "guru_rendah": 1290,
+      "guru_rendah_lelaki": 528,
+      "guru_rendah_perempuan": 762,
+      "guru_menengah": 791,
+      "guru_menengah_lelaki": 311,
+      "guru_menengah_perempuan": 480
+    },
+    {
+      "negeri": "Sabah",
+      "daerah": "Sipitang",
+      "guru_rendah": 475,
+      "guru_rendah_lelaki": 153,
+      "guru_rendah_perempuan": 322,
+      "guru_menengah": 247,
+      "guru_menengah_lelaki": 90,
+      "guru_menengah_perempuan": 157
+    },
+    {
+      "negeri": "Sabah",
+      "daerah": "Tambunan",
+      "guru_rendah": 518,
+      "guru_rendah_lelaki": 232,
+      "guru_rendah_perempuan": 286,
+      "guru_menengah": 279,
+      "guru_menengah_lelaki": 115,
+      "guru_menengah_perempuan": 164
+    },
+    {
+      "negeri": "Sabah",
+      "daerah": "Tawau",
+      "guru_rendah": 2305,
+      "guru_rendah_lelaki": 701,
+      "guru_rendah_perempuan": 1604,
+      "guru_menengah": 1745,
+      "guru_menengah_lelaki": 575,
+      "guru_menengah_perempuan": 1170
+    },
+    {
+      "negeri": "Sabah",
+      "daerah": "Tenom",
+      "guru_rendah": 805,
+      "guru_rendah_lelaki": 316,
+      "guru_rendah_perempuan": 489,
+      "guru_menengah": 367,
+      "guru_menengah_lelaki": 123,
+      "guru_menengah_perempuan": 244
+    },
+    {
+      "negeri": "Sabah",
+      "daerah": "Tuaran",
+      "guru_rendah": 1625,
+      "guru_rendah_lelaki": 561,
+      "guru_rendah_perempuan": 1064,
+      "guru_menengah": 874,
+      "guru_menengah_lelaki": 280,
+      "guru_menengah_perempuan": 594
+    },
+    {
+      "negeri": "Sabah",
+      "daerah": "Pensiangan",
+      "guru_rendah": 480,
+      "guru_rendah_lelaki": 233,
+      "guru_rendah_perempuan": 247,
+      "guru_menengah": 207,
+      "guru_menengah_lelaki": 87,
+      "guru_menengah_perempuan": 120
+    },
+    {
+      "negeri": "Sabah",
+      "daerah": "Telupid/Tongod",
+      "guru_rendah": 574,
+      "guru_rendah_lelaki": 262,
+      "guru_rendah_perempuan": 312,
+      "guru_menengah": 313,
+      "guru_menengah_lelaki": 130,
+      "guru_menengah_perempuan": 183
+    },
+    {
+      "negeri": "Sarawak",
+      "daerah": "Semua daerah",
+      "guru_rendah": 25646,
+      "guru_rendah_lelaki": 8330,
+      "guru_rendah_perempuan": 17316,
+      "guru_menengah": 15926,
+      "guru_menengah_lelaki": 5152,
+      "guru_menengah_perempuan": 10774
+    },
+    {
+      "negeri": "Sarawak",
+      "daerah": "Bau",
+      "guru_rendah": 660,
+      "guru_rendah_lelaki": 212,
+      "guru_rendah_perempuan": 448,
+      "guru_menengah": 372,
+      "guru_menengah_lelaki": 128,
+      "guru_menengah_perempuan": 244
+    },
+    {
+      "negeri": "Sarawak",
+      "daerah": "Belaga",
+      "guru_rendah": 269,
+      "guru_rendah_lelaki": 136,
+      "guru_rendah_perempuan": 133,
+      "guru_menengah": 145,
+      "guru_menengah_lelaki": 75,
+      "guru_menengah_perempuan": 70
+    },
+    {
+      "negeri": "Sarawak",
+      "daerah": "Betong",
+      "guru_rendah": 874,
+      "guru_rendah_lelaki": 334,
+      "guru_rendah_perempuan": 540,
+      "guru_menengah": 588,
+      "guru_menengah_lelaki": 257,
+      "guru_menengah_perempuan": 331
+    },
+    {
+      "negeri": "Sarawak",
+      "daerah": "Bintulu",
+      "guru_rendah": 1171,
+      "guru_rendah_lelaki": 250,
+      "guru_rendah_perempuan": 921,
+      "guru_menengah": 1054,
+      "guru_menengah_lelaki": 277,
+      "guru_menengah_perempuan": 777
+    },
+    {
+      "negeri": "Sarawak",
+      "daerah": "Dalat",
+      "guru_rendah": 409,
+      "guru_rendah_lelaki": 141,
+      "guru_rendah_perempuan": 268,
+      "guru_menengah": 237,
+      "guru_menengah_lelaki": 102,
+      "guru_menengah_perempuan": 135
+    },
+    {
+      "negeri": "Sarawak",
+      "daerah": "Daro",
+      "guru_rendah": 669,
+      "guru_rendah_lelaki": 258,
+      "guru_rendah_perempuan": 411,
+      "guru_menengah": 241,
+      "guru_menengah_lelaki": 100,
+      "guru_menengah_perempuan": 141
+    },
+    {
+      "negeri": "Sarawak",
+      "daerah": "Julau",
+      "guru_rendah": 494,
+      "guru_rendah_lelaki": 246,
+      "guru_rendah_perempuan": 248,
+      "guru_menengah": 170,
+      "guru_menengah_lelaki": 73,
+      "guru_menengah_perempuan": 97
+    },
+    {
+      "negeri": "Sarawak",
+      "daerah": "Kanowit",
+      "guru_rendah": 509,
+      "guru_rendah_lelaki": 203,
+      "guru_rendah_perempuan": 306,
+      "guru_menengah": 187,
+      "guru_menengah_lelaki": 65,
+      "guru_menengah_perempuan": 122
+    },
+    {
+      "negeri": "Sarawak",
+      "daerah": "Kapit",
+      "guru_rendah": 744,
+      "guru_rendah_lelaki": 312,
+      "guru_rendah_perempuan": 432,
+      "guru_menengah": 395,
+      "guru_menengah_lelaki": 147,
+      "guru_menengah_perempuan": 248
+    },
+    {
+      "negeri": "Sarawak",
+      "daerah": "Kuching",
+      "guru_rendah": 2432,
+      "guru_rendah_lelaki": 601,
+      "guru_rendah_perempuan": 1831,
+      "guru_menengah": 2172,
+      "guru_menengah_lelaki": 599,
+      "guru_menengah_perempuan": 1573
+    },
+    {
+      "negeri": "Sarawak",
+      "daerah": "Lawas",
+      "guru_rendah": 535,
+      "guru_rendah_lelaki": 188,
+      "guru_rendah_perempuan": 347,
+      "guru_menengah": 243,
+      "guru_menengah_lelaki": 86,
+      "guru_menengah_perempuan": 157
+    },
+    {
+      "negeri": "Sarawak",
+      "daerah": "Limbang",
+      "guru_rendah": 594,
+      "guru_rendah_lelaki": 202,
+      "guru_rendah_perempuan": 392,
+      "guru_menengah": 356,
+      "guru_menengah_lelaki": 101,
+      "guru_menengah_perempuan": 255
+    },
+    {
+      "negeri": "Sarawak",
+      "daerah": "Lubok Antu",
+      "guru_rendah": 407,
+      "guru_rendah_lelaki": 178,
+      "guru_rendah_perempuan": 229,
+      "guru_menengah": 161,
+      "guru_menengah_lelaki": 67,
+      "guru_menengah_perempuan": 94
+    },
+    {
+      "negeri": "Sarawak",
+      "daerah": "Lundu",
+      "guru_rendah": 507,
+      "guru_rendah_lelaki": 177,
+      "guru_rendah_perempuan": 330,
+      "guru_menengah": 231,
+      "guru_menengah_lelaki": 78,
+      "guru_menengah_perempuan": 153
+    },
+    {
+      "negeri": "Sarawak",
+      "daerah": "Miri",
+      "guru_rendah": 1745,
+      "guru_rendah_lelaki": 438,
+      "guru_rendah_perempuan": 1307,
+      "guru_menengah": 1483,
+      "guru_menengah_lelaki": 381,
+      "guru_menengah_perempuan": 1102
+    },
+    {
+      "negeri": "Sarawak",
+      "daerah": "Mukah",
+      "guru_rendah": 562,
+      "guru_rendah_lelaki": 209,
+      "guru_rendah_perempuan": 353,
+      "guru_menengah": 260,
+      "guru_menengah_lelaki": 83,
+      "guru_menengah_perempuan": 177
+    },
+    {
+      "negeri": "Sarawak",
+      "daerah": "Samarahan",
+      "guru_rendah": 1368,
+      "guru_rendah_lelaki": 436,
+      "guru_rendah_perempuan": 932,
+      "guru_menengah": 960,
+      "guru_menengah_lelaki": 320,
+      "guru_menengah_perempuan": 640
+    },
+    {
+      "negeri": "Sarawak",
+      "daerah": "Saratok",
+      "guru_rendah": 814,
+      "guru_rendah_lelaki": 291,
+      "guru_rendah_perempuan": 523,
+      "guru_menengah": 367,
+      "guru_menengah_lelaki": 133,
+      "guru_menengah_perempuan": 234
+    },
+    {
+      "negeri": "Sarawak",
+      "daerah": "Sarikei",
+      "guru_rendah": 782,
+      "guru_rendah_lelaki": 213,
+      "guru_rendah_perempuan": 569,
+      "guru_menengah": 401,
+      "guru_menengah_lelaki": 124,
+      "guru_menengah_perempuan": 277
+    },
+    {
+      "negeri": "Sarawak",
+      "daerah": "Selangau",
+      "guru_rendah": 343,
+      "guru_rendah_lelaki": 151,
+      "guru_rendah_perempuan": 192,
+      "guru_menengah": 50,
+      "guru_menengah_lelaki": 24,
+      "guru_menengah_perempuan": 26
+    },
+    {
+      "negeri": "Sarawak",
+      "daerah": "Serian",
+      "guru_rendah": 1588,
+      "guru_rendah_lelaki": 586,
+      "guru_rendah_perempuan": 1002,
+      "guru_menengah": 895,
+      "guru_menengah_lelaki": 319,
+      "guru_menengah_perempuan": 576
+    },
+    {
+      "negeri": "Sarawak",
+      "daerah": "Sibu",
+      "guru_rendah": 2341,
+      "guru_rendah_lelaki": 525,
+      "guru_rendah_perempuan": 1816,
+      "guru_menengah": 1810,
+      "guru_menengah_lelaki": 500,
+      "guru_menengah_perempuan": 1310
+    },
+    {
+      "negeri": "Sarawak",
+      "daerah": "Simunjan",
+      "guru_rendah": 706,
+      "guru_rendah_lelaki": 303,
+      "guru_rendah_perempuan": 403,
+      "guru_menengah": 235,
+      "guru_menengah_lelaki": 74,
+      "guru_menengah_perempuan": 161
+    },
+    {
+      "negeri": "Sarawak",
+      "daerah": "Song",
+      "guru_rendah": 252,
+      "guru_rendah_lelaki": 100,
+      "guru_rendah_perempuan": 152,
+      "guru_menengah": 131,
+      "guru_menengah_lelaki": 53,
+      "guru_menengah_perempuan": 78
+    },
+    {
+      "negeri": "Sarawak",
+      "daerah": "Sri Aman",
+      "guru_rendah": 648,
+      "guru_rendah_lelaki": 221,
+      "guru_rendah_perempuan": 427,
+      "guru_menengah": 378,
+      "guru_menengah_lelaki": 120,
+      "guru_menengah_perempuan": 258
+    },
+    {
+      "negeri": "Sarawak",
+      "daerah": "Subis",
+      "guru_rendah": 681,
+      "guru_rendah_lelaki": 222,
+      "guru_rendah_perempuan": 459,
+      "guru_menengah": 311,
+      "guru_menengah_lelaki": 104,
+      "guru_menengah_perempuan": 207
+    },
+    {
+      "negeri": "Sarawak",
+      "daerah": "Baram",
+      "guru_rendah": 828,
+      "guru_rendah_lelaki": 392,
+      "guru_rendah_perempuan": 436,
+      "guru_menengah": 357,
+      "guru_menengah_lelaki": 169,
+      "guru_menengah_perempuan": 188
+    },
+    {
+      "negeri": "Sarawak",
+      "daerah": "Meradong",
+      "guru_rendah": 483,
+      "guru_rendah_lelaki": 157,
+      "guru_rendah_perempuan": 326,
+      "guru_menengah": 292,
+      "guru_menengah_lelaki": 95,
+      "guru_menengah_perempuan": 197
+    },
+    {
+      "negeri": "Sarawak",
+      "daerah": "Padawan",
+      "guru_rendah": 1744,
+      "guru_rendah_lelaki": 451,
+      "guru_rendah_perempuan": 1293,
+      "guru_menengah": 1254,
+      "guru_menengah_lelaki": 428,
+      "guru_menengah_perempuan": 826
+    },
+    {
+      "negeri": "Sarawak",
+      "daerah": "Tatau/Sebauh",
+      "guru_rendah": 487,
+      "guru_rendah_lelaki": 197,
+      "guru_rendah_perempuan": 290,
+      "guru_menengah": 190,
+      "guru_menengah_lelaki": 70,
+      "guru_menengah_perempuan": 120
+    },
+    {
+      "negeri": "Selangor",
+      "daerah": "Semua daerah",
+      "guru_rendah": 35894,
+      "guru_rendah_lelaki": 8196,
+      "guru_rendah_perempuan": 27698,
+      "guru_menengah": 26514,
+      "guru_menengah_lelaki": 4861,
+      "guru_menengah_perempuan": 21653
+    },
+    {
+      "negeri": "Selangor",
+      "daerah": "Gombak",
+      "guru_rendah": 4566,
+      "guru_rendah_lelaki": 1109,
+      "guru_rendah_perempuan": 3457,
+      "guru_menengah": 3688,
+      "guru_menengah_lelaki": 642,
+      "guru_menengah_perempuan": 3046
+    },
+    {
+      "negeri": "Selangor",
+      "daerah": "Ulu Langat",
+      "guru_rendah": 6382,
+      "guru_rendah_lelaki": 1394,
+      "guru_rendah_perempuan": 4988,
+      "guru_menengah": 4463,
+      "guru_menengah_lelaki": 689,
+      "guru_menengah_perempuan": 3774
+    },
+    {
+      "negeri": "Selangor",
+      "daerah": "Ulu Selangor",
+      "guru_rendah": 1927,
+      "guru_rendah_lelaki": 441,
+      "guru_rendah_perempuan": 1486,
+      "guru_menengah": 1340,
+      "guru_menengah_lelaki": 270,
+      "guru_menengah_perempuan": 1070
+    },
+    {
+      "negeri": "Selangor",
+      "daerah": "Klang",
+      "guru_rendah": 5750,
+      "guru_rendah_lelaki": 1230,
+      "guru_rendah_perempuan": 4520,
+      "guru_menengah": 4120,
+      "guru_menengah_lelaki": 712,
+      "guru_menengah_perempuan": 3408
+    },
+    {
+      "negeri": "Selangor",
+      "daerah": "Kuala Langat",
+      "guru_rendah": 2328,
+      "guru_rendah_lelaki": 552,
+      "guru_rendah_perempuan": 1776,
+      "guru_menengah": 1742,
+      "guru_menengah_lelaki": 371,
+      "guru_menengah_perempuan": 1371
+    },
+    {
+      "negeri": "Selangor",
+      "daerah": "Kuala Selangor",
+      "guru_rendah": 2394,
+      "guru_rendah_lelaki": 568,
+      "guru_rendah_perempuan": 1826,
+      "guru_menengah": 1793,
+      "guru_menengah_lelaki": 403,
+      "guru_menengah_perempuan": 1390
+    },
+    {
+      "negeri": "Selangor",
+      "daerah": "Sabak Bernam",
+      "guru_rendah": 1110,
+      "guru_rendah_lelaki": 353,
+      "guru_rendah_perempuan": 757,
+      "guru_menengah": 1154,
+      "guru_menengah_lelaki": 401,
+      "guru_menengah_perempuan": 753
+    },
+    {
+      "negeri": "Selangor",
+      "daerah": "Sepang",
+      "guru_rendah": 2029,
+      "guru_rendah_lelaki": 408,
+      "guru_rendah_perempuan": 1621,
+      "guru_menengah": 1371,
+      "guru_menengah_lelaki": 218,
+      "guru_menengah_perempuan": 1153
+    },
+    {
+      "negeri": "Selangor",
+      "daerah": "Petaling Perdana",
+      "guru_rendah": 6593,
+      "guru_rendah_lelaki": 1392,
+      "guru_rendah_perempuan": 5201,
+      "guru_menengah": 4727,
+      "guru_menengah_lelaki": 741,
+      "guru_menengah_perempuan": 3986
+    },
+    {
+      "negeri": "Selangor",
+      "daerah": "Petaling Utama",
+      "guru_rendah": 2815,
+      "guru_rendah_lelaki": 749,
+      "guru_rendah_perempuan": 2066,
+      "guru_menengah": 2116,
+      "guru_menengah_lelaki": 414,
+      "guru_menengah_perempuan": 1702
+    },
+    {
+      "negeri": "Terengganu",
+      "daerah": "Semua daerah",
+      "guru_rendah": 11767,
+      "guru_rendah_lelaki": 3663,
+      "guru_rendah_perempuan": 8104,
+      "guru_menengah": 10570,
+      "guru_menengah_lelaki": 2843,
+      "guru_menengah_perempuan": 7727
+    },
+    {
+      "negeri": "Terengganu",
+      "daerah": "Besut",
+      "guru_rendah": 1754,
+      "guru_rendah_lelaki": 568,
+      "guru_rendah_perempuan": 1186,
+      "guru_menengah": 1666,
+      "guru_menengah_lelaki": 526,
+      "guru_menengah_perempuan": 1140
+    },
+    {
+      "negeri": "Terengganu",
+      "daerah": "Dungun",
+      "guru_rendah": 1599,
+      "guru_rendah_lelaki": 466,
+      "guru_rendah_perempuan": 1133,
+      "guru_menengah": 1337,
+      "guru_menengah_lelaki": 320,
+      "guru_menengah_perempuan": 1017
+    },
+    {
+      "negeri": "Terengganu",
+      "daerah": "Hulu Terengganu",
+      "guru_rendah": 1029,
+      "guru_rendah_lelaki": 347,
+      "guru_rendah_perempuan": 682,
+      "guru_menengah": 893,
+      "guru_menengah_lelaki": 259,
+      "guru_menengah_perempuan": 634
+    },
+    {
+      "negeri": "Terengganu",
+      "daerah": "Kemaman",
+      "guru_rendah": 1958,
+      "guru_rendah_lelaki": 554,
+      "guru_rendah_perempuan": 1404,
+      "guru_menengah": 1630,
+      "guru_menengah_lelaki": 352,
+      "guru_menengah_perempuan": 1278
+    },
+    {
+      "negeri": "Terengganu",
+      "daerah": "Kuala Nerus",
+      "guru_rendah": 1204,
+      "guru_rendah_lelaki": 360,
+      "guru_rendah_perempuan": 844,
+      "guru_menengah": 1314,
+      "guru_menengah_lelaki": 384,
+      "guru_menengah_perempuan": 930
+    },
+    {
+      "negeri": "Terengganu",
+      "daerah": "Kuala Terengganu",
+      "guru_rendah": 2227,
+      "guru_rendah_lelaki": 658,
+      "guru_rendah_perempuan": 1569,
+      "guru_menengah": 2006,
+      "guru_menengah_lelaki": 493,
+      "guru_menengah_perempuan": 1513
+    },
+    {
+      "negeri": "Terengganu",
+      "daerah": "Marang",
+      "guru_rendah": 1090,
+      "guru_rendah_lelaki": 363,
+      "guru_rendah_perempuan": 727,
+      "guru_menengah": 927,
+      "guru_menengah_lelaki": 237,
+      "guru_menengah_perempuan": 690
+    },
+    {
+      "negeri": "Terengganu",
+      "daerah": "Setiu",
+      "guru_rendah": 906,
+      "guru_rendah_lelaki": 347,
+      "guru_rendah_perempuan": 559,
+      "guru_menengah": 797,
+      "guru_menengah_lelaki": 272,
+      "guru_menengah_perempuan": 525
+    },
+    {
+      "negeri": "W.P. Kuala Lumpur",
+      "daerah": "Semua daerah",
+      "guru_rendah": 9016,
+      "guru_rendah_lelaki": 2240,
+      "guru_rendah_perempuan": 6776,
+      "guru_menengah": 8078,
+      "guru_menengah_lelaki": 1712,
+      "guru_menengah_perempuan": 6366
+    },
+    {
+      "negeri": "W.P. Kuala Lumpur",
+      "daerah": "Bangsar Pudu",
+      "guru_rendah": 4524,
+      "guru_rendah_lelaki": 1162,
+      "guru_rendah_perempuan": 3362,
+      "guru_menengah": 4031,
+      "guru_menengah_lelaki": 867,
+      "guru_menengah_perempuan": 3164
+    },
+    {
+      "negeri": "W.P. Kuala Lumpur",
+      "daerah": "Keramat",
+      "guru_rendah": 2187,
+      "guru_rendah_lelaki": 537,
+      "guru_rendah_perempuan": 1650,
+      "guru_menengah": 1959,
+      "guru_menengah_lelaki": 383,
+      "guru_menengah_perempuan": 1576
+    },
+    {
+      "negeri": "W.P. Kuala Lumpur",
+      "daerah": "Sentul",
+      "guru_rendah": 2305,
+      "guru_rendah_lelaki": 541,
+      "guru_rendah_perempuan": 1764,
+      "guru_menengah": 2088,
+      "guru_menengah_lelaki": 462,
+      "guru_menengah_perempuan": 1626
+    },
+    {
+      "negeri": "W.P. Labuan",
+      "daerah": "Semua daerah",
+      "guru_rendah": 737,
+      "guru_rendah_lelaki": 227,
+      "guru_rendah_perempuan": 510,
+      "guru_menengah": 713,
+      "guru_menengah_lelaki": 222,
+      "guru_menengah_perempuan": 491
+    },
+    {
+      "negeri": "W.P. Labuan",
+      "daerah": "Jpwp Labuan",
+      "guru_rendah": 737,
+      "guru_rendah_lelaki": 227,
+      "guru_rendah_perempuan": 510,
+      "guru_menengah": 713,
+      "guru_menengah_lelaki": 222,
+      "guru_menengah_perempuan": 491
+    },
+    {
+      "negeri": "W.P. Putrajaya",
+      "daerah": "Semua daerah",
+      "guru_rendah": 1494,
+      "guru_rendah_lelaki": 343,
+      "guru_rendah_perempuan": 1151,
+      "guru_menengah": 1033,
+      "guru_menengah_lelaki": 193,
+      "guru_menengah_perempuan": 840
+    },
+    {
+      "negeri": "W.P. Putrajaya",
+      "daerah": "Jpwp Putrajaya",
+      "guru_rendah": 1494,
+      "guru_rendah_lelaki": 343,
+      "guru_rendah_perempuan": 1151,
+      "guru_menengah": 1033,
+      "guru_menengah_lelaki": 193,
+      "guru_menengah_perempuan": 840
+    }
+  ],
+  "meta": {
+    "title": "Guru di Sekolah Kerajaan mengikut Negeri dan Daerah (2025) - Muat turun percuma",
+    "description": "Bilangan guru di sekolah rendah dan menengah kerajaan Malaysia mengikut negeri, daerah dan jantina pada 30 Jun 2025. Sumber: data.gov.my (Kementerian Pendidikan Malaysia). Mengandungi 163 rekod. Muat turun dalam format Excel, CSV, PDF.",
+    "seo_title": "Guru di Sekolah Kerajaan mengikut Negeri dan Daerah (2025) | ListBase",
+    "seo_description": "Muat turun Guru di Sekolah Kerajaan mengikut Negeri dan Daerah (2025) — 163 rekod. Tersedia dalam format Excel, CSV, PDF.",
+    "key_takeaways": [
+      "Mengandungi 163 rekod / 8 medan",
+      "Muat turun percuma dalam format Excel, CSV dan PDF",
+      "Sumber data: https://data.gov.my/data-catalogue/teachers_district"
+    ]
+  }
+}

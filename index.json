@@ -1,8 +1,8 @@
 {
   "lang": "ms",
-  "generated": "2026-12-01T02:15:42.028Z",
-  "total_datasets": 761,
-  "total_records": 567365,
+  "generated": "2026-12-02T02:27:54.634Z",
+  "total_datasets": 762,
+  "total_records": 567528,
   "categories": [
     {
       "id": "agriculture",
@@ -18,7 +18,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 29
+      "dataset_count": 30
     },
     {
       "id": "entertainment",
@@ -2460,6 +2460,35 @@
         "xlsx": {
           "name": "ms-syarikat-singapura_MS.xlsx",
           "size": 7513
+        }
+      }
+    },
+    {
+      "id": "ms-guru-sekolah-kerajaan-mengikut-daerah-2025",
+      "name": "Guru di Sekolah Kerajaan mengikut Negeri dan Daerah (2025)",
+      "category": "education",
+      "record_count": 163,
+      "columns": [
+        "negeri",
+        "daerah",
+        "guru_rendah",
+        "guru_rendah_lelaki",
+        "guru_rendah_perempuan",
+        "guru_menengah",
+        "guru_menengah_lelaki",
+        "guru_menengah_perempuan"
+      ],
+      "source": "https://data.gov.my/data-catalogue/teachers_district",
+      "updated": "2026-12",
+      "size": 45747,
+      "files": {
+        "csv": {
+          "name": "ms-guru-sekolah-kerajaan-mengikut-daerah-2025_MS.csv",
+          "size": 10041
+        },
+        "xlsx": {
+          "name": "ms-guru-sekolah-kerajaan-mengikut-daerah-2025_MS.xlsx",
+          "size": 14734
         }
       }
     },
