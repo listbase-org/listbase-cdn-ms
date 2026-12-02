@@ -1,8 +1,8 @@
 {
   "lang": "ms",
-  "generated": "2026-12-02T02:27:54.634Z",
-  "total_datasets": 762,
-  "total_records": 567528,
+  "generated": "2026-12-02T02:28:04.012Z",
+  "total_datasets": 763,
+  "total_records": 567710,
   "categories": [
     {
       "id": "agriculture",
@@ -94,7 +94,7 @@
     },
     {
       "id": "transport",
-      "dataset_count": 66
+      "dataset_count": 67
     },
     {
       "id": "units",
@@ -22703,6 +22703,36 @@
         "xlsx": {
           "name": "ms-pahang-stesen-keretapi_MS.xlsx",
           "size": 9220
+        }
+      }
+    },
+    {
+      "id": "ms-pendaftaran-kenderaan-tahunan-bahan-bakar-2000-2025",
+      "name": "Pendaftaran Kenderaan Baharu Tahunan mengikut Jenis Kenderaan dan Bahan Bakar (2000–2025)",
+      "category": "transport",
+      "record_count": 182,
+      "columns": [
+        "tahun",
+        "jenis_kenderaan",
+        "jumlah",
+        "petrol",
+        "diesel",
+        "diesel_hijau",
+        "hibrid",
+        "elektrik",
+        "lain_lain"
+      ],
+      "source": "https://data.gov.my/data-catalogue/registrations_type_fuel",
+      "updated": "2026-12",
+      "size": 44148,
+      "files": {
+        "csv": {
+          "name": "ms-pendaftaran-kenderaan-tahunan-bahan-bakar-2000-2025_MS.csv",
+          "size": 11054
+        },
+        "xlsx": {
+          "name": "ms-pendaftaran-kenderaan-tahunan-bahan-bakar-2000-2025_MS.xlsx",
+          "size": 15091
         }
       }
     },
