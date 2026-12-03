@@ -1,0 +1,187 @@
+{
+  "id": "ms-kemasukan-pelawat-asing-negeri-pintu-masuk-2020-2025",
+  "name": "Kemasukan Warga Asing ke Malaysia mengikut Negeri Pintu Masuk (2020–2025)",
+  "title": "Kemasukan Warga Asing ke Malaysia mengikut Negeri Pintu Masuk (2020–2025)",
+  "description": "Jumlah tahunan kemasukan warga asing ke Malaysia mengikut negeri pintu masuk bagi 2020–2025, dijumlahkan daripada data bulanan Jabatan Imigresen (semua kewarganegaraan). Sumber: data.gov.my.",
+  "category": "tourism",
+  "source": "https://data.gov.my/data-catalogue/arrivals_soe",
+  "source_url": "https://data.gov.my/data-catalogue/arrivals_soe",
+  "updated": "2026-12",
+  "record_count": 14,
+  "columns": [
+    {
+      "key": "negeri_pintu_masuk",
+      "label": "Negeri Pintu Masuk",
+      "type": "string"
+    },
+    {
+      "key": "kemasukan_2020",
+      "label": "Kemasukan 2020",
+      "type": "number"
+    },
+    {
+      "key": "kemasukan_2021",
+      "label": "Kemasukan 2021",
+      "type": "number"
+    },
+    {
+      "key": "kemasukan_2022",
+      "label": "Kemasukan 2022",
+      "type": "number"
+    },
+    {
+      "key": "kemasukan_2023",
+      "label": "Kemasukan 2023",
+      "type": "number"
+    },
+    {
+      "key": "kemasukan_2024",
+      "label": "Kemasukan 2024",
+      "type": "number"
+    },
+    {
+      "key": "kemasukan_2025",
+      "label": "Kemasukan 2025",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "negeri_pintu_masuk": "Johor",
+      "kemasukan_2020": 3391945,
+      "kemasukan_2021": 8627,
+      "kemasukan_2022": 9374160,
+      "kemasukan_2023": 17211075,
+      "kemasukan_2024": 22104218,
+      "kemasukan_2025": 24995915
+    },
+    {
+      "negeri_pintu_masuk": "Selangor",
+      "kemasukan_2020": 1619117,
+      "kemasukan_2021": 133015,
+      "kemasukan_2022": 3252445,
+      "kemasukan_2023": 7553241,
+      "kemasukan_2024": 9904215,
+      "kemasukan_2025": 10506791
+    },
+    {
+      "negeri_pintu_masuk": "Sarawak",
+      "kemasukan_2020": 297383,
+      "kemasukan_2021": 9907,
+      "kemasukan_2022": 628152,
+      "kemasukan_2023": 1659515,
+      "kemasukan_2024": 2400040,
+      "kemasukan_2025": 2308648
+    },
+    {
+      "negeri_pintu_masuk": "Pulau Pinang",
+      "kemasukan_2020": 135829,
+      "kemasukan_2021": 2639,
+      "kemasukan_2022": 390584,
+      "kemasukan_2023": 1033007,
+      "kemasukan_2024": 1342996,
+      "kemasukan_2025": 1616301
+    },
+    {
+      "negeri_pintu_masuk": "Kedah",
+      "kemasukan_2020": 289242,
+      "kemasukan_2021": 215047,
+      "kemasukan_2022": 537127,
+      "kemasukan_2023": 1067038,
+      "kemasukan_2024": 983442,
+      "kemasukan_2025": 1028279
+    },
+    {
+      "negeri_pintu_masuk": "Perlis",
+      "kemasukan_2020": 161218,
+      "kemasukan_2021": 100921,
+      "kemasukan_2022": 437251,
+      "kemasukan_2023": 686268,
+      "kemasukan_2024": 679693,
+      "kemasukan_2025": 897864
+    },
+    {
+      "negeri_pintu_masuk": "Sabah",
+      "kemasukan_2020": 102507,
+      "kemasukan_2021": 156,
+      "kemasukan_2022": 142154,
+      "kemasukan_2023": 354341,
+      "kemasukan_2024": 681304,
+      "kemasukan_2025": 708296
+    },
+    {
+      "negeri_pintu_masuk": "Kelantan",
+      "kemasukan_2020": 100375,
+      "kemasukan_2021": 27,
+      "kemasukan_2022": 186149,
+      "kemasukan_2023": 547203,
+      "kemasukan_2024": 634742,
+      "kemasukan_2025": 679355
+    },
+    {
+      "negeri_pintu_masuk": "Perak",
+      "kemasukan_2020": 46530,
+      "kemasukan_2021": 69,
+      "kemasukan_2022": 92868,
+      "kemasukan_2023": 229234,
+      "kemasukan_2024": 217871,
+      "kemasukan_2025": 220428
+    },
+    {
+      "negeri_pintu_masuk": "Negeri Sembilan",
+      "kemasukan_2020": 8352,
+      "kemasukan_2021": 0,
+      "kemasukan_2022": 50226,
+      "kemasukan_2023": 85615,
+      "kemasukan_2024": 72921,
+      "kemasukan_2025": 92535
+    },
+    {
+      "negeri_pintu_masuk": "Melaka",
+      "kemasukan_2020": 10303,
+      "kemasukan_2021": 7,
+      "kemasukan_2022": 49385,
+      "kemasukan_2023": 56977,
+      "kemasukan_2024": 50485,
+      "kemasukan_2025": 68526
+    },
+    {
+      "negeri_pintu_masuk": "W.P. Labuan",
+      "kemasukan_2020": 7366,
+      "kemasukan_2021": 90,
+      "kemasukan_2022": 6375,
+      "kemasukan_2023": 22527,
+      "kemasukan_2024": 21921,
+      "kemasukan_2025": 20001
+    },
+    {
+      "negeri_pintu_masuk": "Pahang",
+      "kemasukan_2020": 1792,
+      "kemasukan_2021": 7,
+      "kemasukan_2022": 1603,
+      "kemasukan_2023": 9211,
+      "kemasukan_2024": 10608,
+      "kemasukan_2025": 9337
+    },
+    {
+      "negeri_pintu_masuk": "Terengganu",
+      "kemasukan_2020": 49,
+      "kemasukan_2021": 47,
+      "kemasukan_2022": 33,
+      "kemasukan_2023": 52,
+      "kemasukan_2024": 102,
+      "kemasukan_2025": 97
+    }
+  ],
+  "meta": {
+    "title": "Kemasukan Warga Asing ke Malaysia mengikut Negeri Pintu Masuk (2020–2025) - Muat turun percuma",
+    "description": "Jumlah tahunan kemasukan warga asing ke Malaysia mengikut negeri pintu masuk bagi 2020–2025, dijumlahkan daripada data bulanan Jabatan Imigresen (semua kewarganegaraan). Sumber: data.gov.my. Mengandungi 14 rekod. Muat turun dalam format Excel, CSV, PDF.",
+    "seo_title": "Kemasukan Warga Asing ke Malaysia mengikut Negeri Pintu Masuk (2020–2025) | ListBase",
+    "seo_description": "Muat turun Kemasukan Warga Asing ke Malaysia mengikut Negeri Pintu Masuk (2020–2025) — 14 rekod. Tersedia dalam format Excel, CSV, PDF.",
+    "key_takeaways": [
+      "Mengandungi 14 rekod / 7 medan",
+      "Muat turun percuma dalam format Excel, CSV dan PDF",
+      "Sumber data: https://data.gov.my/data-catalogue/arrivals_soe"
+    ]
+  }
+}

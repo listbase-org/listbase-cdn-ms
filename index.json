@@ -1,8 +1,8 @@
 {
   "lang": "ms",
-  "generated": "2026-12-02T02:28:13.901Z",
-  "total_datasets": 764,
-  "total_records": 567725,
+  "generated": "2026-12-03T02:20:56.029Z",
+  "total_datasets": 765,
+  "total_records": 567739,
   "categories": [
     {
       "id": "agriculture",
@@ -90,7 +90,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "transport",
@@ -21135,6 +21135,34 @@
         "xlsx": {
           "name": "ms-bangunan-tertinggi-pulau-pinang_MS.xlsx",
           "size": 8927
+        }
+      }
+    },
+    {
+      "id": "ms-kemasukan-pelawat-asing-negeri-pintu-masuk-2020-2025",
+      "name": "Kemasukan Warga Asing ke Malaysia mengikut Negeri Pintu Masuk (2020–2025)",
+      "category": "tourism",
+      "record_count": 14,
+      "columns": [
+        "negeri_pintu_masuk",
+        "kemasukan_2020",
+        "kemasukan_2021",
+        "kemasukan_2022",
+        "kemasukan_2023",
+        "kemasukan_2024",
+        "kemasukan_2025"
+      ],
+      "source": "https://data.gov.my/data-catalogue/arrivals_soe",
+      "updated": "2026-12",
+      "size": 5631,
+      "files": {
+        "csv": {
+          "name": "ms-kemasukan-pelawat-asing-negeri-pintu-masuk-2020-2025_MS.csv",
+          "size": 966
+        },
+        "xlsx": {
+          "name": "ms-kemasukan-pelawat-asing-negeri-pintu-masuk-2020-2025_MS.xlsx",
+          "size": 7523
         }
       }
     },
