@@ -1,0 +1,277 @@
+{
+  "id": "ms-mangsa-pemerdagangan-manusia-sdg",
+  "name": "Mangsa Pemerdagangan Manusia yang Dikesan di Malaysia (SDG 16.2.2, 2016–2023)",
+  "title": "Mangsa Pemerdagangan Manusia yang Dikesan di Malaysia (SDG 16.2.2, 2016–2023)",
+  "description": "Bilangan mangsa pemerdagangan manusia yang dikesan di Malaysia mengikut tahun dan bentuk pemerdagangan (buruh paksa, eksploitasi seksual), dengan pecahan jantina dan kumpulan umur, selaras dengan indikator SDG 16.2.2 (DOSM).",
+  "category": "law",
+  "source": "https://data.gov.my/data-catalogue/sdg_16-2-2",
+  "source_url": "https://data.gov.my/data-catalogue/sdg_16-2-2",
+  "updated": "2026-12",
+  "record_count": 24,
+  "columns": [
+    {
+      "key": "tahun",
+      "label": "Tahun",
+      "type": "number"
+    },
+    {
+      "key": "bentuk_pemerdagangan",
+      "label": "Bentuk Pemerdagangan",
+      "type": "string"
+    },
+    {
+      "key": "jumlah_mangsa",
+      "label": "Jumlah Mangsa",
+      "type": "number"
+    },
+    {
+      "key": "lelaki",
+      "label": "Lelaki",
+      "type": "number"
+    },
+    {
+      "key": "perempuan",
+      "label": "Perempuan",
+      "type": "number"
+    },
+    {
+      "key": "dewasa_18_ke_atas",
+      "label": "Dewasa 18 Ke Atas",
+      "type": "number"
+    },
+    {
+      "key": "bawah_18_tahun",
+      "label": "Bawah 18 Tahun",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "tahun": 2016,
+      "bentuk_pemerdagangan": "Semua bentuk",
+      "jumlah_mangsa": 676,
+      "lelaki": 87,
+      "perempuan": 589,
+      "dewasa_18_ke_atas": 652,
+      "bawah_18_tahun": 24
+    },
+    {
+      "tahun": 2016,
+      "bentuk_pemerdagangan": "Buruh paksa",
+      "jumlah_mangsa": 160,
+      "lelaki": 87,
+      "perempuan": 73,
+      "dewasa_18_ke_atas": 141,
+      "bawah_18_tahun": 19
+    },
+    {
+      "tahun": 2016,
+      "bentuk_pemerdagangan": "Eksploitasi seksual",
+      "jumlah_mangsa": 516,
+      "lelaki": "",
+      "perempuan": 516,
+      "dewasa_18_ke_atas": 511,
+      "bawah_18_tahun": 5
+    },
+    {
+      "tahun": 2017,
+      "bentuk_pemerdagangan": "Semua bentuk",
+      "jumlah_mangsa": 514,
+      "lelaki": 94,
+      "perempuan": 420,
+      "dewasa_18_ke_atas": 471,
+      "bawah_18_tahun": 43
+    },
+    {
+      "tahun": 2017,
+      "bentuk_pemerdagangan": "Buruh paksa",
+      "jumlah_mangsa": 195,
+      "lelaki": 94,
+      "perempuan": 101,
+      "dewasa_18_ke_atas": 152,
+      "bawah_18_tahun": 43
+    },
+    {
+      "tahun": 2017,
+      "bentuk_pemerdagangan": "Eksploitasi seksual",
+      "jumlah_mangsa": 319,
+      "lelaki": "",
+      "perempuan": 319,
+      "dewasa_18_ke_atas": 319,
+      "bawah_18_tahun": 0
+    },
+    {
+      "tahun": 2018,
+      "bentuk_pemerdagangan": "Semua bentuk",
+      "jumlah_mangsa": 60,
+      "lelaki": 6,
+      "perempuan": 54,
+      "dewasa_18_ke_atas": 54,
+      "bawah_18_tahun": 6
+    },
+    {
+      "tahun": 2018,
+      "bentuk_pemerdagangan": "Buruh paksa",
+      "jumlah_mangsa": 29,
+      "lelaki": 6,
+      "perempuan": 23,
+      "dewasa_18_ke_atas": 25,
+      "bawah_18_tahun": 4
+    },
+    {
+      "tahun": 2018,
+      "bentuk_pemerdagangan": "Eksploitasi seksual",
+      "jumlah_mangsa": 31,
+      "lelaki": "",
+      "perempuan": 31,
+      "dewasa_18_ke_atas": 29,
+      "bawah_18_tahun": 2
+    },
+    {
+      "tahun": 2019,
+      "bentuk_pemerdagangan": "Semua bentuk",
+      "jumlah_mangsa": 91,
+      "lelaki": 4,
+      "perempuan": 87,
+      "dewasa_18_ke_atas": 90,
+      "bawah_18_tahun": 1
+    },
+    {
+      "tahun": 2019,
+      "bentuk_pemerdagangan": "Buruh paksa",
+      "jumlah_mangsa": 36,
+      "lelaki": 4,
+      "perempuan": 32,
+      "dewasa_18_ke_atas": 36,
+      "bawah_18_tahun": 0
+    },
+    {
+      "tahun": 2019,
+      "bentuk_pemerdagangan": "Eksploitasi seksual",
+      "jumlah_mangsa": 55,
+      "lelaki": "",
+      "perempuan": 55,
+      "dewasa_18_ke_atas": 54,
+      "bawah_18_tahun": 1
+    },
+    {
+      "tahun": 2020,
+      "bentuk_pemerdagangan": "Semua bentuk",
+      "jumlah_mangsa": 82,
+      "lelaki": 9,
+      "perempuan": 73,
+      "dewasa_18_ke_atas": 77,
+      "bawah_18_tahun": 5
+    },
+    {
+      "tahun": 2020,
+      "bentuk_pemerdagangan": "Buruh paksa",
+      "jumlah_mangsa": 63,
+      "lelaki": 9,
+      "perempuan": 54,
+      "dewasa_18_ke_atas": 61,
+      "bawah_18_tahun": 2
+    },
+    {
+      "tahun": 2020,
+      "bentuk_pemerdagangan": "Eksploitasi seksual",
+      "jumlah_mangsa": 20,
+      "lelaki": "",
+      "perempuan": 20,
+      "dewasa_18_ke_atas": 17,
+      "bawah_18_tahun": 3
+    },
+    {
+      "tahun": 2021,
+      "bentuk_pemerdagangan": "Semua bentuk",
+      "jumlah_mangsa": 117,
+      "lelaki": 46,
+      "perempuan": 71,
+      "dewasa_18_ke_atas": 43,
+      "bawah_18_tahun": 74
+    },
+    {
+      "tahun": 2021,
+      "bentuk_pemerdagangan": "Buruh paksa",
+      "jumlah_mangsa": 110,
+      "lelaki": 46,
+      "perempuan": 64,
+      "dewasa_18_ke_atas": 36,
+      "bawah_18_tahun": 74
+    },
+    {
+      "tahun": 2021,
+      "bentuk_pemerdagangan": "Eksploitasi seksual",
+      "jumlah_mangsa": 7,
+      "lelaki": "",
+      "perempuan": 7,
+      "dewasa_18_ke_atas": 7,
+      "bawah_18_tahun": 0
+    },
+    {
+      "tahun": 2022,
+      "bentuk_pemerdagangan": "Semua bentuk",
+      "jumlah_mangsa": 75,
+      "lelaki": 31,
+      "perempuan": 44,
+      "dewasa_18_ke_atas": 64,
+      "bawah_18_tahun": 11
+    },
+    {
+      "tahun": 2022,
+      "bentuk_pemerdagangan": "Buruh paksa",
+      "jumlah_mangsa": 59,
+      "lelaki": 31,
+      "perempuan": 28,
+      "dewasa_18_ke_atas": 54,
+      "bawah_18_tahun": 5
+    },
+    {
+      "tahun": 2022,
+      "bentuk_pemerdagangan": "Eksploitasi seksual",
+      "jumlah_mangsa": 16,
+      "lelaki": "",
+      "perempuan": 16,
+      "dewasa_18_ke_atas": 9,
+      "bawah_18_tahun": 7
+    },
+    {
+      "tahun": 2023,
+      "bentuk_pemerdagangan": "Semua bentuk",
+      "jumlah_mangsa": 109,
+      "lelaki": 43,
+      "perempuan": 66,
+      "dewasa_18_ke_atas": 104,
+      "bawah_18_tahun": 5
+    },
+    {
+      "tahun": 2023,
+      "bentuk_pemerdagangan": "Buruh paksa",
+      "jumlah_mangsa": 93,
+      "lelaki": 43,
+      "perempuan": 50,
+      "dewasa_18_ke_atas": 89,
+      "bawah_18_tahun": 4
+    },
+    {
+      "tahun": 2023,
+      "bentuk_pemerdagangan": "Eksploitasi seksual",
+      "jumlah_mangsa": 16,
+      "lelaki": "",
+      "perempuan": 16,
+      "dewasa_18_ke_atas": 15,
+      "bawah_18_tahun": 1
+    }
+  ],
+  "meta": {
+    "title": "Mangsa Pemerdagangan Manusia yang Dikesan di Malaysia (SDG 16.2.2, 2016–2023) - Muat turun percuma",
+    "description": "Bilangan mangsa pemerdagangan manusia yang dikesan di Malaysia mengikut tahun dan bentuk pemerdagangan (buruh paksa, eksploitasi seksual), dengan pecahan jantina dan kumpulan umur, selaras dengan indikator SDG 16.2.2 (DOSM). Mengandungi 24 rekod. Muat turun dalam format Excel, CSV, PDF.",
+    "seo_title": "Mangsa Pemerdagangan Manusia yang Dikesan di Malaysia (SDG 16.2.2, 2016–2023) | ListBase",
+    "seo_description": "Muat turun Mangsa Pemerdagangan Manusia yang Dikesan di Malaysia (SDG 16.2.2, 2016–2023) — 24 rekod. Tersedia dalam format Excel, CSV, PDF.",
+    "key_takeaways": [
+      "Mengandungi 24 rekod / 7 medan",
+      "Muat turun percuma dalam format Excel, CSV dan PDF",
+      "Sumber data: https://data.gov.my/data-catalogue/sdg_16-2-2"
+    ]
+  }
+}

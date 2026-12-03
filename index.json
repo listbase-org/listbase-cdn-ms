@@ -1,8 +1,8 @@
 {
   "lang": "ms",
-  "generated": "2026-12-03T02:20:56.029Z",
-  "total_datasets": 765,
-  "total_records": 567739,
+  "generated": "2026-12-03T02:21:04.945Z",
+  "total_datasets": 766,
+  "total_records": 567763,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "music",
@@ -6901,6 +6901,34 @@
         "xlsx": {
           "name": "ms-mangsa-pembunuhan-negeri-sdg_MS.xlsx",
           "size": 9795
+        }
+      }
+    },
+    {
+      "id": "ms-mangsa-pemerdagangan-manusia-sdg",
+      "name": "Mangsa Pemerdagangan Manusia yang Dikesan di Malaysia (SDG 16.2.2, 2016–2023)",
+      "category": "law",
+      "record_count": 24,
+      "columns": [
+        "tahun",
+        "bentuk_pemerdagangan",
+        "jumlah_mangsa",
+        "lelaki",
+        "perempuan",
+        "dewasa_18_ke_atas",
+        "bawah_18_tahun"
+      ],
+      "source": "https://data.gov.my/data-catalogue/sdg_16-2-2",
+      "updated": "2026-12",
+      "size": 7336,
+      "files": {
+        "csv": {
+          "name": "ms-mangsa-pemerdagangan-manusia-sdg_MS.csv",
+          "size": 1261
+        },
+        "xlsx": {
+          "name": "ms-mangsa-pemerdagangan-manusia-sdg_MS.xlsx",
+          "size": 7595
         }
       }
     },
