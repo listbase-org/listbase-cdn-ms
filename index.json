@@ -1,8 +1,8 @@
 {
   "lang": "ms",
-  "generated": "2026-12-03T02:21:04.945Z",
-  "total_datasets": 766,
-  "total_records": 567763,
+  "generated": "2026-12-03T02:27:17.405Z",
+  "total_datasets": 767,
+  "total_records": 567772,
   "categories": [
     {
       "id": "agriculture",
@@ -62,7 +62,7 @@
     },
     {
       "id": "politics",
-      "dataset_count": 110
+      "dataset_count": 111
     },
     {
       "id": "reference",
@@ -11134,6 +11134,32 @@
         "xlsx": {
           "name": "ms-perak-parlimen_MS.xlsx",
           "size": 8046
+        }
+      }
+    },
+    {
+      "id": "ms-peratus-wanita-dalam-parlimen",
+      "name": "Peratus Wanita dan Lelaki dalam Parlimen Malaysia (2016–2024)",
+      "category": "politics",
+      "record_count": 9,
+      "columns": [
+        "tahun",
+        "dewan_rakyat_wanita_peratus",
+        "dewan_rakyat_lelaki_peratus",
+        "dewan_negara_wanita_peratus",
+        "dewan_negara_lelaki_peratus"
+      ],
+      "source": "https://data.gov.my/data-catalogue/parliament_sex",
+      "updated": "2026-12",
+      "size": 3801,
+      "files": {
+        "csv": {
+          "name": "ms-peratus-wanita-dalam-parlimen_MS.csv",
+          "size": 429
+        },
+        "xlsx": {
+          "name": "ms-peratus-wanita-dalam-parlimen_MS.xlsx",
+          "size": 6982
         }
       }
     },
