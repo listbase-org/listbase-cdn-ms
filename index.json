@@ -1,8 +1,8 @@
 {
   "lang": "ms",
-  "generated": "2026-12-04T02:19:58.338Z",
-  "total_datasets": 768,
-  "total_records": 567801,
+  "generated": "2026-12-04T02:20:06.676Z",
+  "total_datasets": 769,
+  "total_records": 567962,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "education",
@@ -2238,6 +2238,36 @@
         "xlsx": {
           "name": "ms-inflasi-ihp-tahunan-mengikut-bahagian_MS.xlsx",
           "size": 16995
+        }
+      }
+    },
+    {
+      "id": "ms-kdnk-daerah-mengikut-sektor-2020",
+      "name": "KDNK Sebenar mengikut Daerah dan Sektor Ekonomi (2020)",
+      "category": "economy",
+      "record_count": 161,
+      "columns": [
+        "negeri",
+        "daerah",
+        "kdnk_2015_rm_juta",
+        "kdnk_2020_rm_juta",
+        "pertanian_2020_rm_juta",
+        "perlombongan_dan_pengkuarian_2020_rm_juta",
+        "pembuatan_2020_rm_juta",
+        "pembinaan_2020_rm_juta",
+        "perkhidmatan_2020_rm_juta"
+      ],
+      "source": "https://data.gov.my/data-catalogue/gdp_district_real_supply",
+      "updated": "2026-12",
+      "size": 58890,
+      "files": {
+        "csv": {
+          "name": "ms-kdnk-daerah-mengikut-sektor-2020_MS.csv",
+          "size": 11895
+        },
+        "xlsx": {
+          "name": "ms-kdnk-daerah-mengikut-sektor-2020_MS.xlsx",
+          "size": 15948
         }
       }
     },
