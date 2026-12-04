@@ -1,12 +1,12 @@
 {
   "lang": "ms",
-  "generated": "2026-12-04T02:20:06.676Z",
-  "total_datasets": 769,
-  "total_records": 567962,
+  "generated": "2026-12-04T02:20:16.361Z",
+  "total_datasets": 770,
+  "total_records": 568117,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "culture",
@@ -102,6 +102,36 @@
     }
   ],
   "datasets": [
+    {
+      "id": "ms-keluasan-bertanam-daerah-jenis-tanaman-2024",
+      "name": "Keluasan Bertanam mengikut Daerah dan Jenis Tanaman (2024)",
+      "category": "agriculture",
+      "record_count": 155,
+      "columns": [
+        "negeri",
+        "daerah",
+        "tanaman_industri_ha",
+        "buah_buahan_ha",
+        "sayur_sayuran_ha",
+        "tanaman_kontan_ha",
+        "herba_ha",
+        "rempah_ratus_ha",
+        "jumlah_ha"
+      ],
+      "source": "https://data.gov.my/data-catalogue/crops_district_area",
+      "updated": "2026-12",
+      "size": 45551,
+      "files": {
+        "csv": {
+          "name": "ms-keluasan-bertanam-daerah-jenis-tanaman-2024_MS.csv",
+          "size": 11044
+        },
+        "xlsx": {
+          "name": "ms-keluasan-bertanam-daerah-jenis-tanaman-2024_MS.xlsx",
+          "size": 15255
+        }
+      }
+    },
     {
       "id": "ms-klon-durian-berdaftar",
       "name": "Senarai Klon Durian Berdaftar",
