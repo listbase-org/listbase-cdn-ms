@@ -1,8 +1,8 @@
 {
   "lang": "ms",
-  "generated": "2026-12-03T02:27:17.405Z",
-  "total_datasets": 767,
-  "total_records": 567772,
+  "generated": "2026-12-04T02:19:58.338Z",
+  "total_datasets": 768,
+  "total_records": 567801,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "law",
@@ -6530,6 +6530,29 @@
         "xlsx": {
           "name": "ms-bahasa-basahan-perkataan-tidak-rasmi_MS.xlsx",
           "size": 7850
+        }
+      }
+    },
+    {
+      "id": "ms-bunyi-haiwan",
+      "name": "Senarai Bunyi Haiwan dalam Bahasa Melayu",
+      "category": "language",
+      "record_count": 29,
+      "columns": [
+        "haiwan",
+        "bunyi"
+      ],
+      "source": "https://ms.wikipedia.org/wiki/Senarai_bunyi_haiwan",
+      "updated": "2026-12",
+      "size": 3538,
+      "files": {
+        "csv": {
+          "name": "ms-bunyi-haiwan_MS.csv",
+          "size": 793
+        },
+        "xlsx": {
+          "name": "ms-bunyi-haiwan_MS.xlsx",
+          "size": 7442
         }
       }
     },
