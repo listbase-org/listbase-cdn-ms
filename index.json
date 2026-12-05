@@ -1,8 +1,8 @@
 {
   "lang": "ms",
-  "generated": "2026-12-04T02:20:38.309Z",
-  "total_datasets": 770,
-  "total_records": 568117,
+  "generated": "2026-12-05T02:20:38.149Z",
+  "total_datasets": 771,
+  "total_records": 568199,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "language",
@@ -6518,6 +6518,32 @@
         "xlsx": {
           "name": "ms-sultan-johor_MS.xlsx",
           "size": 12511
+        }
+      }
+    },
+    {
+      "id": "ms-sultan-perak-kedah-terengganu",
+      "name": "Senarai Sultan Perak, Kedah dan Terengganu",
+      "category": "history",
+      "record_count": 82,
+      "columns": [
+        "negeri",
+        "bil",
+        "sultan",
+        "mula",
+        "tamat"
+      ],
+      "source": "https://ms.wikipedia.org/wiki/Sultan_Perak",
+      "updated": "2026-12",
+      "size": 13985,
+      "files": {
+        "csv": {
+          "name": "ms-sultan-perak-kedah-terengganu_MS.csv",
+          "size": 4875
+        },
+        "xlsx": {
+          "name": "ms-sultan-perak-kedah-terengganu_MS.xlsx",
+          "size": 9624
         }
       }
     },

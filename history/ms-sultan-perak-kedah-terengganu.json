@@ -1,0 +1,625 @@
+{
+  "id": "ms-sultan-perak-kedah-terengganu",
+  "name": "Senarai Sultan Perak, Kedah dan Terengganu",
+  "title": "Senarai Sultan Perak, Kedah dan Terengganu",
+  "description": "Senarai sultan yang memerintah negeri Perak, Kedah dan Terengganu mengikut bilangan, dengan tahun mula dan tamat pemerintahan. Sumber: rencana Wikipedia Bahasa Melayu \"Sultan Perak\", \"Sultan Kedah\" dan \"Sultan Terengganu\".",
+  "category": "history",
+  "source": "https://ms.wikipedia.org/wiki/Sultan_Perak",
+  "source_url": "https://ms.wikipedia.org/wiki/Sultan_Perak",
+  "updated": "2026-12",
+  "record_count": 82,
+  "columns": [
+    {
+      "key": "negeri",
+      "label": "Negeri",
+      "type": "string"
+    },
+    {
+      "key": "bil",
+      "label": "Bil",
+      "type": "number"
+    },
+    {
+      "key": "sultan",
+      "label": "Sultan",
+      "type": "string"
+    },
+    {
+      "key": "mula",
+      "label": "Mula",
+      "type": "number"
+    },
+    {
+      "key": "tamat",
+      "label": "Tamat",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "negeri": "Perak",
+      "bil": 1,
+      "sultan": "Sultan Muzaffar Shah I",
+      "mula": "1528",
+      "tamat": "1549"
+    },
+    {
+      "negeri": "Perak",
+      "bil": 2,
+      "sultan": "Sultan Mansur Shah I",
+      "mula": "1549",
+      "tamat": "1577"
+    },
+    {
+      "negeri": "Perak",
+      "bil": 3,
+      "sultan": "Sultan Ahmad Tajuddin Shah",
+      "mula": "1577",
+      "tamat": "1584"
+    },
+    {
+      "negeri": "Perak",
+      "bil": 4,
+      "sultan": "Sultan Tajul Ariffin",
+      "mula": "1584",
+      "tamat": "1594"
+    },
+    {
+      "negeri": "Perak",
+      "bil": 5,
+      "sultan": "Sultan Alauddin Shah",
+      "mula": "1594",
+      "tamat": "1603"
+    },
+    {
+      "negeri": "Perak",
+      "bil": 6,
+      "sultan": "Sultan Mukaddam Shah",
+      "mula": "1603",
+      "tamat": "1619"
+    },
+    {
+      "negeri": "Perak",
+      "bil": 7,
+      "sultan": "Sultan Mansur Shah II",
+      "mula": "1619",
+      "tamat": "1627"
+    },
+    {
+      "negeri": "Perak",
+      "bil": 8,
+      "sultan": "Sultan Mahmud Shah I",
+      "mula": "1627",
+      "tamat": "1630"
+    },
+    {
+      "negeri": "Perak",
+      "bil": 9,
+      "sultan": "Sultan Sallehuddin Shah",
+      "mula": "1630",
+      "tamat": "1636"
+    },
+    {
+      "negeri": "Perak",
+      "bil": 10,
+      "sultan": "Sultan Muzaffar Shah II",
+      "mula": "1636",
+      "tamat": "1653"
+    },
+    {
+      "negeri": "Perak",
+      "bil": 11,
+      "sultan": "Sultan Mahmud Iskandar Shah",
+      "mula": "1653",
+      "tamat": "1720"
+    },
+    {
+      "negeri": "Perak",
+      "bil": 12,
+      "sultan": "Sultan Alauddin Mughayat Shah",
+      "mula": "1720",
+      "tamat": "1728"
+    },
+    {
+      "negeri": "Perak",
+      "bil": 13,
+      "sultan": "Sultan Muzaffar Shah III",
+      "mula": "1728",
+      "tamat": "1752"
+    },
+    {
+      "negeri": "Perak",
+      "bil": 14,
+      "sultan": "Sultan Muhammad Shah",
+      "mula": "1744",
+      "tamat": "1750"
+    },
+    {
+      "negeri": "Perak",
+      "bil": 15,
+      "sultan": "Sultan Iskandar Dzulkarnain",
+      "mula": "1752",
+      "tamat": "1765"
+    },
+    {
+      "negeri": "Perak",
+      "bil": 16,
+      "sultan": "Sultan Mahmud Shah II",
+      "mula": "1765",
+      "tamat": "1773"
+    },
+    {
+      "negeri": "Perak",
+      "bil": 17,
+      "sultan": "Sultan Alauddin Mansur Shah Iskandar Muda",
+      "mula": "1773",
+      "tamat": "1786"
+    },
+    {
+      "negeri": "Perak",
+      "bil": 18,
+      "sultan": "Sultan Ahmaddin Shah",
+      "mula": "1786",
+      "tamat": "1806"
+    },
+    {
+      "negeri": "Perak",
+      "bil": 19,
+      "sultan": "Sultan Abdul Malik Mansur Shah",
+      "mula": "1806",
+      "tamat": "1825"
+    },
+    {
+      "negeri": "Perak",
+      "bil": 20,
+      "sultan": "Sultan Abdullah Mu’azzam Shah",
+      "mula": "1825",
+      "tamat": "1830"
+    },
+    {
+      "negeri": "Perak",
+      "bil": 21,
+      "sultan": "Sultan Shahabuddin Riayat Shah",
+      "mula": "1830",
+      "tamat": "1851"
+    },
+    {
+      "negeri": "Perak",
+      "bil": 22,
+      "sultan": "Sultan Abdullah Muhammad Shah I",
+      "mula": "1851",
+      "tamat": "1857"
+    },
+    {
+      "negeri": "Perak",
+      "bil": 23,
+      "sultan": "Sultan Ja’afar Safiuddin Mu’azzam Shah",
+      "mula": "1857",
+      "tamat": "1865"
+    },
+    {
+      "negeri": "Perak",
+      "bil": 24,
+      "sultan": "Sultan Ali Al-Mukammal Inayat Shah",
+      "mula": "1865",
+      "tamat": "1871"
+    },
+    {
+      "negeri": "Perak",
+      "bil": 25,
+      "sultan": "Sultan Ismail Mu’abidin Riayat Shah",
+      "mula": "1871",
+      "tamat": "1874"
+    },
+    {
+      "negeri": "Perak",
+      "bil": 26,
+      "sultan": "Sultan Abdullah Muhammad Shah II",
+      "mula": "1874",
+      "tamat": "1877"
+    },
+    {
+      "negeri": "Perak",
+      "bil": 27,
+      "sultan": "Sultan Yusuf Sharifuddin Muzaffar Shah",
+      "mula": "1877",
+      "tamat": "1887"
+    },
+    {
+      "negeri": "Perak",
+      "bil": 28,
+      "sultan": "Sultan Idris Murshidul Azzam Shah",
+      "mula": "1887",
+      "tamat": "1916"
+    },
+    {
+      "negeri": "Perak",
+      "bil": 29,
+      "sultan": "Sultan Abdul Jalil Nasiruddin Muhtaram Shah",
+      "mula": "1916",
+      "tamat": "1918"
+    },
+    {
+      "negeri": "Perak",
+      "bil": 30,
+      "sultan": "Sultan Iskandar Shah",
+      "mula": "1918",
+      "tamat": "1938"
+    },
+    {
+      "negeri": "Perak",
+      "bil": 31,
+      "sultan": "Sultan Abdul Aziz Al-Mu’tasim Billah Shah",
+      "mula": "1938",
+      "tamat": "1948"
+    },
+    {
+      "negeri": "Perak",
+      "bil": 32,
+      "sultan": "Sultan Yussuff Izzuddin Shah",
+      "mula": "1948",
+      "tamat": "1963"
+    },
+    {
+      "negeri": "Perak",
+      "bil": 33,
+      "sultan": "Sultan Idris Al-Mutawakil Alallahi Shah",
+      "mula": "1963",
+      "tamat": "1984"
+    },
+    {
+      "negeri": "Perak",
+      "bil": 34,
+      "sultan": "Sultan Azlan Muhibbuddin Shah",
+      "mula": "1984",
+      "tamat": "2014"
+    },
+    {
+      "negeri": "Perak",
+      "bil": 35,
+      "sultan": "Sultan Nazrin Muizzuddin Shah",
+      "mula": "2014",
+      "tamat": "kini"
+    },
+    {
+      "negeri": "Kedah",
+      "bil": 1,
+      "sultan": "Sultan Muzaffar Shah I",
+      "mula": "1136",
+      "tamat": "1179"
+    },
+    {
+      "negeri": "Kedah",
+      "bil": 2,
+      "sultan": "Sultan Mu'adzam Shah",
+      "mula": "1179",
+      "tamat": "1201"
+    },
+    {
+      "negeri": "Kedah",
+      "bil": 3,
+      "sultan": "Sultan Muhammad Shah",
+      "mula": "1201",
+      "tamat": "1236"
+    },
+    {
+      "negeri": "Kedah",
+      "bil": 4,
+      "sultan": "Sultan Muzzil Shah",
+      "mula": "1236",
+      "tamat": "1280"
+    },
+    {
+      "negeri": "Kedah",
+      "bil": 5,
+      "sultan": "Sultan Mahmud Shah I",
+      "mula": "1280",
+      "tamat": "1321"
+    },
+    {
+      "negeri": "Kedah",
+      "bil": 6,
+      "sultan": "Sultan Ibrahim Shah",
+      "mula": "1321",
+      "tamat": "1373"
+    },
+    {
+      "negeri": "Kedah",
+      "bil": 7,
+      "sultan": "Sultan Sulaiman Shah I",
+      "mula": "1373",
+      "tamat": "1422"
+    },
+    {
+      "negeri": "Kedah",
+      "bil": 8,
+      "sultan": "Sultan Ataullah Muhammad Shah I",
+      "mula": "1422",
+      "tamat": "1472"
+    },
+    {
+      "negeri": "Kedah",
+      "bil": 9,
+      "sultan": "Sultan Muhammad Jiwa Zainal Adilin Shah I",
+      "mula": "1472",
+      "tamat": "1506"
+    },
+    {
+      "negeri": "Kedah",
+      "bil": 10,
+      "sultan": "Sultan Mahmud Shah II",
+      "mula": "1506",
+      "tamat": "1546"
+    },
+    {
+      "negeri": "Kedah",
+      "bil": 11,
+      "sultan": "Sultan Muzaffar Shah II",
+      "mula": "1546",
+      "tamat": "1602"
+    },
+    {
+      "negeri": "Kedah",
+      "bil": 12,
+      "sultan": "Sultan Sulaiman Shah II",
+      "mula": "1602",
+      "tamat": "1625"
+    },
+    {
+      "negeri": "Kedah",
+      "bil": 13,
+      "sultan": "Sultan Rijaluddin Muhammad Shah",
+      "mula": "1625",
+      "tamat": "1651"
+    },
+    {
+      "negeri": "Kedah",
+      "bil": 14,
+      "sultan": "Sultan Muhyiddin Mansur Shah",
+      "mula": "1651",
+      "tamat": "1661"
+    },
+    {
+      "negeri": "Kedah",
+      "bil": 15,
+      "sultan": "Sultan Dhiauddin Mukarram Shah I",
+      "mula": "1661",
+      "tamat": "1687"
+    },
+    {
+      "negeri": "Kedah",
+      "bil": 16,
+      "sultan": "Sultan Ataullah Muhammad Shah II",
+      "mula": "1687",
+      "tamat": "1698"
+    },
+    {
+      "negeri": "Kedah",
+      "bil": 17,
+      "sultan": "Sultan Abdullah Mu'adzam Shah",
+      "mula": "1698",
+      "tamat": "1706"
+    },
+    {
+      "negeri": "Kedah",
+      "bil": 18,
+      "sultan": "Sultan Ahmad Tajuddin Halim Shah I",
+      "mula": "1706",
+      "tamat": "1709"
+    },
+    {
+      "negeri": "Kedah",
+      "bil": 19,
+      "sultan": "Sultan Muhammad Jiwa Zainal Adilin Shah II",
+      "mula": "1710",
+      "tamat": "1778"
+    },
+    {
+      "negeri": "Kedah",
+      "bil": 20,
+      "sultan": "Sultan Abdullah Mukarram Shah",
+      "mula": "1778",
+      "tamat": "1797"
+    },
+    {
+      "negeri": "Kedah",
+      "bil": 21,
+      "sultan": "Sultan Dhiauddin Mukarram Shah II",
+      "mula": "1797",
+      "tamat": "1803"
+    },
+    {
+      "negeri": "Kedah",
+      "bil": 22,
+      "sultan": "Sultan Ahmad Tajuddin Halim Shah II",
+      "mula": "1803",
+      "tamat": "1843"
+    },
+    {
+      "negeri": "Kedah",
+      "bil": 23,
+      "sultan": "Sultan Zainal Rashid Mu'adzam Shah I",
+      "mula": "1843",
+      "tamat": "1854"
+    },
+    {
+      "negeri": "Kedah",
+      "bil": 24,
+      "sultan": "Sultan Ahmad Tajuddin Mukarram Shah",
+      "mula": "1854",
+      "tamat": "1879"
+    },
+    {
+      "negeri": "Kedah",
+      "bil": 25,
+      "sultan": "Sultan Zainal Rashid Mu'adzam Shah II",
+      "mula": "1879",
+      "tamat": "1881"
+    },
+    {
+      "negeri": "Kedah",
+      "bil": 26,
+      "sultan": "Sultan Abdul Hamid Halim Shah",
+      "mula": "1881",
+      "tamat": "1943"
+    },
+    {
+      "negeri": "Kedah",
+      "bil": 27,
+      "sultan": "Sultan Badlishah",
+      "mula": "1943",
+      "tamat": "1958"
+    },
+    {
+      "negeri": "Kedah",
+      "bil": 28,
+      "sultan": "Sultan Abdul Halim Mu’adzam Shah",
+      "mula": "1958",
+      "tamat": "2017"
+    },
+    {
+      "negeri": "Kedah",
+      "bil": 29,
+      "sultan": "Sultan Sallehuddin",
+      "mula": "2017",
+      "tamat": "kini"
+    },
+    {
+      "negeri": "Terengganu",
+      "bil": 1,
+      "sultan": "Sultan Zainal Abidin Shah I",
+      "mula": "1708",
+      "tamat": "1733"
+    },
+    {
+      "negeri": "Terengganu",
+      "bil": 2,
+      "sultan": "Sultan Mansur Abidin Shah I",
+      "mula": "1733",
+      "tamat": "1794"
+    },
+    {
+      "negeri": "Terengganu",
+      "bil": 3,
+      "sultan": "Sultan Zainal Abidin Shah II",
+      "mula": "1794",
+      "tamat": "1808"
+    },
+    {
+      "negeri": "Terengganu",
+      "bil": 4,
+      "sultan": "Sultan Ahmad Muazzam Shah I",
+      "mula": "1808",
+      "tamat": "1830"
+    },
+    {
+      "negeri": "Terengganu",
+      "bil": 5,
+      "sultan": "Sultan Abdul Rahman Shah",
+      "mula": "1830",
+      "tamat": "1831"
+    },
+    {
+      "negeri": "Terengganu",
+      "bil": 6,
+      "sultan": "Sultan Daud Riayat Shah",
+      "mula": "1831",
+      "tamat": "1831"
+    },
+    {
+      "negeri": "Terengganu",
+      "bil": 7,
+      "sultan": "Sultan Mansur Abidin Shah II",
+      "mula": "1831",
+      "tamat": "1836"
+    },
+    {
+      "negeri": "Terengganu",
+      "bil": 8,
+      "sultan": "Sultan Muhammad Muazzam Shah I",
+      "mula": "1836",
+      "tamat": "1839"
+    },
+    {
+      "negeri": "Terengganu",
+      "bil": 9,
+      "sultan": "Sultan Omar Riayat Shah",
+      "mula": "1839",
+      "tamat": "1876"
+    },
+    {
+      "negeri": "Terengganu",
+      "bil": 10,
+      "sultan": "Sultan Mahmud Mustafa Shah",
+      "mula": "1876",
+      "tamat": "1877"
+    },
+    {
+      "negeri": "Terengganu",
+      "bil": 11,
+      "sultan": "Sultan Ahmad Muazzam Shah II",
+      "mula": "1877",
+      "tamat": "1881"
+    },
+    {
+      "negeri": "Terengganu",
+      "bil": 12,
+      "sultan": "Sultan Zainal Abidin Shah III",
+      "mula": "1881",
+      "tamat": "1918"
+    },
+    {
+      "negeri": "Terengganu",
+      "bil": 13,
+      "sultan": "Sultan Muhammad Muazzam Shah II",
+      "mula": "1918",
+      "tamat": "1920"
+    },
+    {
+      "negeri": "Terengganu",
+      "bil": 14,
+      "sultan": "Sultan Sulaiman Badrul Alam Shah",
+      "mula": "1920",
+      "tamat": "1942"
+    },
+    {
+      "negeri": "Terengganu",
+      "bil": 15,
+      "sultan": "Sultan Ali Badrul Hassan Shah",
+      "mula": "1942",
+      "tamat": "1945"
+    },
+    {
+      "negeri": "Terengganu",
+      "bil": 16,
+      "sultan": "Sultan Ismail Nasiruddin Shah",
+      "mula": "1945",
+      "tamat": "1979"
+    },
+    {
+      "negeri": "Terengganu",
+      "bil": 17,
+      "sultan": "Sultan Mahmudd II al-Muktaffi Billah Shah",
+      "mula": "1979",
+      "tamat": "1998"
+    },
+    {
+      "negeri": "Terengganu",
+      "bil": 18,
+      "sultan": "Sultan Mizan Zainal Abidin",
+      "mula": "1998",
+      "tamat": "kini"
+    }
+  ],
+  "meta": {
+    "title": "Senarai Sultan Perak, Kedah dan Terengganu - Muat turun percuma",
+    "description": "Senarai sultan yang memerintah negeri Perak, Kedah dan Terengganu mengikut bilangan, dengan tahun mula dan tamat pemerintahan. Sumber: rencana Wikipedia Bahasa Melayu \"Sultan Perak\", \"Sultan Kedah\" dan \"Sultan Terengganu\". Mengandungi 82 rekod. Muat turun dalam format Excel, CSV, PDF.",
+    "seo_title": "Senarai Sultan Perak, Kedah dan Terengganu | ListBase",
+    "seo_description": "Muat turun Senarai Sultan Perak, Kedah dan Terengganu — 82 rekod. Tersedia dalam format Excel, CSV, PDF.",
+    "key_takeaways": [
+      "Mengandungi 82 rekod / 5 medan",
+      "Muat turun percuma dalam format Excel, CSV dan PDF",
+      "Sumber data: https://ms.wikipedia.org/wiki/Sultan_Perak"
+    ]
+  }
+}
