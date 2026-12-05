@@ -1,8 +1,8 @@
 {
   "lang": "ms",
-  "generated": "2026-12-05T02:20:38.149Z",
-  "total_datasets": 771,
-  "total_records": 568199,
+  "generated": "2026-12-05T02:20:46.993Z",
+  "total_datasets": 772,
+  "total_records": 568236,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "language",
@@ -6569,6 +6569,32 @@
         "xlsx": {
           "name": "ms-tema-hari-kebangsaan_MS.xlsx",
           "size": 8934
+        }
+      }
+    },
+    {
+      "id": "ms-yang-di-pertua-negeri",
+      "name": "Senarai Yang di-Pertua Negeri Melaka, Pulau Pinang, Sabah dan Sarawak",
+      "category": "history",
+      "record_count": 37,
+      "columns": [
+        "negeri",
+        "nama",
+        "mula",
+        "tamat",
+        "tempoh"
+      ],
+      "source": "https://ms.wikipedia.org/wiki/Yang_di-Pertua_Negeri_Sabah",
+      "updated": "2026-12",
+      "size": 8787,
+      "files": {
+        "csv": {
+          "name": "ms-yang-di-pertua-negeri_MS.csv",
+          "size": 3452
+        },
+        "xlsx": {
+          "name": "ms-yang-di-pertua-negeri_MS.xlsx",
+          "size": 8580
         }
       }
     },
