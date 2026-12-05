@@ -1,8 +1,8 @@
 {
   "lang": "ms",
-  "generated": "2026-12-05T02:20:46.993Z",
-  "total_datasets": 772,
-  "total_records": 568236,
+  "generated": "2026-12-05T02:21:53.796Z",
+  "total_datasets": 773,
+  "total_records": 568292,
   "categories": [
     {
       "id": "agriculture",
@@ -30,7 +30,7 @@
     },
     {
       "id": "finance",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "food",
@@ -4317,6 +4317,39 @@
         "xlsx": {
           "name": "ms-kadar-pertukaran-ringgit-bulanan_MS.xlsx",
           "size": 59213
+        }
+      }
+    },
+    {
+      "id": "ms-kewangan-kerajaan-persekutuan-tahunan",
+      "name": "Kewangan Tahunan Kerajaan Persekutuan Malaysia (1970–2025)",
+      "category": "finance",
+      "record_count": 56,
+      "columns": [
+        "tahun",
+        "hasil_rm_juta",
+        "perbelanjaan_mengurus_rm_juta",
+        "perbelanjaan_pembangunan_kasar_rm_juta",
+        "perbelanjaan_pembangunan_bersih_rm_juta",
+        "kumpulan_wang_covid19_rm_juta",
+        "imbangan_keseluruhan_rm_juta",
+        "pinjaman_dalam_negeri_kasar_rm_juta",
+        "pinjaman_dalam_negeri_bersih_rm_juta",
+        "pinjaman_luar_negeri_kasar_rm_juta",
+        "pinjaman_luar_negeri_bersih_rm_juta",
+        "penggunaan_harta_rm_juta"
+      ],
+      "source": "https://data.gov.my/data-catalogue/federal_finance_year",
+      "updated": "2026-12",
+      "size": 34178,
+      "files": {
+        "csv": {
+          "name": "ms-kewangan-kerajaan-persekutuan-tahunan_MS.csv",
+          "size": 5228
+        },
+        "xlsx": {
+          "name": "ms-kewangan-kerajaan-persekutuan-tahunan_MS.xlsx",
+          "size": 10913
         }
       }
     },
