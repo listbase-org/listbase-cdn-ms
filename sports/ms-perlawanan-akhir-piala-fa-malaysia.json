@@ -1,0 +1,303 @@
+{
+  "id": "ms-perlawanan-akhir-piala-fa-malaysia",
+  "name": "Senarai Perlawanan Akhir Piala FA Malaysia",
+  "title": "Senarai Perlawanan Akhir Piala FA Malaysia",
+  "description": "Keputusan perlawanan akhir Piala FA Malaysia mengikut tahun: juara, keputusan, naib juara dan stadium.",
+  "category": "sports",
+  "source": "https://ms.wikipedia.org/wiki/Piala_FA_Malaysia",
+  "source_url": "https://ms.wikipedia.org/wiki/Piala_FA_Malaysia",
+  "updated": "2026-12",
+  "record_count": 36,
+  "columns": [
+    {
+      "key": "tahun",
+      "label": "Tahun",
+      "type": "number"
+    },
+    {
+      "key": "juara",
+      "label": "Juara",
+      "type": "string"
+    },
+    {
+      "key": "keputusan",
+      "label": "Keputusan",
+      "type": "string"
+    },
+    {
+      "key": "naib_juara",
+      "label": "Naib Juara",
+      "type": "string"
+    },
+    {
+      "key": "stadium",
+      "label": "Stadium",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "tahun": 2025,
+      "juara": "Johor Darul Ta'zim",
+      "keputusan": "5–0",
+      "naib_juara": "Sabah",
+      "stadium": "Stadium Nasional Bukit Jalil, Kuala Lumpur"
+    },
+    {
+      "tahun": 2024,
+      "juara": "Johor Darul Ta'zim",
+      "keputusan": "6–1",
+      "naib_juara": "Selangor",
+      "stadium": "Stadium Nasional Bukit Jalil, Kuala Lumpur"
+    },
+    {
+      "tahun": 2023,
+      "juara": "Johor Darul Ta'zim",
+      "keputusan": "2–0",
+      "naib_juara": "Kuala Lumpur City",
+      "stadium": "Stadium Nasional Bukit Jalil, Kuala Lumpur"
+    },
+    {
+      "tahun": 2022,
+      "juara": "Johor Darul Ta'zim",
+      "keputusan": "3–1",
+      "naib_juara": "Terengganu",
+      "stadium": "Stadium Nasional Bukit Jalil, Kuala Lumpur"
+    },
+    {
+      "tahun": 2021,
+      "juara": "Dibatalkan kerana pandemik COVID-19",
+      "keputusan": "Dibatalkan kerana pandemik COVID-19",
+      "naib_juara": "Dibatalkan kerana pandemik COVID-19",
+      "stadium": "Dibatalkan kerana pandemik COVID-19"
+    },
+    {
+      "tahun": 2020,
+      "juara": "Dibatalkan kerana pandemik COVID-19",
+      "keputusan": "Dibatalkan kerana pandemik COVID-19",
+      "naib_juara": "Dibatalkan kerana pandemik COVID-19",
+      "stadium": "Dibatalkan kerana pandemik COVID-19"
+    },
+    {
+      "tahun": 2019,
+      "juara": "Kedah",
+      "keputusan": "1–0 (s.m.t.)",
+      "naib_juara": "Perak",
+      "stadium": "Stadium Nasional Bukit Jalil, Kuala Lumpur"
+    },
+    {
+      "tahun": 2018,
+      "juara": "Pahang",
+      "keputusan": "2–0",
+      "naib_juara": "Selangor",
+      "stadium": "Stadium Nasional Bukit Jalil, Kuala Lumpur"
+    },
+    {
+      "tahun": 2017,
+      "juara": "Kedah",
+      "keputusan": "3–2",
+      "naib_juara": "Pahang",
+      "stadium": "Stadium Shah Alam, Selangor"
+    },
+    {
+      "tahun": 2016,
+      "juara": "Johor Darul Ta'zim",
+      "keputusan": "2–1",
+      "naib_juara": "PKNS",
+      "stadium": "Stadium Shah Alam, Selangor"
+    },
+    {
+      "tahun": 2015,
+      "juara": "LionsXII",
+      "keputusan": "3–1",
+      "naib_juara": "Kelantan",
+      "stadium": "Stadium Shah Alam, Selangor"
+    },
+    {
+      "tahun": 2014,
+      "juara": "Pahang",
+      "keputusan": "2–1",
+      "naib_juara": "Felda United",
+      "stadium": "Stadium Nasional Bukit Jalil, Kuala Lumpur"
+    },
+    {
+      "tahun": 2013,
+      "juara": "Kelantan",
+      "keputusan": "1–0",
+      "naib_juara": "Johor Darul Ta'zim",
+      "stadium": "Stadium Shah Alam, Selangor"
+    },
+    {
+      "tahun": 2012,
+      "juara": "Kelantan",
+      "keputusan": "1–0",
+      "naib_juara": "Sime Darby",
+      "stadium": "Stadium Shah Alam, Selangor"
+    },
+    {
+      "tahun": 2011,
+      "juara": "Terengganu",
+      "keputusan": "2–1",
+      "naib_juara": "Kelantan",
+      "stadium": "Stadium Nasional Bukit Jalil, Kuala Lumpur"
+    },
+    {
+      "tahun": 2010,
+      "juara": "Negeri Sembilan",
+      "keputusan": "1–1 (s.m.t.) 5–4 (Penalti)",
+      "naib_juara": "Kedah",
+      "stadium": "Stadium Nasional Bukit Jalil, Kuala Lumpur"
+    },
+    {
+      "tahun": 2009,
+      "juara": "Selangor",
+      "keputusan": "1–1 (s.m.t.) 4–1 (Penalti)",
+      "naib_juara": "Kelantan",
+      "stadium": "Stadium Nasional Bukit Jalil, Kuala Lumpur"
+    },
+    {
+      "tahun": 2008,
+      "juara": "Kedah",
+      "keputusan": "3–2",
+      "naib_juara": "Selangor",
+      "stadium": "Stadium Shah Alam, Selangor"
+    },
+    {
+      "tahun": 2007,
+      "juara": "Kedah",
+      "keputusan": "0–0 (s.m.t.) 4–2 (Penalti)",
+      "naib_juara": "Perlis",
+      "stadium": "Stadium Negeri, Batu Kawan"
+    },
+    {
+      "tahun": 2006,
+      "juara": "Pahang",
+      "keputusan": "0–0 (s.m.t.) 4–2 (Penalti)",
+      "naib_juara": "Perlis",
+      "stadium": "Stadium Nasional Bukit Jalil, Kuala Lumpur"
+    },
+    {
+      "tahun": 2005,
+      "juara": "Selangor",
+      "keputusan": "4–2",
+      "naib_juara": "Perak",
+      "stadium": "Stadium Shah Alam, Selangor"
+    },
+    {
+      "tahun": 2004,
+      "juara": "Perak",
+      "keputusan": "3–0",
+      "naib_juara": "Terengganu",
+      "stadium": "Stadium Nasional Bukit Jalil, Kuala Lumpur"
+    },
+    {
+      "tahun": 2003,
+      "juara": "Negeri Sembilan",
+      "keputusan": "2–1",
+      "naib_juara": "Perlis",
+      "stadium": "Stadium Perak"
+    },
+    {
+      "tahun": 2002,
+      "juara": "Pulau Pinang",
+      "keputusan": "1–0",
+      "naib_juara": "Perak",
+      "stadium": "Stadium Nasional Bukit Jalil, Kuala Lumpur"
+    },
+    {
+      "tahun": 2001,
+      "juara": "Selangor",
+      "keputusan": "1–0",
+      "naib_juara": "Sarawak",
+      "stadium": "Stadium Nasional Bukit Jalil, Kuala Lumpur"
+    },
+    {
+      "tahun": 2000,
+      "juara": "Terengganu",
+      "keputusan": "1–1 (s.m.t.) 4–3 (Penalti)",
+      "naib_juara": "Pulau Pinang",
+      "stadium": "Stadium Negeri, Batu Kawan"
+    },
+    {
+      "tahun": 1999,
+      "juara": "Kuala Lumpur",
+      "keputusan": "0–0 (s.m.t.) 5–3 (Penalti)",
+      "naib_juara": "Terengganu",
+      "stadium": "Stadium Sultan Mizan Zainal Abidin"
+    },
+    {
+      "tahun": 1998,
+      "juara": "Johor",
+      "keputusan": "1–0",
+      "naib_juara": "Sabah",
+      "stadium": "Stadium Likas, Kota Kinabalu, Sabah"
+    },
+    {
+      "tahun": 1997,
+      "juara": "Selangor",
+      "keputusan": "1–0",
+      "naib_juara": "Pulau Pinang",
+      "stadium": "Stadium Perak"
+    },
+    {
+      "tahun": 1996,
+      "juara": "Kedah",
+      "keputusan": "1–0",
+      "naib_juara": "Sarawak",
+      "stadium": "Stadium Merdeka, Kuala Lumpur"
+    },
+    {
+      "tahun": 1995,
+      "juara": "Sabah",
+      "keputusan": "3–1",
+      "naib_juara": "Pahang",
+      "stadium": "Stadium Merdeka, Kuala Lumpur"
+    },
+    {
+      "tahun": 1994,
+      "juara": "Kuala Lumpur",
+      "keputusan": "3–1",
+      "naib_juara": "Sabah",
+      "stadium": "Stadium Merdeka, Kuala Lumpur"
+    },
+    {
+      "tahun": 1993,
+      "juara": "Kuala Lumpur",
+      "keputusan": "2–1",
+      "naib_juara": "Sabah",
+      "stadium": "Stadium Merdeka, Kuala Lumpur"
+    },
+    {
+      "tahun": 1992,
+      "juara": "Sarawak",
+      "keputusan": "2–1",
+      "naib_juara": "Kuala Lumpur",
+      "stadium": "Stadium Negeri Sarawak"
+    },
+    {
+      "tahun": 1991,
+      "juara": "Selangor",
+      "keputusan": "1–0",
+      "naib_juara": "Perak",
+      "stadium": "Stadium Merdeka, Kuala Lumpur"
+    },
+    {
+      "tahun": 1990,
+      "juara": "Perak",
+      "keputusan": "4–2",
+      "naib_juara": "Selangor",
+      "stadium": "Stadium Merdeka, Kuala Lumpur"
+    }
+  ],
+  "meta": {
+    "title": "Senarai Perlawanan Akhir Piala FA Malaysia - Muat turun percuma",
+    "description": "Keputusan perlawanan akhir Piala FA Malaysia mengikut tahun: juara, keputusan, naib juara dan stadium. Mengandungi 36 rekod. Muat turun dalam format Excel, CSV, PDF.",
+    "seo_title": "Senarai Perlawanan Akhir Piala FA Malaysia | ListBase",
+    "seo_description": "Muat turun Senarai Perlawanan Akhir Piala FA Malaysia — 36 rekod. Tersedia dalam format Excel, CSV, PDF.",
+    "key_takeaways": [
+      "Mengandungi 36 rekod / 5 medan",
+      "Muat turun percuma dalam format Excel, CSV dan PDF",
+      "Sumber data: https://ms.wikipedia.org/wiki/Piala_FA_Malaysia"
+    ]
+  }
+}

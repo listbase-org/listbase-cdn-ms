@@ -1,8 +1,8 @@
 {
   "lang": "ms",
-  "generated": "2026-12-05T02:21:53.796Z",
-  "total_datasets": 773,
-  "total_records": 568292,
+  "generated": "2026-12-06T02:25:05.131Z",
+  "total_datasets": 774,
+  "total_records": 568328,
   "categories": [
     {
       "id": "agriculture",
@@ -78,7 +78,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "tech",
@@ -20147,6 +20147,32 @@
         "xlsx": {
           "name": "ms-penjaring-terbanyak-perak-fa_MS.xlsx",
           "size": 7541
+        }
+      }
+    },
+    {
+      "id": "ms-perlawanan-akhir-piala-fa-malaysia",
+      "name": "Senarai Perlawanan Akhir Piala FA Malaysia",
+      "category": "sports",
+      "record_count": 36,
+      "columns": [
+        "tahun",
+        "juara",
+        "keputusan",
+        "naib_juara",
+        "stadium"
+      ],
+      "source": "https://ms.wikipedia.org/wiki/Piala_FA_Malaysia",
+      "updated": "2026-12",
+      "size": 8287,
+      "files": {
+        "csv": {
+          "name": "ms-perlawanan-akhir-piala-fa-malaysia_MS.csv",
+          "size": 3060
+        },
+        "xlsx": {
+          "name": "ms-perlawanan-akhir-piala-fa-malaysia_MS.xlsx",
+          "size": 7987
         }
       }
     },
