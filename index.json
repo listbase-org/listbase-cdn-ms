@@ -1,12 +1,12 @@
 {
   "lang": "ms",
-  "generated": "2026-12-06T02:25:05.131Z",
-  "total_datasets": 774,
-  "total_records": 568328,
+  "generated": "2026-12-06T02:25:13.740Z",
+  "total_datasets": 775,
+  "total_records": 568654,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "culture",
@@ -388,6 +388,31 @@
         "xlsx": {
           "name": "ms-pengeluaran-tanaman-daerah-2017_MS.xlsx",
           "size": 273692
+        }
+      }
+    },
+    {
+      "id": "ms-tanah-rancangan-felda",
+      "name": "Senarai Tanah Rancangan FELDA mengikut Wilayah",
+      "category": "agriculture",
+      "record_count": 326,
+      "columns": [
+        "wilayah_felda",
+        "gugusan",
+        "tanah_rancangan",
+        "lokasi_pejabat"
+      ],
+      "source": "https://ms.wikipedia.org/wiki/Senarai_Tanah_Rancangan_Felda",
+      "updated": "2026-12",
+      "size": 65034,
+      "files": {
+        "csv": {
+          "name": "ms-tanah-rancangan-felda_MS.csv",
+          "size": 29141
+        },
+        "xlsx": {
+          "name": "ms-tanah-rancangan-felda_MS.xlsx",
+          "size": 17092
         }
       }
     },
