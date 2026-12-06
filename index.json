@@ -1,8 +1,8 @@
 {
   "lang": "ms",
-  "generated": "2026-12-06T02:25:13.740Z",
-  "total_datasets": 775,
-  "total_records": 568654,
+  "generated": "2026-12-06T02:25:22.984Z",
+  "total_datasets": 776,
+  "total_records": 568680,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "politics",
@@ -7499,6 +7499,30 @@
         "xlsx": {
           "name": "ms-penyanyi-malaysia_MS.xlsx",
           "size": 19782
+        }
+      }
+    },
+    {
+      "id": "ms-vokal-terbaik-anugerah-juara-lagu",
+      "name": "Pemenang Vokal Terbaik Anugerah Juara Lagu",
+      "category": "music",
+      "record_count": 26,
+      "columns": [
+        "tahun",
+        "penyanyi",
+        "lagu"
+      ],
+      "source": "https://ms.wikipedia.org/wiki/Senarai_Pemenang_Vokal_Terbaik_Anugerah_Juara_Lagu",
+      "updated": "2026-12",
+      "size": 4156,
+      "files": {
+        "csv": {
+          "name": "ms-vokal-terbaik-anugerah-juara-lagu_MS.csv",
+          "size": 985
+        },
+        "xlsx": {
+          "name": "ms-vokal-terbaik-anugerah-juara-lagu_MS.xlsx",
+          "size": 7492
         }
       }
     },
