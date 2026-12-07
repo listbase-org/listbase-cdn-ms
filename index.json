@@ -1,8 +1,8 @@
 {
   "lang": "ms",
-  "generated": "2026-12-07T02:24:43.630Z",
-  "total_datasets": 778,
-  "total_records": 568799,
+  "generated": "2026-12-07T02:24:52.793Z",
+  "total_datasets": 779,
+  "total_records": 568813,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "music",
@@ -7246,6 +7246,30 @@
         "xlsx": {
           "name": "ms-presiden-mahkamah-rayuan_MS.xlsx",
           "size": 7217
+        }
+      }
+    },
+    {
+      "id": "ms-undang-undang-keluarga-islam-negeri",
+      "name": "Undang-undang Keluarga Islam mengikut Negeri di Malaysia",
+      "category": "law",
+      "record_count": 14,
+      "columns": [
+        "negeri",
+        "undang_undang",
+        "rujukan"
+      ],
+      "source": "https://ms.wikipedia.org/wiki/Mahkamah_Syariah_di_Malaysia",
+      "updated": "2026-12",
+      "size": 3684,
+      "files": {
+        "csv": {
+          "name": "ms-undang-undang-keluarga-islam-negeri_MS.csv",
+          "size": 1026
+        },
+        "xlsx": {
+          "name": "ms-undang-undang-keluarga-islam-negeri_MS.xlsx",
+          "size": 7257
         }
       }
     },
