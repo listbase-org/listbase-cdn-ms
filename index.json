@@ -1,8 +1,8 @@
 {
   "lang": "ms",
-  "generated": "2026-12-06T02:25:22.984Z",
-  "total_datasets": 776,
-  "total_records": 568680,
+  "generated": "2026-12-07T02:24:35.006Z",
+  "total_datasets": 777,
+  "total_records": 568706,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "geography",
@@ -4727,6 +4727,30 @@
         "xlsx": {
           "name": "ms-masakan-india-malaysia_MS.xlsx",
           "size": 10959
+        }
+      }
+    },
+    {
+      "id": "ms-masakan-sabah",
+      "name": "Hidangan dan Minuman Tradisional Sabah",
+      "category": "food",
+      "record_count": 26,
+      "columns": [
+        "nama",
+        "kategori",
+        "keterangan"
+      ],
+      "source": "https://ms.wikipedia.org/wiki/Masakan_Sabah",
+      "updated": "2026-12",
+      "size": 12666,
+      "files": {
+        "csv": {
+          "name": "ms-masakan-sabah_MS.csv",
+          "size": 9462
+        },
+        "xlsx": {
+          "name": "ms-masakan-sabah_MS.xlsx",
+          "size": 10782
         }
       }
     },
