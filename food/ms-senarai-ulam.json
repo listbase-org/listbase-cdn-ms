@@ -1,0 +1,408 @@
+{
+  "id": "ms-senarai-ulam",
+  "name": "Senarai Ulam Tradisional Melayu",
+  "title": "Senarai Ulam Tradisional Melayu",
+  "description": "Senarai tumbuhan ulam yang dimakan dalam masakan Melayu, dengan bahagian yang dimakan (pucuk, buah, bunga, umbut) dan cara penyediaannya (mentah, dicelur atau direbus).",
+  "category": "food",
+  "source": "https://ms.wikipedia.org/wiki/Ulam",
+  "source_url": "https://ms.wikipedia.org/wiki/Ulam",
+  "updated": "2026-12",
+  "record_count": 93,
+  "columns": [
+    {
+      "key": "ulam",
+      "label": "Ulam",
+      "type": "string"
+    },
+    {
+      "key": "bahagian_dan_cara_dimakan",
+      "label": "Bahagian Dan Cara Dimakan",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "ulam": "Ara nasi",
+      "bahagian_dan_cara_dimakan": "buah dimakan mentah"
+    },
+    {
+      "ulam": "Asam gelugur",
+      "bahagian_dan_cara_dimakan": "pucuk dimakan mentah"
+    },
+    {
+      "ulam": "Balik angin",
+      "bahagian_dan_cara_dimakan": "pucuk direbus"
+    },
+    {
+      "ulam": "Bonglai",
+      "bahagian_dan_cara_dimakan": "buah dan pucuk direbus"
+    },
+    {
+      "ulam": "Cakar cikri",
+      "bahagian_dan_cara_dimakan": "daun dicelur"
+    },
+    {
+      "ulam": "Gajus",
+      "bahagian_dan_cara_dimakan": "pucuk dimakan mentah"
+    },
+    {
+      "ulam": "Gelam tikus",
+      "bahagian_dan_cara_dimakan": "pucuk direbus"
+    },
+    {
+      "ulam": "Jering",
+      "bahagian_dan_cara_dimakan": "buah dimakan mentah"
+    },
+    {
+      "ulam": "Kayu manis",
+      "bahagian_dan_cara_dimakan": "pucuk dimakan mentah"
+    },
+    {
+      "ulam": "Keladan",
+      "bahagian_dan_cara_dimakan": "bunga dimakan mentah"
+    },
+    {
+      "ulam": "Kelat paya",
+      "bahagian_dan_cara_dimakan": "pucuk dimakan mentah"
+    },
+    {
+      "ulam": "Kerdas",
+      "bahagian_dan_cara_dimakan": "buah dimakan mentah"
+    },
+    {
+      "ulam": "Nangka",
+      "bahagian_dan_cara_dimakan": "buah muda direbus"
+    },
+    {
+      "ulam": "Pala",
+      "bahagian_dan_cara_dimakan": "pucuk dimakan mentah"
+    },
+    {
+      "ulam": "Peparu",
+      "bahagian_dan_cara_dimakan": "buah dimakan mentah"
+    },
+    {
+      "ulam": "Petai belalang",
+      "bahagian_dan_cara_dimakan": "buah dimakan mentah"
+    },
+    {
+      "ulam": "Petai gajah",
+      "bahagian_dan_cara_dimakan": "buah dimakan mentah"
+    },
+    {
+      "ulam": "Petai padi",
+      "bahagian_dan_cara_dimakan": "buah dimakan mentah"
+    },
+    {
+      "ulam": "Pina-pina",
+      "bahagian_dan_cara_dimakan": "pucuk dicelur"
+    },
+    {
+      "ulam": "Pucuk ara",
+      "bahagian_dan_cara_dimakan": "pucuk dimakan mentah"
+    },
+    {
+      "ulam": "Putat hutan",
+      "bahagian_dan_cara_dimakan": "pucuk dimakan mentah"
+    },
+    {
+      "ulam": "Putat kampung",
+      "bahagian_dan_cara_dimakan": "pucuk dimakan mentah"
+    },
+    {
+      "ulam": "Serai kayu",
+      "bahagian_dan_cara_dimakan": "pucuk direbus"
+    },
+    {
+      "ulam": "Salang",
+      "bahagian_dan_cara_dimakan": "pucuk direbus"
+    },
+    {
+      "ulam": "Sepayang",
+      "bahagian_dan_cara_dimakan": "pucuk dicelur"
+    },
+    {
+      "ulam": "Setang",
+      "bahagian_dan_cara_dimakan": "pucuk direbus"
+    },
+    {
+      "ulam": "Tebengau",
+      "bahagian_dan_cara_dimakan": "pucuk dimakan mentah"
+    },
+    {
+      "ulam": "Betik",
+      "bahagian_dan_cara_dimakan": "pucuk direbus"
+    },
+    {
+      "ulam": "Cemperai",
+      "bahagian_dan_cara_dimakan": "pucuk direbus"
+    },
+    {
+      "ulam": "Cemumar",
+      "bahagian_dan_cara_dimakan": "pucuk dimakan mentah"
+    },
+    {
+      "ulam": "Daun kari",
+      "bahagian_dan_cara_dimakan": "pucuk dimakan mentah"
+    },
+    {
+      "ulam": "Geti",
+      "bahagian_dan_cara_dimakan": "pucuk direbus dan bunga dicelur"
+    },
+    {
+      "ulam": "Pisang",
+      "bahagian_dan_cara_dimakan": "jantung direbus"
+    },
+    {
+      "ulam": "Kedondong",
+      "bahagian_dan_cara_dimakan": "pucuk dimakan mentah"
+    },
+    {
+      "ulam": "Kelor",
+      "bahagian_dan_cara_dimakan": "pucuk direbus"
+    },
+    {
+      "ulam": "Mata ayam",
+      "bahagian_dan_cara_dimakan": "pucuk dimakan mentah"
+    },
+    {
+      "ulam": "Mata pelanduk",
+      "bahagian_dan_cara_dimakan": "pucuk dimakan mentah"
+    },
+    {
+      "ulam": "Mengkudu",
+      "bahagian_dan_cara_dimakan": "pucuk direbus"
+    },
+    {
+      "ulam": "Mengkudu kecil",
+      "bahagian_dan_cara_dimakan": "pucuk direbus"
+    },
+    {
+      "ulam": "Mengkudu Siam",
+      "bahagian_dan_cara_dimakan": "pucuk direbus"
+    },
+    {
+      "ulam": "Mulberi",
+      "bahagian_dan_cara_dimakan": "pucuk dimakan mentah"
+    },
+    {
+      "ulam": "Buluh madu",
+      "bahagian_dan_cara_dimakan": "rebung dimakan mentah"
+    },
+    {
+      "ulam": "Bayas",
+      "bahagian_dan_cara_dimakan": "umbut dimakan mentah atau dicelur"
+    },
+    {
+      "ulam": "Kelapa",
+      "bahagian_dan_cara_dimakan": "umbut dimakan mentah atau dicelur"
+    },
+    {
+      "ulam": "Bangun-bangun",
+      "bahagian_dan_cara_dimakan": "pucuk dimakan mentah"
+    },
+    {
+      "ulam": "Batang lambok",
+      "bahagian_dan_cara_dimakan": "umbisi dimakan mentah atau direbus"
+    },
+    {
+      "ulam": "Bayam",
+      "bahagian_dan_cara_dimakan": "daun dan batang muda dicelur"
+    },
+    {
+      "ulam": "Bayam duri",
+      "bahagian_dan_cara_dimakan": "daun dan batang muda dicelur"
+    },
+    {
+      "ulam": "Bayam itik",
+      "bahagian_dan_cara_dimakan": "daun dan batang muda dicelur"
+    },
+    {
+      "ulam": "Bayam merah",
+      "bahagian_dan_cara_dimakan": "daun dan batang muda dicelur"
+    },
+    {
+      "ulam": "Bayam pasir",
+      "bahagian_dan_cara_dimakan": "daun dan batang muda dicelur"
+    },
+    {
+      "ulam": "Bebuas",
+      "bahagian_dan_cara_dimakan": "pucuk dimakan mentah, dicelur atau direbus"
+    },
+    {
+      "ulam": "Beluntas",
+      "bahagian_dan_cara_dimakan": "pucuk dimakan mentah"
+    },
+    {
+      "ulam": "Bendi",
+      "bahagian_dan_cara_dimakan": "buah direbus"
+    },
+    {
+      "ulam": "Bunga kubis",
+      "bahagian_dan_cara_dimakan": "pucuk dimakan mentah"
+    },
+    {
+      "ulam": "Cekur manis",
+      "bahagian_dan_cara_dimakan": "pucuk direbus"
+    },
+    {
+      "ulam": "Cili bulat",
+      "bahagian_dan_cara_dimakan": "buah dimakan mentah"
+    },
+    {
+      "ulam": "Halia",
+      "bahagian_dan_cara_dimakan": "rizom dimakan mentah"
+    },
+    {
+      "ulam": "Kaca lima",
+      "bahagian_dan_cara_dimakan": "buah dimakan mentah"
+    },
+    {
+      "ulam": "Kemahang",
+      "bahagian_dan_cara_dimakan": "pucuk dicelur"
+    },
+    {
+      "ulam": "Kemangi",
+      "bahagian_dan_cara_dimakan": "pucuk dimakan mentah"
+    },
+    {
+      "ulam": "Kubis bulat",
+      "bahagian_dan_cara_dimakan": "daun dimakan mentah"
+    },
+    {
+      "ulam": "Kuncur",
+      "bahagian_dan_cara_dimakan": "pucuk dan rizom dimakan mentah"
+    },
+    {
+      "ulam": "Lemak ketam",
+      "bahagian_dan_cara_dimakan": "pucuk dimakan mentah"
+    },
+    {
+      "ulam": "Lobak merah",
+      "bahagian_dan_cara_dimakan": "ubi dimakan mentah"
+    },
+    {
+      "ulam": "Mulukhiyah",
+      "bahagian_dan_cara_dimakan": "daun dimakan mentah"
+    },
+    {
+      "ulam": "Senduduk",
+      "bahagian_dan_cara_dimakan": "pucuk dicelur, bunga dimakan mentah"
+    },
+    {
+      "ulam": "Senduduk putih",
+      "bahagian_dan_cara_dimakan": "pucuk dicelur, bunga dimakan mentah"
+    },
+    {
+      "ulam": "Tenggek burung",
+      "bahagian_dan_cara_dimakan": "pucuk dimakan mentah"
+    },
+    {
+      "ulam": "Timba tasik",
+      "bahagian_dan_cara_dimakan": "pucuk dicelur"
+    },
+    {
+      "ulam": "Ubi kayu",
+      "bahagian_dan_cara_dimakan": "pucuk dicelur atau direbus"
+    },
+    {
+      "ulam": "Kacang botor",
+      "bahagian_dan_cara_dimakan": "buah dimakan mentah"
+    },
+    {
+      "ulam": "Kacang panjang",
+      "bahagian_dan_cara_dimakan": "buah dimakan mentah atau direbus"
+    },
+    {
+      "ulam": "Peria",
+      "bahagian_dan_cara_dimakan": "buah dicelur atau dimakan mentah"
+    },
+    {
+      "ulam": "Peria katak",
+      "bahagian_dan_cara_dimakan": "buah dicelur atau dimakan mentah"
+    },
+    {
+      "ulam": "Sekentut",
+      "bahagian_dan_cara_dimakan": "pucuk dicelur atau dimakan mentah"
+    },
+    {
+      "ulam": "Timun",
+      "bahagian_dan_cara_dimakan": "buah dimakan mentah"
+    },
+    {
+      "ulam": "Ubi jaga",
+      "bahagian_dan_cara_dimakan": "pucuk dicelur"
+    },
+    {
+      "ulam": "Keman",
+      "bahagian_dan_cara_dimakan": "pucuk direbus"
+    },
+    {
+      "ulam": "Paku rawan",
+      "bahagian_dan_cara_dimakan": "bunga direbus"
+    },
+    {
+      "ulam": "Akar som",
+      "bahagian_dan_cara_dimakan": "pucuk dimakan mentah"
+    },
+    {
+      "ulam": "Cekur",
+      "bahagian_dan_cara_dimakan": "daun dimakan mentah"
+    },
+    {
+      "ulam": "Geli-geli",
+      "bahagian_dan_cara_dimakan": "pucuk direbus"
+    },
+    {
+      "ulam": "Getang kerabu",
+      "bahagian_dan_cara_dimakan": "pucuk direbus"
+    },
+    {
+      "ulam": "Kaduk",
+      "bahagian_dan_cara_dimakan": "pucuk dimakan mentah atau direbus"
+    },
+    {
+      "ulam": "Kangkung",
+      "bahagian_dan_cara_dimakan": "pucuk dan batang muda direbus"
+    },
+    {
+      "ulam": "Keledek",
+      "bahagian_dan_cara_dimakan": "pucuk dan batang muda direbus"
+    },
+    {
+      "ulam": "Keramak merah",
+      "bahagian_dan_cara_dimakan": "pucuk dan batang muda direbus"
+    },
+    {
+      "ulam": "Keramak putih",
+      "bahagian_dan_cara_dimakan": "pucuk dan batang muda direbus"
+    },
+    {
+      "ulam": "Kesum",
+      "bahagian_dan_cara_dimakan": "pucuk dimakan mentah"
+    },
+    {
+      "ulam": "Ketumbar Jawa",
+      "bahagian_dan_cara_dimakan": "pucuk dimakan mentah"
+    },
+    {
+      "ulam": "Maman",
+      "bahagian_dan_cara_dimakan": "pucuk dan batang muda direbus"
+    },
+    {
+      "ulam": "Manguk",
+      "bahagian_dan_cara_dimakan": "daun dicelur atau dimakan mentah"
+    }
+  ],
+  "meta": {
+    "title": "Senarai Ulam Tradisional Melayu - Muat turun percuma",
+    "description": "Senarai tumbuhan ulam yang dimakan dalam masakan Melayu, dengan bahagian yang dimakan (pucuk, buah, bunga, umbut) dan cara penyediaannya (mentah, dicelur atau direbus). Mengandungi 93 rekod. Muat turun dalam format Excel, CSV, PDF.",
+    "seo_title": "Senarai Ulam Tradisional Melayu | ListBase",
+    "seo_description": "Muat turun Senarai Ulam Tradisional Melayu — 93 rekod. Tersedia dalam format Excel, CSV, PDF.",
+    "key_takeaways": [
+      "Mengandungi 93 rekod / 2 medan",
+      "Muat turun percuma dalam format Excel, CSV dan PDF",
+      "Sumber data: https://ms.wikipedia.org/wiki/Ulam"
+    ]
+  }
+}

@@ -1,8 +1,8 @@
 {
   "lang": "ms",
-  "generated": "2026-12-07T02:24:35.006Z",
-  "total_datasets": 777,
-  "total_records": 568706,
+  "generated": "2026-12-07T02:24:43.630Z",
+  "total_datasets": 778,
+  "total_records": 568799,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "geography",
@@ -4835,6 +4835,29 @@
         "xlsx": {
           "name": "ms-restoran-michelin_MS.xlsx",
           "size": 51154
+        }
+      }
+    },
+    {
+      "id": "ms-senarai-ulam",
+      "name": "Senarai Ulam Tradisional Melayu",
+      "category": "food",
+      "record_count": 93,
+      "columns": [
+        "ulam",
+        "bahagian_dan_cara_dimakan"
+      ],
+      "source": "https://ms.wikipedia.org/wiki/Ulam",
+      "updated": "2026-12",
+      "size": 10617,
+      "files": {
+        "csv": {
+          "name": "ms-senarai-ulam_MS.csv",
+          "size": 3367
+        },
+        "xlsx": {
+          "name": "ms-senarai-ulam_MS.xlsx",
+          "size": 8600
         }
       }
     },
