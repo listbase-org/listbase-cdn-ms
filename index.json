@@ -1,8 +1,8 @@
 {
   "lang": "ms",
-  "generated": "2026-12-07T02:24:52.793Z",
-  "total_datasets": 779,
-  "total_records": 568813,
+  "generated": "2026-12-08T02:21:04.191Z",
+  "total_datasets": 780,
+  "total_records": 568886,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "tech",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "time",
@@ -20541,6 +20541,32 @@
         "xlsx": {
           "name": "ms-pemenang-anugerah-mcy_MS.xlsx",
           "size": 12968
+        }
+      }
+    },
+    {
+      "id": "ms-pemilikan-telefon-bimbit-negeri-jantina",
+      "name": "Pemilikan Telefon Bimbit mengikut Negeri dan Jantina (2017–2025)",
+      "category": "tech",
+      "record_count": 73,
+      "columns": [
+        "negeri",
+        "tahun",
+        "keseluruhan_peratus",
+        "lelaki_peratus",
+        "perempuan_peratus"
+      ],
+      "source": "https://data.gov.my/data-catalogue/icths_mobile_sex",
+      "updated": "2026-12",
+      "size": 13673,
+      "files": {
+        "csv": {
+          "name": "ms-pemilikan-telefon-bimbit-negeri-jantina_MS.csv",
+          "size": 2934
+        },
+        "xlsx": {
+          "name": "ms-pemilikan-telefon-bimbit-negeri-jantina_MS.xlsx",
+          "size": 8542
         }
       }
     },

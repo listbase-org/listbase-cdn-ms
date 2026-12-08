@@ -1,0 +1,562 @@
+{
+  "id": "ms-pemilikan-telefon-bimbit-negeri-jantina",
+  "name": "Pemilikan Telefon Bimbit mengikut Negeri dan Jantina (2017–2025)",
+  "title": "Pemilikan Telefon Bimbit mengikut Negeri dan Jantina (2017–2025)",
+  "description": "Peratusan individu yang memiliki telefon bimbit di Malaysia dan setiap negeri, keseluruhan dan mengikut jantina, berdasarkan Survei Penggunaan dan Capaian ICT oleh Individu dan Isi Rumah (DOSM), daripada data.gov.my.",
+  "category": "tech",
+  "source": "https://data.gov.my/data-catalogue/icths_mobile_sex",
+  "source_url": "https://data.gov.my/data-catalogue/icths_mobile_sex",
+  "updated": "2026-12",
+  "record_count": 73,
+  "columns": [
+    {
+      "key": "negeri",
+      "label": "Negeri",
+      "type": "string"
+    },
+    {
+      "key": "tahun",
+      "label": "Tahun",
+      "type": "number"
+    },
+    {
+      "key": "keseluruhan_peratus",
+      "label": "Keseluruhan Peratus",
+      "type": "number"
+    },
+    {
+      "key": "lelaki_peratus",
+      "label": "Lelaki Peratus",
+      "type": "number"
+    },
+    {
+      "key": "perempuan_peratus",
+      "label": "Perempuan Peratus",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "negeri": "Malaysia",
+      "tahun": 2017,
+      "keseluruhan_peratus": 95.5,
+      "lelaki_peratus": 96.6,
+      "perempuan_peratus": 94.4
+    },
+    {
+      "negeri": "Malaysia",
+      "tahun": 2018,
+      "keseluruhan_peratus": 96,
+      "lelaki_peratus": 96.7,
+      "perempuan_peratus": 95.1
+    },
+    {
+      "negeri": "Malaysia",
+      "tahun": 2019,
+      "keseluruhan_peratus": 95.7,
+      "lelaki_peratus": 96.8,
+      "perempuan_peratus": 94.8
+    },
+    {
+      "negeri": "Malaysia",
+      "tahun": 2020,
+      "keseluruhan_peratus": 96.4,
+      "lelaki_peratus": 97.7,
+      "perempuan_peratus": 95
+    },
+    {
+      "negeri": "Malaysia",
+      "tahun": 2021,
+      "keseluruhan_peratus": 97.4,
+      "lelaki_peratus": 98.2,
+      "perempuan_peratus": 96.6
+    },
+    {
+      "negeri": "Malaysia",
+      "tahun": 2022,
+      "keseluruhan_peratus": 98.2,
+      "lelaki_peratus": 99.1,
+      "perempuan_peratus": 97.2
+    },
+    {
+      "negeri": "Malaysia",
+      "tahun": 2023,
+      "keseluruhan_peratus": 98.4,
+      "lelaki_peratus": 98.7,
+      "perempuan_peratus": 98
+    },
+    {
+      "negeri": "Malaysia",
+      "tahun": 2024,
+      "keseluruhan_peratus": 98.3,
+      "lelaki_peratus": 98.6,
+      "perempuan_peratus": 98
+    },
+    {
+      "negeri": "Malaysia",
+      "tahun": 2025,
+      "keseluruhan_peratus": 98.6,
+      "lelaki_peratus": 98.8,
+      "perempuan_peratus": 98.3
+    },
+    {
+      "negeri": "Johor",
+      "tahun": 2022,
+      "keseluruhan_peratus": 99.6,
+      "lelaki_peratus": 99.8,
+      "perempuan_peratus": 99.4
+    },
+    {
+      "negeri": "Johor",
+      "tahun": 2023,
+      "keseluruhan_peratus": 99.6,
+      "lelaki_peratus": 99.8,
+      "perempuan_peratus": 99.5
+    },
+    {
+      "negeri": "Johor",
+      "tahun": 2024,
+      "keseluruhan_peratus": 99.5,
+      "lelaki_peratus": 99.5,
+      "perempuan_peratus": 99.6
+    },
+    {
+      "negeri": "Johor",
+      "tahun": 2025,
+      "keseluruhan_peratus": 99.6,
+      "lelaki_peratus": 99.7,
+      "perempuan_peratus": 99.6
+    },
+    {
+      "negeri": "Kedah",
+      "tahun": 2022,
+      "keseluruhan_peratus": 98,
+      "lelaki_peratus": 98.6,
+      "perempuan_peratus": 97.4
+    },
+    {
+      "negeri": "Kedah",
+      "tahun": 2023,
+      "keseluruhan_peratus": 98.3,
+      "lelaki_peratus": 98.9,
+      "perempuan_peratus": 97.6
+    },
+    {
+      "negeri": "Kedah",
+      "tahun": 2024,
+      "keseluruhan_peratus": 98.1,
+      "lelaki_peratus": 98.7,
+      "perempuan_peratus": 97.5
+    },
+    {
+      "negeri": "Kedah",
+      "tahun": 2025,
+      "keseluruhan_peratus": 98.2,
+      "lelaki_peratus": 99,
+      "perempuan_peratus": 97.5
+    },
+    {
+      "negeri": "Kelantan",
+      "tahun": 2022,
+      "keseluruhan_peratus": 96.6,
+      "lelaki_peratus": 97.6,
+      "perempuan_peratus": 95.5
+    },
+    {
+      "negeri": "Kelantan",
+      "tahun": 2023,
+      "keseluruhan_peratus": 96.7,
+      "lelaki_peratus": 97.6,
+      "perempuan_peratus": 95.9
+    },
+    {
+      "negeri": "Kelantan",
+      "tahun": 2024,
+      "keseluruhan_peratus": 96.7,
+      "lelaki_peratus": 97.5,
+      "perempuan_peratus": 95.9
+    },
+    {
+      "negeri": "Kelantan",
+      "tahun": 2025,
+      "keseluruhan_peratus": 96.8,
+      "lelaki_peratus": 97.2,
+      "perempuan_peratus": 96.4
+    },
+    {
+      "negeri": "Melaka",
+      "tahun": 2022,
+      "keseluruhan_peratus": 98.9,
+      "lelaki_peratus": 99.5,
+      "perempuan_peratus": 98.3
+    },
+    {
+      "negeri": "Melaka",
+      "tahun": 2023,
+      "keseluruhan_peratus": 99.1,
+      "lelaki_peratus": 99.1,
+      "perempuan_peratus": 99.1
+    },
+    {
+      "negeri": "Melaka",
+      "tahun": 2024,
+      "keseluruhan_peratus": 99.5,
+      "lelaki_peratus": 99.5,
+      "perempuan_peratus": 99.4
+    },
+    {
+      "negeri": "Melaka",
+      "tahun": 2025,
+      "keseluruhan_peratus": 99.5,
+      "lelaki_peratus": 99.6,
+      "perempuan_peratus": 99.4
+    },
+    {
+      "negeri": "Negeri Sembilan",
+      "tahun": 2022,
+      "keseluruhan_peratus": 97.8,
+      "lelaki_peratus": 97.9,
+      "perempuan_peratus": 97.8
+    },
+    {
+      "negeri": "Negeri Sembilan",
+      "tahun": 2023,
+      "keseluruhan_peratus": 98.3,
+      "lelaki_peratus": 98.3,
+      "perempuan_peratus": 98.2
+    },
+    {
+      "negeri": "Negeri Sembilan",
+      "tahun": 2024,
+      "keseluruhan_peratus": 98,
+      "lelaki_peratus": 98.1,
+      "perempuan_peratus": 98
+    },
+    {
+      "negeri": "Negeri Sembilan",
+      "tahun": 2025,
+      "keseluruhan_peratus": 98.2,
+      "lelaki_peratus": 98.8,
+      "perempuan_peratus": 97.5
+    },
+    {
+      "negeri": "Pahang",
+      "tahun": 2022,
+      "keseluruhan_peratus": 98.7,
+      "lelaki_peratus": 99.4,
+      "perempuan_peratus": 98
+    },
+    {
+      "negeri": "Pahang",
+      "tahun": 2023,
+      "keseluruhan_peratus": 99,
+      "lelaki_peratus": 99.3,
+      "perempuan_peratus": 98.7
+    },
+    {
+      "negeri": "Pahang",
+      "tahun": 2024,
+      "keseluruhan_peratus": 98.9,
+      "lelaki_peratus": 99.2,
+      "perempuan_peratus": 98.5
+    },
+    {
+      "negeri": "Pahang",
+      "tahun": 2025,
+      "keseluruhan_peratus": 99,
+      "lelaki_peratus": 99.5,
+      "perempuan_peratus": 98.5
+    },
+    {
+      "negeri": "Perak",
+      "tahun": 2022,
+      "keseluruhan_peratus": 97.1,
+      "lelaki_peratus": 99.2,
+      "perempuan_peratus": 94.9
+    },
+    {
+      "negeri": "Perak",
+      "tahun": 2023,
+      "keseluruhan_peratus": 97.5,
+      "lelaki_peratus": 98.1,
+      "perempuan_peratus": 96.8
+    },
+    {
+      "negeri": "Perak",
+      "tahun": 2024,
+      "keseluruhan_peratus": 97.3,
+      "lelaki_peratus": 97.7,
+      "perempuan_peratus": 96.9
+    },
+    {
+      "negeri": "Perak",
+      "tahun": 2025,
+      "keseluruhan_peratus": 97.9,
+      "lelaki_peratus": 98.6,
+      "perempuan_peratus": 97.1
+    },
+    {
+      "negeri": "Perlis",
+      "tahun": 2022,
+      "keseluruhan_peratus": 96.4,
+      "lelaki_peratus": 96.9,
+      "perempuan_peratus": 96
+    },
+    {
+      "negeri": "Perlis",
+      "tahun": 2023,
+      "keseluruhan_peratus": 96.8,
+      "lelaki_peratus": 97.3,
+      "perempuan_peratus": 96.4
+    },
+    {
+      "negeri": "Perlis",
+      "tahun": 2024,
+      "keseluruhan_peratus": 96.7,
+      "lelaki_peratus": 97.3,
+      "perempuan_peratus": 96.2
+    },
+    {
+      "negeri": "Perlis",
+      "tahun": 2025,
+      "keseluruhan_peratus": 97.1,
+      "lelaki_peratus": 98.1,
+      "perempuan_peratus": 96.2
+    },
+    {
+      "negeri": "Pulau Pinang",
+      "tahun": 2022,
+      "keseluruhan_peratus": 98.7,
+      "lelaki_peratus": 99.3,
+      "perempuan_peratus": 98.1
+    },
+    {
+      "negeri": "Pulau Pinang",
+      "tahun": 2023,
+      "keseluruhan_peratus": 99,
+      "lelaki_peratus": 99.6,
+      "perempuan_peratus": 98.2
+    },
+    {
+      "negeri": "Pulau Pinang",
+      "tahun": 2024,
+      "keseluruhan_peratus": 98.8,
+      "lelaki_peratus": 99.2,
+      "perempuan_peratus": 98.4
+    },
+    {
+      "negeri": "Pulau Pinang",
+      "tahun": 2025,
+      "keseluruhan_peratus": 99.1,
+      "lelaki_peratus": 99.2,
+      "perempuan_peratus": 99
+    },
+    {
+      "negeri": "Sabah",
+      "tahun": 2022,
+      "keseluruhan_peratus": 95.9,
+      "lelaki_peratus": 97.4,
+      "perempuan_peratus": 94.3
+    },
+    {
+      "negeri": "Sabah",
+      "tahun": 2023,
+      "keseluruhan_peratus": 96.1,
+      "lelaki_peratus": 96.4,
+      "perempuan_peratus": 95.7
+    },
+    {
+      "negeri": "Sabah",
+      "tahun": 2024,
+      "keseluruhan_peratus": 96.6,
+      "lelaki_peratus": 97.2,
+      "perempuan_peratus": 95.9
+    },
+    {
+      "negeri": "Sabah",
+      "tahun": 2025,
+      "keseluruhan_peratus": 97,
+      "lelaki_peratus": 96.8,
+      "perempuan_peratus": 97.3
+    },
+    {
+      "negeri": "Sarawak",
+      "tahun": 2022,
+      "keseluruhan_peratus": 96.4,
+      "lelaki_peratus": 98.4,
+      "perempuan_peratus": 94.3
+    },
+    {
+      "negeri": "Sarawak",
+      "tahun": 2023,
+      "keseluruhan_peratus": 96.5,
+      "lelaki_peratus": 97.1,
+      "perempuan_peratus": 95.9
+    },
+    {
+      "negeri": "Sarawak",
+      "tahun": 2024,
+      "keseluruhan_peratus": 96.6,
+      "lelaki_peratus": 97.7,
+      "perempuan_peratus": 95.4
+    },
+    {
+      "negeri": "Sarawak",
+      "tahun": 2025,
+      "keseluruhan_peratus": 97.1,
+      "lelaki_peratus": 97.7,
+      "perempuan_peratus": 96.4
+    },
+    {
+      "negeri": "Selangor",
+      "tahun": 2022,
+      "keseluruhan_peratus": 99.3,
+      "lelaki_peratus": 99.9,
+      "perempuan_peratus": 98.6
+    },
+    {
+      "negeri": "Selangor",
+      "tahun": 2023,
+      "keseluruhan_peratus": 99.5,
+      "lelaki_peratus": 99.6,
+      "perempuan_peratus": 99.3
+    },
+    {
+      "negeri": "Selangor",
+      "tahun": 2024,
+      "keseluruhan_peratus": 99.3,
+      "lelaki_peratus": 99.1,
+      "perempuan_peratus": 99.6
+    },
+    {
+      "negeri": "Selangor",
+      "tahun": 2025,
+      "keseluruhan_peratus": 99.5,
+      "lelaki_peratus": 99.4,
+      "perempuan_peratus": 99.6
+    },
+    {
+      "negeri": "Terengganu",
+      "tahun": 2022,
+      "keseluruhan_peratus": 97.5,
+      "lelaki_peratus": 99.4,
+      "perempuan_peratus": 95.6
+    },
+    {
+      "negeri": "Terengganu",
+      "tahun": 2023,
+      "keseluruhan_peratus": 97.8,
+      "lelaki_peratus": 98.1,
+      "perempuan_peratus": 97.4
+    },
+    {
+      "negeri": "Terengganu",
+      "tahun": 2024,
+      "keseluruhan_peratus": 97.7,
+      "lelaki_peratus": 98,
+      "perempuan_peratus": 97.3
+    },
+    {
+      "negeri": "Terengganu",
+      "tahun": 2025,
+      "keseluruhan_peratus": 98.1,
+      "lelaki_peratus": 98.3,
+      "perempuan_peratus": 97.9
+    },
+    {
+      "negeri": "W.P. Kuala Lumpur",
+      "tahun": 2022,
+      "keseluruhan_peratus": 99.8,
+      "lelaki_peratus": 99.7,
+      "perempuan_peratus": 99.9
+    },
+    {
+      "negeri": "W.P. Kuala Lumpur",
+      "tahun": 2023,
+      "keseluruhan_peratus": 99.9,
+      "lelaki_peratus": 100,
+      "perempuan_peratus": 99.8
+    },
+    {
+      "negeri": "W.P. Kuala Lumpur",
+      "tahun": 2024,
+      "keseluruhan_peratus": 99.9,
+      "lelaki_peratus": 100,
+      "perempuan_peratus": 99.8
+    },
+    {
+      "negeri": "W.P. Kuala Lumpur",
+      "tahun": 2025,
+      "keseluruhan_peratus": 99.9,
+      "lelaki_peratus": 99.9,
+      "perempuan_peratus": 99.9
+    },
+    {
+      "negeri": "W.P. Labuan",
+      "tahun": 2022,
+      "keseluruhan_peratus": 99.1,
+      "lelaki_peratus": 99.1,
+      "perempuan_peratus": 99.2
+    },
+    {
+      "negeri": "W.P. Labuan",
+      "tahun": 2023,
+      "keseluruhan_peratus": 99.7,
+      "lelaki_peratus": 99.7,
+      "perempuan_peratus": 99.6
+    },
+    {
+      "negeri": "W.P. Labuan",
+      "tahun": 2024,
+      "keseluruhan_peratus": 99.6,
+      "lelaki_peratus": 100,
+      "perempuan_peratus": 99.1
+    },
+    {
+      "negeri": "W.P. Labuan",
+      "tahun": 2025,
+      "keseluruhan_peratus": 99.7,
+      "lelaki_peratus": 99.8,
+      "perempuan_peratus": 99.6
+    },
+    {
+      "negeri": "W.P. Putrajaya",
+      "tahun": 2022,
+      "keseluruhan_peratus": 99.7,
+      "lelaki_peratus": 100,
+      "perempuan_peratus": 99.3
+    },
+    {
+      "negeri": "W.P. Putrajaya",
+      "tahun": 2023,
+      "keseluruhan_peratus": 99.8,
+      "lelaki_peratus": 100,
+      "perempuan_peratus": 99.6
+    },
+    {
+      "negeri": "W.P. Putrajaya",
+      "tahun": 2024,
+      "keseluruhan_peratus": 99.7,
+      "lelaki_peratus": 99.5,
+      "perempuan_peratus": 100
+    },
+    {
+      "negeri": "W.P. Putrajaya",
+      "tahun": 2025,
+      "keseluruhan_peratus": 99.8,
+      "lelaki_peratus": 99.7,
+      "perempuan_peratus": 100
+    }
+  ],
+  "meta": {
+    "title": "Pemilikan Telefon Bimbit mengikut Negeri dan Jantina (2017–2025) - Muat turun percuma",
+    "description": "Peratusan individu yang memiliki telefon bimbit di Malaysia dan setiap negeri, keseluruhan dan mengikut jantina, berdasarkan Survei Penggunaan dan Capaian ICT oleh Individu dan Isi Rumah (DOSM), daripada data.gov.my. Mengandungi 73 rekod. Muat turun dalam format Excel, CSV, PDF.",
+    "seo_title": "Pemilikan Telefon Bimbit mengikut Negeri dan Jantina (2017–2025) | ListBase",
+    "seo_description": "Muat turun Pemilikan Telefon Bimbit mengikut Negeri dan Jantina (2017–2025) — 73 rekod. Tersedia dalam format Excel, CSV, PDF.",
+    "key_takeaways": [
+      "Mengandungi 73 rekod / 5 medan",
+      "Muat turun percuma dalam format Excel, CSV dan PDF",
+      "Sumber data: https://data.gov.my/data-catalogue/icths_mobile_sex"
+    ]
+  }
+}
