@@ -1,8 +1,8 @@
 {
   "lang": "ms",
-  "generated": "2026-12-08T02:21:04.191Z",
-  "total_datasets": 780,
-  "total_records": 568886,
+  "generated": "2026-12-08T02:21:11.985Z",
+  "total_datasets": 781,
+  "total_records": 569012,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "education",
@@ -2468,6 +2468,36 @@
         "xlsx": {
           "name": "ms-produktiviti-buruh-mengikut-negeri_MS.xlsx",
           "size": 16316
+        }
+      }
+    },
+    {
+      "id": "ms-statistik-tenaga-buruh-tahunan-jantina",
+      "name": "Statistik Utama Tenaga Buruh Malaysia mengikut Jantina (1982–2025)",
+      "category": "economy",
+      "record_count": 126,
+      "columns": [
+        "tahun",
+        "jantina",
+        "tenaga_buruh_ribu",
+        "bekerja_ribu",
+        "penganggur_ribu",
+        "luar_tenaga_buruh_ribu",
+        "kadar_penyertaan_peratus",
+        "kadar_pengangguran_peratus",
+        "nisbah_pekerjaan_penduduk_peratus"
+      ],
+      "source": "https://data.gov.my/data-catalogue/lfs_year_sex",
+      "updated": "2026-12",
+      "size": 44066,
+      "files": {
+        "csv": {
+          "name": "ms-statistik-tenaga-buruh-tahunan-jantina_MS.csv",
+          "size": 9343
+        },
+        "xlsx": {
+          "name": "ms-statistik-tenaga-buruh-tahunan-jantina_MS.xlsx",
+          "size": 13052
         }
       }
     },
