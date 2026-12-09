@@ -1,8 +1,8 @@
 {
   "lang": "ms",
-  "generated": "2026-12-08T02:21:11.985Z",
-  "total_datasets": 781,
-  "total_records": 569012,
+  "generated": "2026-12-09T02:26:52.982Z",
+  "total_datasets": 782,
+  "total_records": 569348,
   "categories": [
     {
       "id": "agriculture",
@@ -26,7 +26,7 @@
     },
     {
       "id": "environment",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "finance",
@@ -3852,6 +3852,30 @@
         "xlsx": {
           "name": "ms-akses-air-paip-dirawat-negeri_MS.xlsx",
           "size": 15556
+        }
+      }
+    },
+    {
+      "id": "ms-akses-sanitasi-isi-rumah-negeri",
+      "name": "Akses Isi Rumah kepada Kemudahan Sanitasi mengikut Negeri (2001–2024)",
+      "category": "environment",
+      "record_count": 336,
+      "columns": [
+        "negeri",
+        "tahun",
+        "peratus_isi_rumah_akses_sanitasi"
+      ],
+      "source": "https://data.gov.my/data-catalogue/sanitation_access",
+      "updated": "2026-12",
+      "size": 38492,
+      "files": {
+        "csv": {
+          "name": "ms-akses-sanitasi-isi-rumah-negeri_MS.csv",
+          "size": 8578
+        },
+        "xlsx": {
+          "name": "ms-akses-sanitasi-isi-rumah-negeri_MS.xlsx",
+          "size": 12342
         }
       }
     },
