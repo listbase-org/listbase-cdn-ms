@@ -1,8 +1,8 @@
 {
   "lang": "ms",
-  "generated": "2026-12-09T02:26:52.982Z",
-  "total_datasets": 782,
-  "total_records": 569348,
+  "generated": "2026-12-09T02:27:02.012Z",
+  "total_datasets": 783,
+  "total_records": 569404,
   "categories": [
     {
       "id": "agriculture",
@@ -26,7 +26,7 @@
     },
     {
       "id": "environment",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "finance",
@@ -3900,6 +3900,30 @@
         "xlsx": {
           "name": "ms-hutan-simpan-negeri_MS.xlsx",
           "size": 12654
+        }
+      }
+    },
+    {
+      "id": "ms-isi-rumah-berbekalan-elektrik",
+      "name": "Bilangan Isi Rumah dengan Bekalan Elektrik mengikut Wilayah (2011–2024)",
+      "category": "environment",
+      "record_count": 56,
+      "columns": [
+        "kawasan",
+        "tahun",
+        "isi_rumah_berbekalan_elektrik"
+      ],
+      "source": "https://data.gov.my/data-catalogue/electricity_access",
+      "updated": "2026-12",
+      "size": 8003,
+      "files": {
+        "csv": {
+          "name": "ms-isi-rumah-berbekalan-elektrik_MS.csv",
+          "size": 1704
+        },
+        "xlsx": {
+          "name": "ms-isi-rumah-berbekalan-elektrik_MS.xlsx",
+          "size": 7808
         }
       }
     },

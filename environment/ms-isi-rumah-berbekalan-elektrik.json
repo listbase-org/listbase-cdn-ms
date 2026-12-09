@@ -1,0 +1,321 @@
+{
+  "id": "ms-isi-rumah-berbekalan-elektrik",
+  "name": "Bilangan Isi Rumah dengan Bekalan Elektrik mengikut Wilayah (2011–2024)",
+  "title": "Bilangan Isi Rumah dengan Bekalan Elektrik mengikut Wilayah (2011–2024)",
+  "description": "Bilangan isi rumah yang mendapat bekalan elektrik di Malaysia, Semenanjung Malaysia, Sabah dan Sarawak mengikut tahun, daripada data.gov.my.",
+  "category": "environment",
+  "source": "https://data.gov.my/data-catalogue/electricity_access",
+  "source_url": "https://data.gov.my/data-catalogue/electricity_access",
+  "updated": "2026-12",
+  "record_count": 56,
+  "columns": [
+    {
+      "key": "kawasan",
+      "label": "Kawasan",
+      "type": "string"
+    },
+    {
+      "key": "tahun",
+      "label": "Tahun",
+      "type": "number"
+    },
+    {
+      "key": "isi_rumah_berbekalan_elektrik",
+      "label": "Isi Rumah Berbekalan Elektrik",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "kawasan": "Malaysia",
+      "tahun": 2011,
+      "isi_rumah_berbekalan_elektrik": 7117005
+    },
+    {
+      "kawasan": "Malaysia",
+      "tahun": 2012,
+      "isi_rumah_berbekalan_elektrik": 7321456
+    },
+    {
+      "kawasan": "Malaysia",
+      "tahun": 2013,
+      "isi_rumah_berbekalan_elektrik": 7409487
+    },
+    {
+      "kawasan": "Malaysia",
+      "tahun": 2014,
+      "isi_rumah_berbekalan_elektrik": 7651149
+    },
+    {
+      "kawasan": "Malaysia",
+      "tahun": 2015,
+      "isi_rumah_berbekalan_elektrik": 7896527
+    },
+    {
+      "kawasan": "Malaysia",
+      "tahun": 2016,
+      "isi_rumah_berbekalan_elektrik": 8004483
+    },
+    {
+      "kawasan": "Malaysia",
+      "tahun": 2017,
+      "isi_rumah_berbekalan_elektrik": 8228122
+    },
+    {
+      "kawasan": "Malaysia",
+      "tahun": 2018,
+      "isi_rumah_berbekalan_elektrik": 8452376
+    },
+    {
+      "kawasan": "Malaysia",
+      "tahun": 2019,
+      "isi_rumah_berbekalan_elektrik": 8656150
+    },
+    {
+      "kawasan": "Malaysia",
+      "tahun": 2020,
+      "isi_rumah_berbekalan_elektrik": 8855674
+    },
+    {
+      "kawasan": "Malaysia",
+      "tahun": 2021,
+      "isi_rumah_berbekalan_elektrik": 9077820
+    },
+    {
+      "kawasan": "Malaysia",
+      "tahun": 2022,
+      "isi_rumah_berbekalan_elektrik": 9307413
+    },
+    {
+      "kawasan": "Malaysia",
+      "tahun": 2023,
+      "isi_rumah_berbekalan_elektrik": 9560459
+    },
+    {
+      "kawasan": "Malaysia",
+      "tahun": 2024,
+      "isi_rumah_berbekalan_elektrik": 9808262
+    },
+    {
+      "kawasan": "Sabah",
+      "tahun": 2011,
+      "isi_rumah_berbekalan_elektrik": 384384
+    },
+    {
+      "kawasan": "Sabah",
+      "tahun": 2012,
+      "isi_rumah_berbekalan_elektrik": 403387
+    },
+    {
+      "kawasan": "Sabah",
+      "tahun": 2013,
+      "isi_rumah_berbekalan_elektrik": 422964
+    },
+    {
+      "kawasan": "Sabah",
+      "tahun": 2014,
+      "isi_rumah_berbekalan_elektrik": 442516
+    },
+    {
+      "kawasan": "Sabah",
+      "tahun": 2015,
+      "isi_rumah_berbekalan_elektrik": 460321
+    },
+    {
+      "kawasan": "Sabah",
+      "tahun": 2016,
+      "isi_rumah_berbekalan_elektrik": 478049
+    },
+    {
+      "kawasan": "Sabah",
+      "tahun": 2017,
+      "isi_rumah_berbekalan_elektrik": 491809
+    },
+    {
+      "kawasan": "Sabah",
+      "tahun": 2018,
+      "isi_rumah_berbekalan_elektrik": 505239
+    },
+    {
+      "kawasan": "Sabah",
+      "tahun": 2019,
+      "isi_rumah_berbekalan_elektrik": 519308
+    },
+    {
+      "kawasan": "Sabah",
+      "tahun": 2020,
+      "isi_rumah_berbekalan_elektrik": 529185
+    },
+    {
+      "kawasan": "Sabah",
+      "tahun": 2021,
+      "isi_rumah_berbekalan_elektrik": 544186
+    },
+    {
+      "kawasan": "Sabah",
+      "tahun": 2022,
+      "isi_rumah_berbekalan_elektrik": 559312
+    },
+    {
+      "kawasan": "Sabah",
+      "tahun": 2023,
+      "isi_rumah_berbekalan_elektrik": 574782
+    },
+    {
+      "kawasan": "Sabah",
+      "tahun": 2024,
+      "isi_rumah_berbekalan_elektrik": 589237
+    },
+    {
+      "kawasan": "Sarawak",
+      "tahun": 2011,
+      "isi_rumah_berbekalan_elektrik": 444340
+    },
+    {
+      "kawasan": "Sarawak",
+      "tahun": 2012,
+      "isi_rumah_berbekalan_elektrik": 461422
+    },
+    {
+      "kawasan": "Sarawak",
+      "tahun": 2013,
+      "isi_rumah_berbekalan_elektrik": 483106
+    },
+    {
+      "kawasan": "Sarawak",
+      "tahun": 2014,
+      "isi_rumah_berbekalan_elektrik": 498601
+    },
+    {
+      "kawasan": "Sarawak",
+      "tahun": 2015,
+      "isi_rumah_berbekalan_elektrik": 516084
+    },
+    {
+      "kawasan": "Sarawak",
+      "tahun": 2016,
+      "isi_rumah_berbekalan_elektrik": 536466
+    },
+    {
+      "kawasan": "Sarawak",
+      "tahun": 2017,
+      "isi_rumah_berbekalan_elektrik": 554467
+    },
+    {
+      "kawasan": "Sarawak",
+      "tahun": 2018,
+      "isi_rumah_berbekalan_elektrik": 568712
+    },
+    {
+      "kawasan": "Sarawak",
+      "tahun": 2019,
+      "isi_rumah_berbekalan_elektrik": 583613
+    },
+    {
+      "kawasan": "Sarawak",
+      "tahun": 2020,
+      "isi_rumah_berbekalan_elektrik": 598106
+    },
+    {
+      "kawasan": "Sarawak",
+      "tahun": 2021,
+      "isi_rumah_berbekalan_elektrik": 617255
+    },
+    {
+      "kawasan": "Sarawak",
+      "tahun": 2022,
+      "isi_rumah_berbekalan_elektrik": 634880
+    },
+    {
+      "kawasan": "Sarawak",
+      "tahun": 2023,
+      "isi_rumah_berbekalan_elektrik": 650424
+    },
+    {
+      "kawasan": "Sarawak",
+      "tahun": 2024,
+      "isi_rumah_berbekalan_elektrik": 664805
+    },
+    {
+      "kawasan": "Semenanjung Malaysia",
+      "tahun": 2011,
+      "isi_rumah_berbekalan_elektrik": 6288281
+    },
+    {
+      "kawasan": "Semenanjung Malaysia",
+      "tahun": 2012,
+      "isi_rumah_berbekalan_elektrik": 6456647
+    },
+    {
+      "kawasan": "Semenanjung Malaysia",
+      "tahun": 2013,
+      "isi_rumah_berbekalan_elektrik": 6503417
+    },
+    {
+      "kawasan": "Semenanjung Malaysia",
+      "tahun": 2014,
+      "isi_rumah_berbekalan_elektrik": 6710032
+    },
+    {
+      "kawasan": "Semenanjung Malaysia",
+      "tahun": 2015,
+      "isi_rumah_berbekalan_elektrik": 6920122
+    },
+    {
+      "kawasan": "Semenanjung Malaysia",
+      "tahun": 2016,
+      "isi_rumah_berbekalan_elektrik": 6989968
+    },
+    {
+      "kawasan": "Semenanjung Malaysia",
+      "tahun": 2017,
+      "isi_rumah_berbekalan_elektrik": 7181846
+    },
+    {
+      "kawasan": "Semenanjung Malaysia",
+      "tahun": 2018,
+      "isi_rumah_berbekalan_elektrik": 7378425
+    },
+    {
+      "kawasan": "Semenanjung Malaysia",
+      "tahun": 2019,
+      "isi_rumah_berbekalan_elektrik": 7553229
+    },
+    {
+      "kawasan": "Semenanjung Malaysia",
+      "tahun": 2020,
+      "isi_rumah_berbekalan_elektrik": 7728383
+    },
+    {
+      "kawasan": "Semenanjung Malaysia",
+      "tahun": 2021,
+      "isi_rumah_berbekalan_elektrik": 7916379
+    },
+    {
+      "kawasan": "Semenanjung Malaysia",
+      "tahun": 2022,
+      "isi_rumah_berbekalan_elektrik": 8113221
+    },
+    {
+      "kawasan": "Semenanjung Malaysia",
+      "tahun": 2023,
+      "isi_rumah_berbekalan_elektrik": 8335253
+    },
+    {
+      "kawasan": "Semenanjung Malaysia",
+      "tahun": 2024,
+      "isi_rumah_berbekalan_elektrik": 8554220
+    }
+  ],
+  "meta": {
+    "title": "Bilangan Isi Rumah dengan Bekalan Elektrik mengikut Wilayah (2011–2024) - Muat turun percuma",
+    "description": "Bilangan isi rumah yang mendapat bekalan elektrik di Malaysia, Semenanjung Malaysia, Sabah dan Sarawak mengikut tahun, daripada data.gov.my. Mengandungi 56 rekod. Muat turun dalam format Excel, CSV, PDF.",
+    "seo_title": "Bilangan Isi Rumah dengan Bekalan Elektrik mengikut Wilayah (2011–2024) | ListBase",
+    "seo_description": "Muat turun Bilangan Isi Rumah dengan Bekalan Elektrik mengikut Wilayah (2011–2024) — 56 rekod. Tersedia dalam format Excel, CSV, PDF.",
+    "key_takeaways": [
+      "Mengandungi 56 rekod / 3 medan",
+      "Muat turun percuma dalam format Excel, CSV dan PDF",
+      "Sumber data: https://data.gov.my/data-catalogue/electricity_access"
+    ]
+  }
+}
