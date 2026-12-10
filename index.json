@@ -1,8 +1,8 @@
 {
   "lang": "ms",
-  "generated": "2026-12-09T02:27:02.012Z",
-  "total_datasets": 783,
-  "total_records": 569404,
+  "generated": "2026-12-10T02:18:17.856Z",
+  "total_datasets": 784,
+  "total_records": 569508,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "law",
@@ -6899,6 +6899,30 @@
         "xlsx": {
           "name": "ms-huruf-jawi_MS.xlsx",
           "size": 9656
+        }
+      }
+    },
+    {
+      "id": "ms-kata-lakur",
+      "name": "Senarai Kata Lakur Bahasa Melayu",
+      "category": "language",
+      "record_count": 104,
+      "columns": [
+        "kata_lakur",
+        "berasal_daripada",
+        "kategori"
+      ],
+      "source": "https://ms.wikipedia.org/wiki/Senarai_kata_lakur",
+      "updated": "2026-12",
+      "size": 13663,
+      "files": {
+        "csv": {
+          "name": "ms-kata-lakur_MS.csv",
+          "size": 3925
+        },
+        "xlsx": {
+          "name": "ms-kata-lakur_MS.xlsx",
+          "size": 9536
         }
       }
     },

@@ -1,0 +1,561 @@
+{
+  "id": "ms-kata-lakur",
+  "name": "Senarai Kata Lakur Bahasa Melayu",
+  "title": "Senarai Kata Lakur Bahasa Melayu",
+  "description": "Senarai kata lakur (gabungan dua atau lebih perkataan) dalam bahasa Melayu seperti cerpen, tadika dan jentolak beserta perkataan asalnya, dikelompokkan mengikut kategori.",
+  "category": "language",
+  "source": "https://ms.wikipedia.org/wiki/Senarai_kata_lakur",
+  "source_url": "https://ms.wikipedia.org/wiki/Senarai_kata_lakur",
+  "updated": "2026-12",
+  "record_count": 104,
+  "columns": [
+    {
+      "key": "kata_lakur",
+      "label": "Kata Lakur",
+      "type": "string"
+    },
+    {
+      "key": "berasal_daripada",
+      "label": "Berasal Daripada",
+      "type": "string"
+    },
+    {
+      "key": "kategori",
+      "label": "Kategori",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "kata_lakur": "andalusia",
+      "berasal_daripada": "anak dara lanjut usia",
+      "kategori": "Am"
+    },
+    {
+      "kata_lakur": "andartu",
+      "berasal_daripada": "anak dara tua",
+      "kategori": "Am"
+    },
+    {
+      "kata_lakur": "aspura",
+      "berasal_daripada": "asrama putera",
+      "kategori": "Am"
+    },
+    {
+      "kata_lakur": "aspuri",
+      "berasal_daripada": "asrama puteri",
+      "kategori": "Am"
+    },
+    {
+      "kata_lakur": "berdikari",
+      "berasal_daripada": "berdiri di kaki sendiri",
+      "kategori": "Am"
+    },
+    {
+      "kata_lakur": "capap",
+      "berasal_daripada": "cari publisiti",
+      "kategori": "Am"
+    },
+    {
+      "kata_lakur": "cermata",
+      "berasal_daripada": "cermin mata",
+      "kategori": "Am"
+    },
+    {
+      "kata_lakur": "cikgu",
+      "berasal_daripada": "encik guru",
+      "kategori": "Am"
+    },
+    {
+      "kata_lakur": "gasar",
+      "berasal_daripada": "ganas dan kasar",
+      "kategori": "Am"
+    },
+    {
+      "kata_lakur": "gipang",
+      "berasal_daripada": "gila pangkat",
+      "kategori": "Am"
+    },
+    {
+      "kata_lakur": "gugtam",
+      "berasal_daripada": "gugur tambah",
+      "kategori": "Am"
+    },
+    {
+      "kata_lakur": "hartanah",
+      "berasal_daripada": "harta dan tanah",
+      "kategori": "Am"
+    },
+    {
+      "kata_lakur": "jabanah",
+      "berasal_daripada": "jalan bawah tanah",
+      "kategori": "Am"
+    },
+    {
+      "kata_lakur": "jadualmanak",
+      "berasal_daripada": "jadual almanak",
+      "kategori": "Am"
+    },
+    {
+      "kata_lakur": "jalangkah",
+      "berasal_daripada": "jalan langkah",
+      "kategori": "Am"
+    },
+    {
+      "kata_lakur": "jalurah",
+      "berasal_daripada": "jalan lurah",
+      "kategori": "Am"
+    },
+    {
+      "kata_lakur": "jantina",
+      "berasal_daripada": "jantan dan betina",
+      "kategori": "Am"
+    },
+    {
+      "kata_lakur": "jemparas",
+      "berasal_daripada": "jentera paras",
+      "kategori": "Am"
+    },
+    {
+      "kata_lakur": "jemuat",
+      "berasal_daripada": "jentera muat",
+      "kategori": "Am"
+    },
+    {
+      "kata_lakur": "jenama",
+      "berasal_daripada": "jenis nama",
+      "kategori": "Am"
+    },
+    {
+      "kata_lakur": "jenangkat",
+      "berasal_daripada": "jentera angkat",
+      "kategori": "Am"
+    },
+    {
+      "kata_lakur": "jenangkut",
+      "berasal_daripada": "jentera angkut",
+      "kategori": "Am"
+    },
+    {
+      "kata_lakur": "jengheret",
+      "berasal_daripada": "jentera heret",
+      "kategori": "Am"
+    },
+    {
+      "kata_lakur": "jengkaut",
+      "berasal_daripada": "jentera kaut",
+      "kategori": "Am"
+    },
+    {
+      "kata_lakur": "jengkikis",
+      "berasal_daripada": "jentera kikis",
+      "kategori": "Am"
+    },
+    {
+      "kata_lakur": "jengkorek",
+      "berasal_daripada": "jentera korek",
+      "kategori": "Am"
+    },
+    {
+      "kata_lakur": "jensodok",
+      "berasal_daripada": "jentera sodok",
+      "kategori": "Am"
+    },
+    {
+      "kata_lakur": "jentali",
+      "berasal_daripada": "jentera tali",
+      "kategori": "Am"
+    },
+    {
+      "kata_lakur": "jentarik",
+      "berasal_daripada": "jentera tarik",
+      "kategori": "Am"
+    },
+    {
+      "kata_lakur": "jentolak",
+      "berasal_daripada": "jentera tolak",
+      "kategori": "Am"
+    },
+    {
+      "kata_lakur": "jentuai",
+      "berasal_daripada": "jentera tuai",
+      "kategori": "Am"
+    },
+    {
+      "kata_lakur": "jurutera",
+      "berasal_daripada": "juru jentera",
+      "kategori": "Am"
+    },
+    {
+      "kata_lakur": "kebarung",
+      "berasal_daripada": "kebaya kurung",
+      "kategori": "Am"
+    },
+    {
+      "kata_lakur": "kemaskini",
+      "berasal_daripada": "ke masa kini",
+      "kategori": "Am"
+    },
+    {
+      "kata_lakur": "kerjaya",
+      "berasal_daripada": "kerja dan jaya",
+      "kategori": "Am"
+    },
+    {
+      "kata_lakur": "ketibas",
+      "berasal_daripada": "ketiak basah",
+      "kategori": "Am"
+    },
+    {
+      "kata_lakur": "ketibus",
+      "berasal_daripada": "ketiak busuk",
+      "kategori": "Am"
+    },
+    {
+      "kata_lakur": "ketitam",
+      "berasal_daripada": "ketiak hitam",
+      "kategori": "Am"
+    },
+    {
+      "kata_lakur": "Komsas",
+      "berasal_daripada": "komponen sastera",
+      "kategori": "Am"
+    },
+    {
+      "kata_lakur": "mantul",
+      "berasal_daripada": "mantap betul",
+      "kategori": "Am"
+    },
+    {
+      "kata_lakur": "resdung",
+      "berasal_daripada": "resah hidung",
+      "kategori": "Am"
+    },
+    {
+      "kata_lakur": "tabika",
+      "berasal_daripada": "taman bimbingan kanak-kanak",
+      "kategori": "Am"
+    },
+    {
+      "kata_lakur": "tadika",
+      "berasal_daripada": "taman didikan kanak-kanak",
+      "kategori": "Am"
+    },
+    {
+      "kata_lakur": "tagar",
+      "berasal_daripada": "tanda pagar",
+      "kategori": "Am"
+    },
+    {
+      "kata_lakur": "taska",
+      "berasal_daripada": "taman asuhan kanak-kanak",
+      "kategori": "Am"
+    },
+    {
+      "kata_lakur": "trak angsun",
+      "berasal_daripada": "trak angkat susun",
+      "kategori": "Am"
+    },
+    {
+      "kata_lakur": "cereka",
+      "berasal_daripada": "cerita rekaan",
+      "kategori": "Hiburan dan sukan"
+    },
+    {
+      "kata_lakur": "cerekarama",
+      "berasal_daripada": "cereka drama",
+      "kategori": "Hiburan dan sukan"
+    },
+    {
+      "kata_lakur": "cerkas",
+      "berasal_daripada": "cerita ringkas",
+      "kategori": "Hiburan dan sukan"
+    },
+    {
+      "kata_lakur": "cermin",
+      "berasal_daripada": "cerita mini",
+      "kategori": "Hiburan dan sukan"
+    },
+    {
+      "kata_lakur": "cerpan",
+      "berasal_daripada": "cerita panjang",
+      "kategori": "Hiburan dan sukan"
+    },
+    {
+      "kata_lakur": "cerpen",
+      "berasal_daripada": "cerita pendek",
+      "kategori": "Hiburan dan sukan"
+    },
+    {
+      "kata_lakur": "certot",
+      "berasal_daripada": "cerita kontot",
+      "kategori": "Hiburan dan sukan"
+    },
+    {
+      "kata_lakur": "gimrama",
+      "berasal_daripada": "gimnastik berirama",
+      "kategori": "Hiburan dan sukan"
+    },
+    {
+      "kata_lakur": "komediri",
+      "berasal_daripada": "komedi berdiri",
+      "kategori": "Hiburan dan sukan"
+    },
+    {
+      "kata_lakur": "kugiran",
+      "berasal_daripada": "kumpulan gitar rancak",
+      "kategori": "Hiburan dan sukan"
+    },
+    {
+      "kata_lakur": "kugirama",
+      "berasal_daripada": "kumpulan gitar rancak berirama",
+      "kategori": "Hiburan dan sukan"
+    },
+    {
+      "kata_lakur": "komku",
+      "berasal_daripada": "komik dan buku",
+      "kategori": "Hiburan dan sukan"
+    },
+    {
+      "kata_lakur": "pawagam",
+      "berasal_daripada": "panggung wayang gambar",
+      "kategori": "Hiburan dan sukan"
+    },
+    {
+      "kata_lakur": "permua",
+      "berasal_daripada": "permainan mudah alih",
+      "kategori": "Hiburan dan sukan"
+    },
+    {
+      "kata_lakur": "senamrobik",
+      "berasal_daripada": "senaman aerobik",
+      "kategori": "Hiburan dan sukan"
+    },
+    {
+      "kata_lakur": "sukaneka",
+      "berasal_daripada": "sukan beraneka",
+      "kategori": "Hiburan dan sukan"
+    },
+    {
+      "kata_lakur": "taridra",
+      "berasal_daripada": "tarian drama",
+      "kategori": "Hiburan dan sukan"
+    },
+    {
+      "kata_lakur": "haringa",
+      "berasal_daripada": "harimau dan singa",
+      "kategori": "Binatang"
+    },
+    {
+      "kata_lakur": "ruanjuk",
+      "berasal_daripada": "haruan dan bujuk",
+      "kategori": "Binatang"
+    },
+    {
+      "kata_lakur": "selembu",
+      "berasal_daripada": "seladang dan lembu",
+      "kategori": "Binatang"
+    },
+    {
+      "kata_lakur": "sirimau",
+      "berasal_daripada": "singa dan harimau",
+      "kategori": "Binatang"
+    },
+    {
+      "kata_lakur": "simau",
+      "berasal_daripada": "singa dan harimau",
+      "kategori": "Binatang"
+    },
+    {
+      "kata_lakur": "kulampair",
+      "berasal_daripada": "kulat dan rumpair",
+      "kategori": "Tumbuhan"
+    },
+    {
+      "kata_lakur": "kulapuk",
+      "berasal_daripada": "kulat lapuk",
+      "kategori": "Tumbuhan"
+    },
+    {
+      "kata_lakur": "rumpair",
+      "berasal_daripada": "rumpai air",
+      "kategori": "Tumbuhan"
+    },
+    {
+      "kata_lakur": "rusiga",
+      "berasal_daripada": "rumput segi tiga",
+      "kategori": "Tumbuhan"
+    },
+    {
+      "kata_lakur": "ciskut",
+      "berasal_daripada": "cis dan biskut",
+      "kategori": "Masakan"
+    },
+    {
+      "kata_lakur": "gorpis",
+      "berasal_daripada": "goreng pisang",
+      "kategori": "Masakan"
+    },
+    {
+      "kata_lakur": "naslem",
+      "berasal_daripada": "nasi lemak",
+      "kategori": "Masakan"
+    },
+    {
+      "kata_lakur": "Bernama",
+      "berasal_daripada": "Berita Nasional Malaysia",
+      "kategori": "Organisasi"
+    },
+    {
+      "kata_lakur": "Gapena",
+      "berasal_daripada": "Gabungan Penulis Nasional",
+      "kategori": "Organisasi"
+    },
+    {
+      "kata_lakur": "Kejora",
+      "berasal_daripada": "[Lembaga] Kemajuan Johor Tenggara",
+      "kategori": "Organisasi"
+    },
+    {
+      "kata_lakur": "Ketengah",
+      "berasal_daripada": "[Lembaga] Kemajuan Terengganu Tengah",
+      "kategori": "Organisasi"
+    },
+    {
+      "kata_lakur": "Perkeso",
+      "berasal_daripada": "Pertubuhan Keselamatan Sosial",
+      "kategori": "Organisasi"
+    },
+    {
+      "kata_lakur": "Petronas",
+      "berasal_daripada": "Petroliam Nasional",
+      "kategori": "Organisasi"
+    },
+    {
+      "kata_lakur": "angkatap",
+      "berasal_daripada": "angka tetap",
+      "kategori": "Sains"
+    },
+    {
+      "kata_lakur": "angkubah",
+      "berasal_daripada": "angka ubah",
+      "kategori": "Sains"
+    },
+    {
+      "kata_lakur": "asbut",
+      "berasal_daripada": "asap kabut",
+      "kategori": "Sains"
+    },
+    {
+      "kata_lakur": "bendalir",
+      "berasal_daripada": "benda alir",
+      "kategori": "Sains"
+    },
+    {
+      "kata_lakur": "bendasing",
+      "berasal_daripada": "benda asing",
+      "kategori": "Sains"
+    },
+    {
+      "kata_lakur": "bunjah",
+      "berasal_daripada": "bujur darjah",
+      "kategori": "Sains"
+    },
+    {
+      "kata_lakur": "debunga",
+      "berasal_daripada": "debu bunga",
+      "kategori": "Sains"
+    },
+    {
+      "kata_lakur": "hakis",
+      "berasal_daripada": "habis kikis",
+      "kategori": "Sains"
+    },
+    {
+      "kata_lakur": "halaju",
+      "berasal_daripada": "hala dan laju",
+      "kategori": "Sains"
+    },
+    {
+      "kata_lakur": "linjah",
+      "berasal_daripada": "lintang darjah",
+      "kategori": "Sains"
+    },
+    {
+      "kata_lakur": "lupus",
+      "berasal_daripada": "luput dan hapus",
+      "kategori": "Sains"
+    },
+    {
+      "kata_lakur": "maging",
+      "berasal_daripada": "makan daging",
+      "kategori": "Sains"
+    },
+    {
+      "kata_lakur": "maserba",
+      "berasal_daripada": "makan serba",
+      "kategori": "Sains"
+    },
+    {
+      "kata_lakur": "maun",
+      "berasal_daripada": "makan daun",
+      "kategori": "Sains"
+    },
+    {
+      "kata_lakur": "pemayur",
+      "berasal_daripada": "pemakan sayur",
+      "kategori": "Sains"
+    },
+    {
+      "kata_lakur": "pulihara",
+      "berasal_daripada": "pulih dan pelihara",
+      "kategori": "Sains"
+    },
+    {
+      "kata_lakur": "purata",
+      "berasal_daripada": "pukul rata",
+      "kategori": "Sains"
+    },
+    {
+      "kata_lakur": "samukur",
+      "berasal_daripada": "sama ukur",
+      "kategori": "Sains"
+    },
+    {
+      "kata_lakur": "tumbesar",
+      "berasal_daripada": "tumbuh besar",
+      "kategori": "Sains"
+    },
+    {
+      "kata_lakur": "umbisi",
+      "berasal_daripada": "umbi dan isi",
+      "kategori": "Sains"
+    },
+    {
+      "kata_lakur": "wasap",
+      "berasal_daripada": "wap dan asap",
+      "kategori": "Sains"
+    },
+    {
+      "kata_lakur": "Mafilindo",
+      "berasal_daripada": "Malaysia, Filipina dan Indonesia",
+      "kategori": "Tempat"
+    },
+    {
+      "kata_lakur": "Malindo",
+      "berasal_daripada": "Malaysia dan Indonesia",
+      "kategori": "Tempat"
+    }
+  ],
+  "meta": {
+    "title": "Senarai Kata Lakur Bahasa Melayu - Muat turun percuma",
+    "description": "Senarai kata lakur (gabungan dua atau lebih perkataan) dalam bahasa Melayu seperti cerpen, tadika dan jentolak beserta perkataan asalnya, dikelompokkan mengikut kategori. Mengandungi 104 rekod. Muat turun dalam format Excel, CSV, PDF.",
+    "seo_title": "Senarai Kata Lakur Bahasa Melayu | ListBase",
+    "seo_description": "Muat turun Senarai Kata Lakur Bahasa Melayu — 104 rekod. Tersedia dalam format Excel, CSV, PDF.",
+    "key_takeaways": [
+      "Mengandungi 104 rekod / 3 medan",
+      "Muat turun percuma dalam format Excel, CSV dan PDF",
+      "Sumber data: https://ms.wikipedia.org/wiki/Senarai_kata_lakur"
+    ]
+  }
+}
