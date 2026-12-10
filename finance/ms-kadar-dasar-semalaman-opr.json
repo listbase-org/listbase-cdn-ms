@@ -1,0 +1,898 @@
+{
+  "id": "ms-kadar-dasar-semalaman-opr",
+  "name": "Kadar Dasar Semalaman (OPR) Bank Negara Malaysia (2004–2026)",
+  "title": "Kadar Dasar Semalaman (OPR) Bank Negara Malaysia (2004–2026)",
+  "description": "Keputusan Kadar Dasar Semalaman (OPR) oleh Jawatankuasa Dasar Monetari Bank Negara Malaysia bagi setiap mesyuarat: tarikh, perubahan (mata peratusan) dan paras OPR baharu (%).",
+  "category": "finance",
+  "source": "https://apikijangportal.bnm.gov.my/openapi",
+  "source_url": "https://apikijangportal.bnm.gov.my/openapi",
+  "updated": "2026-12",
+  "record_count": 142,
+  "columns": [
+    {
+      "key": "tarikh_mesyuarat",
+      "label": "Tarikh Mesyuarat",
+      "type": "date"
+    },
+    {
+      "key": "tahun",
+      "label": "Tahun",
+      "type": "number"
+    },
+    {
+      "key": "perubahan_opr_mata_peratusan",
+      "label": "Perubahan Opr Mata Peratusan",
+      "type": "number"
+    },
+    {
+      "key": "kadar_opr_baharu_peratus",
+      "label": "Kadar Opr Baharu Peratus",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "tarikh_mesyuarat": "2004-05-26",
+      "tahun": 2004,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 2.7
+    },
+    {
+      "tarikh_mesyuarat": "2004-08-25",
+      "tahun": 2004,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 2.7
+    },
+    {
+      "tarikh_mesyuarat": "2004-11-30",
+      "tahun": 2004,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 2.7
+    },
+    {
+      "tarikh_mesyuarat": "2005-02-28",
+      "tahun": 2005,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 2.7
+    },
+    {
+      "tarikh_mesyuarat": "2005-05-25",
+      "tahun": 2005,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 2.7
+    },
+    {
+      "tarikh_mesyuarat": "2005-08-24",
+      "tahun": 2005,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 2.7
+    },
+    {
+      "tarikh_mesyuarat": "2005-11-30",
+      "tahun": 2005,
+      "perubahan_opr_mata_peratusan": 0.3,
+      "kadar_opr_baharu_peratus": 3
+    },
+    {
+      "tarikh_mesyuarat": "2005-12-15",
+      "tahun": 2005,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 3
+    },
+    {
+      "tarikh_mesyuarat": "2006-01-20",
+      "tahun": 2006,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 3
+    },
+    {
+      "tarikh_mesyuarat": "2006-02-22",
+      "tahun": 2006,
+      "perubahan_opr_mata_peratusan": 0.25,
+      "kadar_opr_baharu_peratus": 3.25
+    },
+    {
+      "tarikh_mesyuarat": "2006-04-26",
+      "tahun": 2006,
+      "perubahan_opr_mata_peratusan": 0.25,
+      "kadar_opr_baharu_peratus": 3.5
+    },
+    {
+      "tarikh_mesyuarat": "2006-05-22",
+      "tahun": 2006,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 3.5
+    },
+    {
+      "tarikh_mesyuarat": "2006-07-28",
+      "tahun": 2006,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 3.5
+    },
+    {
+      "tarikh_mesyuarat": "2006-08-25",
+      "tahun": 2006,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 3.5
+    },
+    {
+      "tarikh_mesyuarat": "2006-09-26",
+      "tahun": 2006,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 3.5
+    },
+    {
+      "tarikh_mesyuarat": "2006-11-24",
+      "tahun": 2006,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 3.5
+    },
+    {
+      "tarikh_mesyuarat": "2007-01-26",
+      "tahun": 2007,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 3.5
+    },
+    {
+      "tarikh_mesyuarat": "2007-02-26",
+      "tahun": 2007,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 3.5
+    },
+    {
+      "tarikh_mesyuarat": "2007-04-27",
+      "tahun": 2007,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 3.5
+    },
+    {
+      "tarikh_mesyuarat": "2007-05-28",
+      "tahun": 2007,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 3.5
+    },
+    {
+      "tarikh_mesyuarat": "2007-07-24",
+      "tahun": 2007,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 3.5
+    },
+    {
+      "tarikh_mesyuarat": "2007-08-24",
+      "tahun": 2007,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 3.5
+    },
+    {
+      "tarikh_mesyuarat": "2007-10-30",
+      "tahun": 2007,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 3.5
+    },
+    {
+      "tarikh_mesyuarat": "2007-11-26",
+      "tahun": 2007,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 3.5
+    },
+    {
+      "tarikh_mesyuarat": "2008-01-29",
+      "tahun": 2008,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 3.5
+    },
+    {
+      "tarikh_mesyuarat": "2008-02-25",
+      "tahun": 2008,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 3.5
+    },
+    {
+      "tarikh_mesyuarat": "2008-04-29",
+      "tahun": 2008,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 3.5
+    },
+    {
+      "tarikh_mesyuarat": "2008-05-26",
+      "tahun": 2008,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 3.5
+    },
+    {
+      "tarikh_mesyuarat": "2008-07-25",
+      "tahun": 2008,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 3.5
+    },
+    {
+      "tarikh_mesyuarat": "2008-08-25",
+      "tahun": 2008,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 3.5
+    },
+    {
+      "tarikh_mesyuarat": "2008-10-24",
+      "tahun": 2008,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 3.5
+    },
+    {
+      "tarikh_mesyuarat": "2008-11-24",
+      "tahun": 2008,
+      "perubahan_opr_mata_peratusan": -0.25,
+      "kadar_opr_baharu_peratus": 3.25
+    },
+    {
+      "tarikh_mesyuarat": "2009-01-21",
+      "tahun": 2009,
+      "perubahan_opr_mata_peratusan": -0.75,
+      "kadar_opr_baharu_peratus": 2.5
+    },
+    {
+      "tarikh_mesyuarat": "2009-02-24",
+      "tahun": 2009,
+      "perubahan_opr_mata_peratusan": -0.5,
+      "kadar_opr_baharu_peratus": 2
+    },
+    {
+      "tarikh_mesyuarat": "2009-04-29",
+      "tahun": 2009,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 2
+    },
+    {
+      "tarikh_mesyuarat": "2009-05-26",
+      "tahun": 2009,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 2
+    },
+    {
+      "tarikh_mesyuarat": "2009-07-29",
+      "tahun": 2009,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 2
+    },
+    {
+      "tarikh_mesyuarat": "2009-08-25",
+      "tahun": 2009,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 2
+    },
+    {
+      "tarikh_mesyuarat": "2009-10-28",
+      "tahun": 2009,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 2
+    },
+    {
+      "tarikh_mesyuarat": "2009-11-24",
+      "tahun": 2009,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 2
+    },
+    {
+      "tarikh_mesyuarat": "2010-01-26",
+      "tahun": 2010,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 2
+    },
+    {
+      "tarikh_mesyuarat": "2010-03-04",
+      "tahun": 2010,
+      "perubahan_opr_mata_peratusan": 0.25,
+      "kadar_opr_baharu_peratus": 2.25
+    },
+    {
+      "tarikh_mesyuarat": "2010-05-13",
+      "tahun": 2010,
+      "perubahan_opr_mata_peratusan": 0.25,
+      "kadar_opr_baharu_peratus": 2.5
+    },
+    {
+      "tarikh_mesyuarat": "2010-07-08",
+      "tahun": 2010,
+      "perubahan_opr_mata_peratusan": 0.25,
+      "kadar_opr_baharu_peratus": 2.75
+    },
+    {
+      "tarikh_mesyuarat": "2010-09-02",
+      "tahun": 2010,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 2.75
+    },
+    {
+      "tarikh_mesyuarat": "2010-11-12",
+      "tahun": 2010,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 2.75
+    },
+    {
+      "tarikh_mesyuarat": "2011-01-27",
+      "tahun": 2011,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 2.75
+    },
+    {
+      "tarikh_mesyuarat": "2011-03-11",
+      "tahun": 2011,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 2.75
+    },
+    {
+      "tarikh_mesyuarat": "2011-05-05",
+      "tahun": 2011,
+      "perubahan_opr_mata_peratusan": 0.25,
+      "kadar_opr_baharu_peratus": 3
+    },
+    {
+      "tarikh_mesyuarat": "2011-07-07",
+      "tahun": 2011,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 3
+    },
+    {
+      "tarikh_mesyuarat": "2011-09-08",
+      "tahun": 2011,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 3
+    },
+    {
+      "tarikh_mesyuarat": "2011-11-11",
+      "tahun": 2011,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 3
+    },
+    {
+      "tarikh_mesyuarat": "2012-01-31",
+      "tahun": 2012,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 3
+    },
+    {
+      "tarikh_mesyuarat": "2012-03-09",
+      "tahun": 2012,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 3
+    },
+    {
+      "tarikh_mesyuarat": "2012-05-11",
+      "tahun": 2012,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 3
+    },
+    {
+      "tarikh_mesyuarat": "2012-07-05",
+      "tahun": 2012,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 3
+    },
+    {
+      "tarikh_mesyuarat": "2012-09-06",
+      "tahun": 2012,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 3
+    },
+    {
+      "tarikh_mesyuarat": "2012-11-08",
+      "tahun": 2012,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 3
+    },
+    {
+      "tarikh_mesyuarat": "2013-01-31",
+      "tahun": 2013,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 3
+    },
+    {
+      "tarikh_mesyuarat": "2013-03-07",
+      "tahun": 2013,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 3
+    },
+    {
+      "tarikh_mesyuarat": "2013-05-09",
+      "tahun": 2013,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 3
+    },
+    {
+      "tarikh_mesyuarat": "2013-07-11",
+      "tahun": 2013,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 3
+    },
+    {
+      "tarikh_mesyuarat": "2013-09-05",
+      "tahun": 2013,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 3
+    },
+    {
+      "tarikh_mesyuarat": "2013-11-07",
+      "tahun": 2013,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 3
+    },
+    {
+      "tarikh_mesyuarat": "2014-01-29",
+      "tahun": 2014,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 3
+    },
+    {
+      "tarikh_mesyuarat": "2014-03-06",
+      "tahun": 2014,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 3
+    },
+    {
+      "tarikh_mesyuarat": "2014-05-08",
+      "tahun": 2014,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 3
+    },
+    {
+      "tarikh_mesyuarat": "2014-07-10",
+      "tahun": 2014,
+      "perubahan_opr_mata_peratusan": 0.25,
+      "kadar_opr_baharu_peratus": 3.25
+    },
+    {
+      "tarikh_mesyuarat": "2014-09-18",
+      "tahun": 2014,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 3.25
+    },
+    {
+      "tarikh_mesyuarat": "2014-11-06",
+      "tahun": 2014,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 3.25
+    },
+    {
+      "tarikh_mesyuarat": "2015-01-28",
+      "tahun": 2015,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 3.25
+    },
+    {
+      "tarikh_mesyuarat": "2015-03-05",
+      "tahun": 2015,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 3.25
+    },
+    {
+      "tarikh_mesyuarat": "2015-05-07",
+      "tahun": 2015,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 3.25
+    },
+    {
+      "tarikh_mesyuarat": "2015-07-09",
+      "tahun": 2015,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 3.25
+    },
+    {
+      "tarikh_mesyuarat": "2015-09-11",
+      "tahun": 2015,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 3.25
+    },
+    {
+      "tarikh_mesyuarat": "2015-11-05",
+      "tahun": 2015,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 3.25
+    },
+    {
+      "tarikh_mesyuarat": "2016-01-21",
+      "tahun": 2016,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 3.25
+    },
+    {
+      "tarikh_mesyuarat": "2016-03-09",
+      "tahun": 2016,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 3.25
+    },
+    {
+      "tarikh_mesyuarat": "2016-05-19",
+      "tahun": 2016,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 3.25
+    },
+    {
+      "tarikh_mesyuarat": "2016-07-13",
+      "tahun": 2016,
+      "perubahan_opr_mata_peratusan": -0.25,
+      "kadar_opr_baharu_peratus": 3
+    },
+    {
+      "tarikh_mesyuarat": "2016-09-07",
+      "tahun": 2016,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 3
+    },
+    {
+      "tarikh_mesyuarat": "2016-11-23",
+      "tahun": 2016,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 3
+    },
+    {
+      "tarikh_mesyuarat": "2017-01-19",
+      "tahun": 2017,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 3
+    },
+    {
+      "tarikh_mesyuarat": "2017-03-02",
+      "tahun": 2017,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 3
+    },
+    {
+      "tarikh_mesyuarat": "2017-05-12",
+      "tahun": 2017,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 3
+    },
+    {
+      "tarikh_mesyuarat": "2017-07-13",
+      "tahun": 2017,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 3
+    },
+    {
+      "tarikh_mesyuarat": "2017-09-07",
+      "tahun": 2017,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 3
+    },
+    {
+      "tarikh_mesyuarat": "2017-11-09",
+      "tahun": 2017,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 3
+    },
+    {
+      "tarikh_mesyuarat": "2018-01-25",
+      "tahun": 2018,
+      "perubahan_opr_mata_peratusan": 0.25,
+      "kadar_opr_baharu_peratus": 3.25
+    },
+    {
+      "tarikh_mesyuarat": "2018-03-07",
+      "tahun": 2018,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 3.25
+    },
+    {
+      "tarikh_mesyuarat": "2018-05-10",
+      "tahun": 2018,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 3.25
+    },
+    {
+      "tarikh_mesyuarat": "2018-07-11",
+      "tahun": 2018,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 3.25
+    },
+    {
+      "tarikh_mesyuarat": "2018-09-05",
+      "tahun": 2018,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 3.25
+    },
+    {
+      "tarikh_mesyuarat": "2018-11-08",
+      "tahun": 2018,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 3.25
+    },
+    {
+      "tarikh_mesyuarat": "2019-01-24",
+      "tahun": 2019,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 3.25
+    },
+    {
+      "tarikh_mesyuarat": "2019-03-05",
+      "tahun": 2019,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 3.25
+    },
+    {
+      "tarikh_mesyuarat": "2019-05-07",
+      "tahun": 2019,
+      "perubahan_opr_mata_peratusan": -0.25,
+      "kadar_opr_baharu_peratus": 3
+    },
+    {
+      "tarikh_mesyuarat": "2019-07-09",
+      "tahun": 2019,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 3
+    },
+    {
+      "tarikh_mesyuarat": "2019-09-12",
+      "tahun": 2019,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 3
+    },
+    {
+      "tarikh_mesyuarat": "2019-11-05",
+      "tahun": 2019,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 3
+    },
+    {
+      "tarikh_mesyuarat": "2020-01-22",
+      "tahun": 2020,
+      "perubahan_opr_mata_peratusan": -0.25,
+      "kadar_opr_baharu_peratus": 2.75
+    },
+    {
+      "tarikh_mesyuarat": "2020-03-03",
+      "tahun": 2020,
+      "perubahan_opr_mata_peratusan": -0.25,
+      "kadar_opr_baharu_peratus": 2.5
+    },
+    {
+      "tarikh_mesyuarat": "2020-05-05",
+      "tahun": 2020,
+      "perubahan_opr_mata_peratusan": -0.5,
+      "kadar_opr_baharu_peratus": 2
+    },
+    {
+      "tarikh_mesyuarat": "2020-07-07",
+      "tahun": 2020,
+      "perubahan_opr_mata_peratusan": -0.25,
+      "kadar_opr_baharu_peratus": 1.75
+    },
+    {
+      "tarikh_mesyuarat": "2020-09-10",
+      "tahun": 2020,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 1.75
+    },
+    {
+      "tarikh_mesyuarat": "2020-11-03",
+      "tahun": 2020,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 1.75
+    },
+    {
+      "tarikh_mesyuarat": "2021-01-20",
+      "tahun": 2021,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 1.75
+    },
+    {
+      "tarikh_mesyuarat": "2021-03-04",
+      "tahun": 2021,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 1.75
+    },
+    {
+      "tarikh_mesyuarat": "2021-05-06",
+      "tahun": 2021,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 1.75
+    },
+    {
+      "tarikh_mesyuarat": "2021-07-08",
+      "tahun": 2021,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 1.75
+    },
+    {
+      "tarikh_mesyuarat": "2021-09-09",
+      "tahun": 2021,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 1.75
+    },
+    {
+      "tarikh_mesyuarat": "2021-11-03",
+      "tahun": 2021,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 1.75
+    },
+    {
+      "tarikh_mesyuarat": "2022-01-20",
+      "tahun": 2022,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 1.75
+    },
+    {
+      "tarikh_mesyuarat": "2022-03-03",
+      "tahun": 2022,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 1.75
+    },
+    {
+      "tarikh_mesyuarat": "2022-05-11",
+      "tahun": 2022,
+      "perubahan_opr_mata_peratusan": 0.25,
+      "kadar_opr_baharu_peratus": 2
+    },
+    {
+      "tarikh_mesyuarat": "2022-07-06",
+      "tahun": 2022,
+      "perubahan_opr_mata_peratusan": 0.25,
+      "kadar_opr_baharu_peratus": 2.25
+    },
+    {
+      "tarikh_mesyuarat": "2022-09-08",
+      "tahun": 2022,
+      "perubahan_opr_mata_peratusan": 0.25,
+      "kadar_opr_baharu_peratus": 2.5
+    },
+    {
+      "tarikh_mesyuarat": "2022-11-03",
+      "tahun": 2022,
+      "perubahan_opr_mata_peratusan": 0.25,
+      "kadar_opr_baharu_peratus": 2.75
+    },
+    {
+      "tarikh_mesyuarat": "2023-01-19",
+      "tahun": 2023,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 2.75
+    },
+    {
+      "tarikh_mesyuarat": "2023-03-09",
+      "tahun": 2023,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 2.75
+    },
+    {
+      "tarikh_mesyuarat": "2023-05-03",
+      "tahun": 2023,
+      "perubahan_opr_mata_peratusan": 0.25,
+      "kadar_opr_baharu_peratus": 3
+    },
+    {
+      "tarikh_mesyuarat": "2023-07-06",
+      "tahun": 2023,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 3
+    },
+    {
+      "tarikh_mesyuarat": "2023-09-07",
+      "tahun": 2023,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 3
+    },
+    {
+      "tarikh_mesyuarat": "2023-11-02",
+      "tahun": 2023,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 3
+    },
+    {
+      "tarikh_mesyuarat": "2024-01-24",
+      "tahun": 2024,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 3
+    },
+    {
+      "tarikh_mesyuarat": "2024-03-07",
+      "tahun": 2024,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 3
+    },
+    {
+      "tarikh_mesyuarat": "2024-05-09",
+      "tahun": 2024,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 3
+    },
+    {
+      "tarikh_mesyuarat": "2024-07-11",
+      "tahun": 2024,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 3
+    },
+    {
+      "tarikh_mesyuarat": "2024-09-05",
+      "tahun": 2024,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 3
+    },
+    {
+      "tarikh_mesyuarat": "2024-11-06",
+      "tahun": 2024,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 3
+    },
+    {
+      "tarikh_mesyuarat": "2025-01-22",
+      "tahun": 2025,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 3
+    },
+    {
+      "tarikh_mesyuarat": "2025-03-06",
+      "tahun": 2025,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 3
+    },
+    {
+      "tarikh_mesyuarat": "2025-05-08",
+      "tahun": 2025,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 3
+    },
+    {
+      "tarikh_mesyuarat": "2025-07-09",
+      "tahun": 2025,
+      "perubahan_opr_mata_peratusan": -0.25,
+      "kadar_opr_baharu_peratus": 2.75
+    },
+    {
+      "tarikh_mesyuarat": "2025-09-04",
+      "tahun": 2025,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 2.75
+    },
+    {
+      "tarikh_mesyuarat": "2025-11-06",
+      "tahun": 2025,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 2.75
+    },
+    {
+      "tarikh_mesyuarat": "2026-01-22",
+      "tahun": 2026,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 2.75
+    },
+    {
+      "tarikh_mesyuarat": "2026-03-05",
+      "tahun": 2026,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 2.75
+    },
+    {
+      "tarikh_mesyuarat": "2026-05-07",
+      "tahun": 2026,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 2.75
+    },
+    {
+      "tarikh_mesyuarat": "2026-07-09",
+      "tahun": 2026,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 2.75
+    },
+    {
+      "tarikh_mesyuarat": "2026-09-03",
+      "tahun": 2026,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 2.75
+    },
+    {
+      "tarikh_mesyuarat": "2026-11-05",
+      "tahun": 2026,
+      "perubahan_opr_mata_peratusan": 0,
+      "kadar_opr_baharu_peratus": 2.75
+    }
+  ],
+  "meta": {
+    "title": "Kadar Dasar Semalaman (OPR) Bank Negara Malaysia (2004–2026) - Muat turun percuma",
+    "description": "Keputusan Kadar Dasar Semalaman (OPR) oleh Jawatankuasa Dasar Monetari Bank Negara Malaysia bagi setiap mesyuarat: tarikh, perubahan (mata peratusan) dan paras OPR baharu (%). Mengandungi 142 rekod. Muat turun dalam format Excel, CSV, PDF.",
+    "seo_title": "Kadar Dasar Semalaman (OPR) Bank Negara Malaysia (2004–2026) | ListBase",
+    "seo_description": "Muat turun Kadar Dasar Semalaman (OPR) Bank Negara Malaysia (2004–2026) — 142 rekod. Tersedia dalam format Excel, CSV, PDF.",
+    "key_takeaways": [
+      "Mengandungi 142 rekod / 4 medan",
+      "Muat turun percuma dalam format Excel, CSV dan PDF",
+      "Sumber data: https://apikijangportal.bnm.gov.my/openapi"
+    ]
+  }
+}

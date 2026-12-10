@@ -1,8 +1,8 @@
 {
   "lang": "ms",
-  "generated": "2026-12-10T02:18:17.856Z",
-  "total_datasets": 784,
-  "total_records": 569508,
+  "generated": "2026-12-10T02:18:27.196Z",
+  "total_datasets": 785,
+  "total_records": 569650,
   "categories": [
     {
       "id": "agriculture",
@@ -30,7 +30,7 @@
     },
     {
       "id": "finance",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "food",
@@ -4331,6 +4331,31 @@
         "xlsx": {
           "name": "ms-hasil-perbelanjaan-kerajaan-negeri_MS.xlsx",
           "size": 8102
+        }
+      }
+    },
+    {
+      "id": "ms-kadar-dasar-semalaman-opr",
+      "name": "Kadar Dasar Semalaman (OPR) Bank Negara Malaysia (2004–2026)",
+      "category": "finance",
+      "record_count": 142,
+      "columns": [
+        "tarikh_mesyuarat",
+        "tahun",
+        "perubahan_opr_mata_peratusan",
+        "kadar_opr_baharu_peratus"
+      ],
+      "source": "https://apikijangportal.bnm.gov.my/openapi",
+      "updated": "2026-12",
+      "size": 23613,
+      "files": {
+        "csv": {
+          "name": "ms-kadar-dasar-semalaman-opr_MS.csv",
+          "size": 4363
+        },
+        "xlsx": {
+          "name": "ms-kadar-dasar-semalaman-opr_MS.xlsx",
+          "size": 9996
         }
       }
     },
