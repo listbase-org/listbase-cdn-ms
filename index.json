@@ -1,8 +1,8 @@
 {
   "lang": "ms",
-  "generated": "2026-12-11T02:21:09.756Z",
-  "total_datasets": 786,
-  "total_records": 570280,
+  "generated": "2026-12-11T02:21:37.486Z",
+  "total_datasets": 787,
+  "total_records": 570294,
   "categories": [
     {
       "id": "agriculture",
@@ -86,7 +86,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 20
+      "dataset_count": 21
     },
     {
       "id": "tourism",
@@ -21428,6 +21428,31 @@
         "xlsx": {
           "name": "ms-sarawak-cuti-negeri_MS.xlsx",
           "size": 43852
+        }
+      }
+    },
+    {
+      "id": "ms-sejarah-zon-waktu-malaysia",
+      "name": "Sejarah Zon Waktu di Malaysia",
+      "category": "time",
+      "record_count": 14,
+      "columns": [
+        "kawasan",
+        "tempoh",
+        "ofset_utc",
+        "keterangan"
+      ],
+      "source": "https://ms.wikipedia.org/wiki/Waktu_di_Malaysia",
+      "updated": "2026-12",
+      "size": 4470,
+      "files": {
+        "csv": {
+          "name": "ms-sejarah-zon-waktu-malaysia_MS.csv",
+          "size": 1683
+        },
+        "xlsx": {
+          "name": "ms-sejarah-zon-waktu-malaysia_MS.xlsx",
+          "size": 7521
         }
       }
     },

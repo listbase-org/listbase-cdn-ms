@@ -1,0 +1,130 @@
+{
+  "id": "ms-sejarah-zon-waktu-malaysia",
+  "name": "Sejarah Zon Waktu di Malaysia",
+  "title": "Sejarah Zon Waktu di Malaysia",
+  "description": "Perubahan ofset waktu rasmi di Semenanjung Malaysia dan Borneo (Sabah/Sarawak) sejak sebelum 1901 hingga penyeragaman UTC+08:00 pada 1982, beserta keterangan.",
+  "category": "time",
+  "source": "https://ms.wikipedia.org/wiki/Waktu_di_Malaysia",
+  "source_url": "https://ms.wikipedia.org/wiki/Waktu_di_Malaysia",
+  "updated": "2026-12",
+  "record_count": 14,
+  "columns": [
+    {
+      "key": "kawasan",
+      "label": "Kawasan",
+      "type": "string"
+    },
+    {
+      "key": "tempoh",
+      "label": "Tempoh",
+      "type": "string"
+    },
+    {
+      "key": "ofset_utc",
+      "label": "Ofset Utc",
+      "type": "string"
+    },
+    {
+      "key": "keterangan",
+      "label": "Keterangan",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "kawasan": "Semenanjung Malaysia",
+      "tempoh": "Sebelum 1 Januari 1901",
+      "ofset_utc": "UTC+06:46:46",
+      "keterangan": "Waktu suria min tempatan yang diwakili oleh waktu Kuala Lumpur"
+    },
+    {
+      "kawasan": "Semenanjung Malaysia",
+      "tempoh": "1 Januari 1901 – 31 Mei 1905",
+      "ofset_utc": "UTC+06:55:25",
+      "keterangan": "Waktu min Singapura"
+    },
+    {
+      "kawasan": "Semenanjung Malaysia",
+      "tempoh": "1 Jun 1905 – 31 Disember 1932",
+      "ofset_utc": "UTC+07:00",
+      "keterangan": "Waktu min meridian 105° timur"
+    },
+    {
+      "kawasan": "Semenanjung Malaysia",
+      "tempoh": "1 Januari 1933 – 31 Ogos 1941",
+      "ofset_utc": "UTC+07:20",
+      "keterangan": "Pelarasan 20 minit di bawah perundangan penjimatan waktu siang"
+    },
+    {
+      "kawasan": "Semenanjung Malaysia",
+      "tempoh": "1 September 1941 – pendudukan Jepun",
+      "ofset_utc": "UTC+07:30",
+      "keterangan": "Pelarasan tambahan selama 10 minit"
+    },
+    {
+      "kawasan": "Semenanjung Malaysia",
+      "tempoh": "Semasa pendudukan Jepun",
+      "ofset_utc": "UTC+09:00",
+      "keterangan": "Waktu Piawai Jepun; tarikh perubahan setempat tidak seragam"
+    },
+    {
+      "kawasan": "Semenanjung Malaysia",
+      "tempoh": "12 September 1945 – 31 Disember 1981",
+      "ofset_utc": "UTC+07:30",
+      "keterangan": "Waktu sebelum pendudukan Jepun digunakan semula"
+    },
+    {
+      "kawasan": "Semenanjung Malaysia",
+      "tempoh": "1 Januari 1982 – kini",
+      "ofset_utc": "UTC+08:00",
+      "keterangan": "Waktu Standard Malaysia"
+    },
+    {
+      "kawasan": "Sarawak, Labuan dan Sabah",
+      "tempoh": "Sebelum 1 Mac 1926",
+      "ofset_utc": "UTC+07:21:20",
+      "keterangan": "Waktu suria min tempatan Kuching"
+    },
+    {
+      "kawasan": "Sarawak, Labuan dan Sabah",
+      "tempoh": "Mulai 1 Mac 1926",
+      "ofset_utc": "UTC+07:30",
+      "keterangan": "Waktu Piawai Sarawak"
+    },
+    {
+      "kawasan": "Sarawak, Labuan dan Sabah",
+      "tempoh": "September – Disember, 1930–1939",
+      "ofset_utc": "UTC+07:50",
+      "keterangan": "Pelarasan bermusim selama 20 minit; digunakan dalam tempoh tertentu setiap tahun"
+    },
+    {
+      "kawasan": "Sarawak, Labuan dan Sabah",
+      "tempoh": "Semasa pendudukan Jepun",
+      "ofset_utc": "UTC+09:00",
+      "keterangan": "Waktu Piawai Jepun; tarikh perubahan yang tepat tidak dapat dipastikan sepenuhnya"
+    },
+    {
+      "kawasan": "Sarawak, Labuan dan Sabah",
+      "tempoh": "Mulai 1 Mei 1950",
+      "ofset_utc": "UTC+08:00",
+      "keterangan": "Waktu piawai yang digunakan sebelum dan selepas pembentukan Malaysia"
+    },
+    {
+      "kawasan": "Sarawak, Labuan dan Sabah",
+      "tempoh": "1 Januari 1982 – kini",
+      "ofset_utc": "UTC+08:00",
+      "keterangan": "Waktu Standard Malaysia di bawah Akta 261"
+    }
+  ],
+  "meta": {
+    "title": "Sejarah Zon Waktu di Malaysia - Muat turun percuma",
+    "description": "Perubahan ofset waktu rasmi di Semenanjung Malaysia dan Borneo (Sabah/Sarawak) sejak sebelum 1901 hingga penyeragaman UTC+08:00 pada 1982, beserta keterangan. Mengandungi 14 rekod. Muat turun dalam format Excel, CSV, PDF.",
+    "seo_title": "Sejarah Zon Waktu di Malaysia | ListBase",
+    "seo_description": "Muat turun Sejarah Zon Waktu di Malaysia — 14 rekod. Tersedia dalam format Excel, CSV, PDF.",
+    "key_takeaways": [
+      "Mengandungi 14 rekod / 4 medan",
+      "Muat turun percuma dalam format Excel, CSV dan PDF",
+      "Sumber data: https://ms.wikipedia.org/wiki/Waktu_di_Malaysia"
+    ]
+  }
+}
