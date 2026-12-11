@@ -1,8 +1,8 @@
 {
   "lang": "ms",
-  "generated": "2026-12-10T02:18:27.196Z",
-  "total_datasets": 785,
-  "total_records": 569650,
+  "generated": "2026-12-11T02:21:09.756Z",
+  "total_datasets": 786,
+  "total_records": 570280,
   "categories": [
     {
       "id": "agriculture",
@@ -90,7 +90,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "transport",
@@ -21766,6 +21766,34 @@
         "xlsx": {
           "name": "ms-peranginan-bukit_MS.xlsx",
           "size": 7765
+        }
+      }
+    },
+    {
+      "id": "ms-program-pengalaman-homestay-negeri",
+      "name": "Program Pengalaman Homestay Malaysia mengikut Negeri (2023–2026)",
+      "category": "tourism",
+      "record_count": 630,
+      "columns": [
+        "tahun",
+        "bulan",
+        "bulan_no",
+        "negeri",
+        "pelancong_domestik",
+        "pelancong_asing",
+        "jumlah_pendapatan_rm"
+      ],
+      "source": "https://data.gov.my/data-catalogue/pengalaman_homestay",
+      "updated": "2026-12",
+      "size": 132771,
+      "files": {
+        "csv": {
+          "name": "ms-program-pengalaman-homestay-negeri_MS.csv",
+          "size": 32415
+        },
+        "xlsx": {
+          "name": "ms-program-pengalaman-homestay-negeri_MS.xlsx",
+          "size": 27794
         }
       }
     },

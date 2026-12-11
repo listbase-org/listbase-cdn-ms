@@ -1,0 +1,5731 @@
+{
+  "id": "ms-program-pengalaman-homestay-negeri",
+  "name": "Program Pengalaman Homestay Malaysia mengikut Negeri (2023–2026)",
+  "title": "Program Pengalaman Homestay Malaysia mengikut Negeri (2023–2026)",
+  "description": "Bilangan bulanan pelancong domestik dan asing yang menyertai Program Pengalaman Homestay Malaysia (PPHM) serta jumlah pendapatan (RM) mengikut negeri, data MOTAC melalui data.gov.my.",
+  "category": "tourism",
+  "source": "https://data.gov.my/data-catalogue/pengalaman_homestay",
+  "source_url": "https://data.gov.my/data-catalogue/pengalaman_homestay",
+  "updated": "2026-12",
+  "record_count": 630,
+  "columns": [
+    {
+      "key": "tahun",
+      "label": "Tahun",
+      "type": "number"
+    },
+    {
+      "key": "bulan",
+      "label": "Bulan",
+      "type": "string"
+    },
+    {
+      "key": "bulan_no",
+      "label": "Bulan No",
+      "type": "number"
+    },
+    {
+      "key": "negeri",
+      "label": "Negeri",
+      "type": "string"
+    },
+    {
+      "key": "pelancong_domestik",
+      "label": "Pelancong Domestik",
+      "type": "number"
+    },
+    {
+      "key": "pelancong_asing",
+      "label": "Pelancong Asing",
+      "type": "number"
+    },
+    {
+      "key": "jumlah_pendapatan_rm",
+      "label": "Jumlah Pendapatan Rm",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "tahun": 2023,
+      "bulan": "Januari",
+      "bulan_no": 1,
+      "negeri": "Perlis",
+      "pelancong_domestik": 120,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 5015
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Januari",
+      "bulan_no": 1,
+      "negeri": "Kedah",
+      "pelancong_domestik": 705,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 53477
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Januari",
+      "bulan_no": 1,
+      "negeri": "Pulau Pinang",
+      "pelancong_domestik": 7419,
+      "pelancong_asing": 35,
+      "jumlah_pendapatan_rm": 74550
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Januari",
+      "bulan_no": 1,
+      "negeri": "Perak",
+      "pelancong_domestik": 979,
+      "pelancong_asing": 10,
+      "jumlah_pendapatan_rm": 48252
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Januari",
+      "bulan_no": 1,
+      "negeri": "Selangor",
+      "pelancong_domestik": 2316,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 140300
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Januari",
+      "bulan_no": 1,
+      "negeri": "Melaka",
+      "pelancong_domestik": 670,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 129660
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Januari",
+      "bulan_no": 1,
+      "negeri": "N. Sembilan",
+      "pelancong_domestik": 465,
+      "pelancong_asing": 16,
+      "jumlah_pendapatan_rm": 119930
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Januari",
+      "bulan_no": 1,
+      "negeri": "Johor",
+      "pelancong_domestik": 29897,
+      "pelancong_asing": 45,
+      "jumlah_pendapatan_rm": 267800
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Januari",
+      "bulan_no": 1,
+      "negeri": "Kelantan",
+      "pelancong_domestik": 128,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 6540
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Januari",
+      "bulan_no": 1,
+      "negeri": "Terengganu",
+      "pelancong_domestik": 387,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 105030
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Januari",
+      "bulan_no": 1,
+      "negeri": "Pahang",
+      "pelancong_domestik": 3807,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 408212
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Januari",
+      "bulan_no": 1,
+      "negeri": "Sarawak",
+      "pelancong_domestik": 1111,
+      "pelancong_asing": 177,
+      "jumlah_pendapatan_rm": 160280.23
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Januari",
+      "bulan_no": 1,
+      "negeri": "Sabah",
+      "pelancong_domestik": 9912,
+      "pelancong_asing": 3467,
+      "jumlah_pendapatan_rm": 776361.92
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Januari",
+      "bulan_no": 1,
+      "negeri": "W.P Labuan",
+      "pelancong_domestik": 243,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 32235
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Februari",
+      "bulan_no": 2,
+      "negeri": "Perlis",
+      "pelancong_domestik": 0,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 0
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Februari",
+      "bulan_no": 2,
+      "negeri": "Kedah",
+      "pelancong_domestik": 714,
+      "pelancong_asing": 24,
+      "jumlah_pendapatan_rm": 60460.43
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Februari",
+      "bulan_no": 2,
+      "negeri": "Pulau Pinang",
+      "pelancong_domestik": 3504,
+      "pelancong_asing": 113,
+      "jumlah_pendapatan_rm": 346715
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Februari",
+      "bulan_no": 2,
+      "negeri": "Perak",
+      "pelancong_domestik": 191,
+      "pelancong_asing": 15,
+      "jumlah_pendapatan_rm": 34327
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Februari",
+      "bulan_no": 2,
+      "negeri": "Selangor",
+      "pelancong_domestik": 3553,
+      "pelancong_asing": 97,
+      "jumlah_pendapatan_rm": 189240
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Februari",
+      "bulan_no": 2,
+      "negeri": "Melaka",
+      "pelancong_domestik": 647,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 123190
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Februari",
+      "bulan_no": 2,
+      "negeri": "N. Sembilan",
+      "pelancong_domestik": 275,
+      "pelancong_asing": 13,
+      "jumlah_pendapatan_rm": 70170
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Februari",
+      "bulan_no": 2,
+      "negeri": "Johor",
+      "pelancong_domestik": 28250,
+      "pelancong_asing": 32,
+      "jumlah_pendapatan_rm": 297344
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Februari",
+      "bulan_no": 2,
+      "negeri": "Kelantan",
+      "pelancong_domestik": 214,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 20210
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Februari",
+      "bulan_no": 2,
+      "negeri": "Terengganu",
+      "pelancong_domestik": 272,
+      "pelancong_asing": 35,
+      "jumlah_pendapatan_rm": 101210
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Februari",
+      "bulan_no": 2,
+      "negeri": "Pahang",
+      "pelancong_domestik": 8079,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 1218081
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Februari",
+      "bulan_no": 2,
+      "negeri": "Sarawak",
+      "pelancong_domestik": 1020,
+      "pelancong_asing": 61,
+      "jumlah_pendapatan_rm": 168048.23
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Februari",
+      "bulan_no": 2,
+      "negeri": "Sabah",
+      "pelancong_domestik": 10636,
+      "pelancong_asing": 3844,
+      "jumlah_pendapatan_rm": 785180.12
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Februari",
+      "bulan_no": 2,
+      "negeri": "W.P Labuan",
+      "pelancong_domestik": 146,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 18785
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Mac",
+      "bulan_no": 3,
+      "negeri": "Perlis",
+      "pelancong_domestik": 120,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 4420
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Mac",
+      "bulan_no": 3,
+      "negeri": "Kedah",
+      "pelancong_domestik": 1951,
+      "pelancong_asing": 24,
+      "jumlah_pendapatan_rm": 85181
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Mac",
+      "bulan_no": 3,
+      "negeri": "Pulau Pinang",
+      "pelancong_domestik": 3478,
+      "pelancong_asing": 85,
+      "jumlah_pendapatan_rm": 142081
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Mac",
+      "bulan_no": 3,
+      "negeri": "Perak",
+      "pelancong_domestik": 112,
+      "pelancong_asing": 2,
+      "jumlah_pendapatan_rm": 35170
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Mac",
+      "bulan_no": 3,
+      "negeri": "Selangor",
+      "pelancong_domestik": 1545,
+      "pelancong_asing": 78,
+      "jumlah_pendapatan_rm": 117653
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Mac",
+      "bulan_no": 3,
+      "negeri": "Melaka",
+      "pelancong_domestik": 584,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 112110
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Mac",
+      "bulan_no": 3,
+      "negeri": "N. Sembilan",
+      "pelancong_domestik": 302,
+      "pelancong_asing": 70,
+      "jumlah_pendapatan_rm": 69234.5
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Mac",
+      "bulan_no": 3,
+      "negeri": "Johor",
+      "pelancong_domestik": 23722,
+      "pelancong_asing": 148,
+      "jumlah_pendapatan_rm": 367871
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Mac",
+      "bulan_no": 3,
+      "negeri": "Kelantan",
+      "pelancong_domestik": 297,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 21260
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Mac",
+      "bulan_no": 3,
+      "negeri": "Terengganu",
+      "pelancong_domestik": 280,
+      "pelancong_asing": 95,
+      "jumlah_pendapatan_rm": 87250
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Mac",
+      "bulan_no": 3,
+      "negeri": "Pahang",
+      "pelancong_domestik": 1255,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 861990
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Mac",
+      "bulan_no": 3,
+      "negeri": "Sarawak",
+      "pelancong_domestik": 8046,
+      "pelancong_asing": 242,
+      "jumlah_pendapatan_rm": 426859
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Mac",
+      "bulan_no": 3,
+      "negeri": "Sabah",
+      "pelancong_domestik": 7912,
+      "pelancong_asing": 3324,
+      "jumlah_pendapatan_rm": 628898.49
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Mac",
+      "bulan_no": 3,
+      "negeri": "W.P Labuan",
+      "pelancong_domestik": 502,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 25480
+    },
+    {
+      "tahun": 2023,
+      "bulan": "April",
+      "bulan_no": 4,
+      "negeri": "Perlis",
+      "pelancong_domestik": 48,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 5840
+    },
+    {
+      "tahun": 2023,
+      "bulan": "April",
+      "bulan_no": 4,
+      "negeri": "Kedah",
+      "pelancong_domestik": 619,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 75268
+    },
+    {
+      "tahun": 2023,
+      "bulan": "April",
+      "bulan_no": 4,
+      "negeri": "Pulau Pinang",
+      "pelancong_domestik": 1110,
+      "pelancong_asing": 26,
+      "jumlah_pendapatan_rm": 112058
+    },
+    {
+      "tahun": 2023,
+      "bulan": "April",
+      "bulan_no": 4,
+      "negeri": "Perak",
+      "pelancong_domestik": 203,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 29440
+    },
+    {
+      "tahun": 2023,
+      "bulan": "April",
+      "bulan_no": 4,
+      "negeri": "Selangor",
+      "pelancong_domestik": 899,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 38382
+    },
+    {
+      "tahun": 2023,
+      "bulan": "April",
+      "bulan_no": 4,
+      "negeri": "Melaka",
+      "pelancong_domestik": 524,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 99230
+    },
+    {
+      "tahun": 2023,
+      "bulan": "April",
+      "bulan_no": 4,
+      "negeri": "N. Sembilan",
+      "pelancong_domestik": 106,
+      "pelancong_asing": 19,
+      "jumlah_pendapatan_rm": 57917
+    },
+    {
+      "tahun": 2023,
+      "bulan": "April",
+      "bulan_no": 4,
+      "negeri": "Johor",
+      "pelancong_domestik": 1381,
+      "pelancong_asing": 28,
+      "jumlah_pendapatan_rm": 207861
+    },
+    {
+      "tahun": 2023,
+      "bulan": "April",
+      "bulan_no": 4,
+      "negeri": "Kelantan",
+      "pelancong_domestik": 107,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 9500
+    },
+    {
+      "tahun": 2023,
+      "bulan": "April",
+      "bulan_no": 4,
+      "negeri": "Terengganu",
+      "pelancong_domestik": 217,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 35810
+    },
+    {
+      "tahun": 2023,
+      "bulan": "April",
+      "bulan_no": 4,
+      "negeri": "Pahang",
+      "pelancong_domestik": 14072,
+      "pelancong_asing": 4,
+      "jumlah_pendapatan_rm": 629275
+    },
+    {
+      "tahun": 2023,
+      "bulan": "April",
+      "bulan_no": 4,
+      "negeri": "Sarawak",
+      "pelancong_domestik": 4046,
+      "pelancong_asing": 150,
+      "jumlah_pendapatan_rm": 215736.95
+    },
+    {
+      "tahun": 2023,
+      "bulan": "April",
+      "bulan_no": 4,
+      "negeri": "Sabah",
+      "pelancong_domestik": 7014,
+      "pelancong_asing": 2961,
+      "jumlah_pendapatan_rm": 692961.67
+    },
+    {
+      "tahun": 2023,
+      "bulan": "April",
+      "bulan_no": 4,
+      "negeri": "W.P Labuan",
+      "pelancong_domestik": 117,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 21820
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Mei",
+      "bulan_no": 5,
+      "negeri": "Perlis",
+      "pelancong_domestik": 120,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 5015
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Mei",
+      "bulan_no": 5,
+      "negeri": "Kedah",
+      "pelancong_domestik": 705,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 53477
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Mei",
+      "bulan_no": 5,
+      "negeri": "Pulau Pinang",
+      "pelancong_domestik": 7419,
+      "pelancong_asing": 35,
+      "jumlah_pendapatan_rm": 74550
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Mei",
+      "bulan_no": 5,
+      "negeri": "Perak",
+      "pelancong_domestik": 979,
+      "pelancong_asing": 10,
+      "jumlah_pendapatan_rm": 48252
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Mei",
+      "bulan_no": 5,
+      "negeri": "Selangor",
+      "pelancong_domestik": 2316,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 140300
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Mei",
+      "bulan_no": 5,
+      "negeri": "Melaka",
+      "pelancong_domestik": 670,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 129660
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Mei",
+      "bulan_no": 5,
+      "negeri": "N. Sembilan",
+      "pelancong_domestik": 465,
+      "pelancong_asing": 16,
+      "jumlah_pendapatan_rm": 119930
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Mei",
+      "bulan_no": 5,
+      "negeri": "Johor",
+      "pelancong_domestik": 29897,
+      "pelancong_asing": 45,
+      "jumlah_pendapatan_rm": 267800
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Mei",
+      "bulan_no": 5,
+      "negeri": "Kelantan",
+      "pelancong_domestik": 128,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 6540
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Mei",
+      "bulan_no": 5,
+      "negeri": "Terengganu",
+      "pelancong_domestik": 387,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 105030
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Mei",
+      "bulan_no": 5,
+      "negeri": "Pahang",
+      "pelancong_domestik": 3807,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 408212
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Mei",
+      "bulan_no": 5,
+      "negeri": "Sarawak",
+      "pelancong_domestik": 1111,
+      "pelancong_asing": 177,
+      "jumlah_pendapatan_rm": 160280.23
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Mei",
+      "bulan_no": 5,
+      "negeri": "Sabah",
+      "pelancong_domestik": 9912,
+      "pelancong_asing": 3467,
+      "jumlah_pendapatan_rm": 776361.92
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Mei",
+      "bulan_no": 5,
+      "negeri": "W.P Labuan",
+      "pelancong_domestik": 243,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 32235
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Jun",
+      "bulan_no": 6,
+      "negeri": "Perlis",
+      "pelancong_domestik": 542,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 37000
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Jun",
+      "bulan_no": 6,
+      "negeri": "Kedah",
+      "pelancong_domestik": 2221,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 114292
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Jun",
+      "bulan_no": 6,
+      "negeri": "Pulau Pinang",
+      "pelancong_domestik": 5104,
+      "pelancong_asing": 649,
+      "jumlah_pendapatan_rm": 99346
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Jun",
+      "bulan_no": 6,
+      "negeri": "Perak",
+      "pelancong_domestik": 1024,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 78090
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Jun",
+      "bulan_no": 6,
+      "negeri": "Selangor",
+      "pelancong_domestik": 2677,
+      "pelancong_asing": 18,
+      "jumlah_pendapatan_rm": 174260
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Jun",
+      "bulan_no": 6,
+      "negeri": "Melaka",
+      "pelancong_domestik": 941,
+      "pelancong_asing": 65,
+      "jumlah_pendapatan_rm": 112917
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Jun",
+      "bulan_no": 6,
+      "negeri": "N. Sembilan",
+      "pelancong_domestik": 362,
+      "pelancong_asing": 12,
+      "jumlah_pendapatan_rm": 67880
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Jun",
+      "bulan_no": 6,
+      "negeri": "Johor",
+      "pelancong_domestik": 28222,
+      "pelancong_asing": 549,
+      "jumlah_pendapatan_rm": 459027
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Jun",
+      "bulan_no": 6,
+      "negeri": "Kelantan",
+      "pelancong_domestik": 250,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 19190
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Jun",
+      "bulan_no": 6,
+      "negeri": "Terengganu",
+      "pelancong_domestik": 153,
+      "pelancong_asing": 34,
+      "jumlah_pendapatan_rm": 57330
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Jun",
+      "bulan_no": 6,
+      "negeri": "Pahang",
+      "pelancong_domestik": 24943,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 1013600
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Jun",
+      "bulan_no": 6,
+      "negeri": "Sarawak",
+      "pelancong_domestik": 2089,
+      "pelancong_asing": 94,
+      "jumlah_pendapatan_rm": 166452
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Jun",
+      "bulan_no": 6,
+      "negeri": "Sabah",
+      "pelancong_domestik": 8118,
+      "pelancong_asing": 3923,
+      "jumlah_pendapatan_rm": 908574.33
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Jun",
+      "bulan_no": 6,
+      "negeri": "W.P Labuan",
+      "pelancong_domestik": 232,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 25210
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Julai",
+      "bulan_no": 7,
+      "negeri": "Perlis",
+      "pelancong_domestik": 27,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 1827
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Julai",
+      "bulan_no": 7,
+      "negeri": "Kedah",
+      "pelancong_domestik": 1273,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 90266
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Julai",
+      "bulan_no": 7,
+      "negeri": "Pulau Pinang",
+      "pelancong_domestik": 3592,
+      "pelancong_asing": 1305,
+      "jumlah_pendapatan_rm": 59470
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Julai",
+      "bulan_no": 7,
+      "negeri": "Perak",
+      "pelancong_domestik": 723,
+      "pelancong_asing": 2,
+      "jumlah_pendapatan_rm": 53277
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Julai",
+      "bulan_no": 7,
+      "negeri": "Selangor",
+      "pelancong_domestik": 1202,
+      "pelancong_asing": 267,
+      "jumlah_pendapatan_rm": 127920
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Julai",
+      "bulan_no": 7,
+      "negeri": "Melaka",
+      "pelancong_domestik": 1112,
+      "pelancong_asing": 20,
+      "jumlah_pendapatan_rm": 120142
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Julai",
+      "bulan_no": 7,
+      "negeri": "N. Sembilan",
+      "pelancong_domestik": 472,
+      "pelancong_asing": 226,
+      "jumlah_pendapatan_rm": 97070
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Julai",
+      "bulan_no": 7,
+      "negeri": "Johor",
+      "pelancong_domestik": 28325,
+      "pelancong_asing": 145,
+      "jumlah_pendapatan_rm": 351556
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Julai",
+      "bulan_no": 7,
+      "negeri": "Kelantan",
+      "pelancong_domestik": 254,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 17100
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Julai",
+      "bulan_no": 7,
+      "negeri": "Terengganu",
+      "pelancong_domestik": 302,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 80214
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Julai",
+      "bulan_no": 7,
+      "negeri": "Pahang",
+      "pelancong_domestik": 12921,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 824111
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Julai",
+      "bulan_no": 7,
+      "negeri": "Sarawak",
+      "pelancong_domestik": 2761,
+      "pelancong_asing": 547,
+      "jumlah_pendapatan_rm": 417013.09
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Julai",
+      "bulan_no": 7,
+      "negeri": "Sabah",
+      "pelancong_domestik": 7168,
+      "pelancong_asing": 7086,
+      "jumlah_pendapatan_rm": 964876.55
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Julai",
+      "bulan_no": 7,
+      "negeri": "W.P Labuan",
+      "pelancong_domestik": 170,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 22290
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Ogos",
+      "bulan_no": 8,
+      "negeri": "Perlis",
+      "pelancong_domestik": 104,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 5585
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Ogos",
+      "bulan_no": 8,
+      "negeri": "Kedah",
+      "pelancong_domestik": 2269,
+      "pelancong_asing": 20,
+      "jumlah_pendapatan_rm": 123056
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Ogos",
+      "bulan_no": 8,
+      "negeri": "Pulau Pinang",
+      "pelancong_domestik": 5293,
+      "pelancong_asing": 341,
+      "jumlah_pendapatan_rm": 184700
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Ogos",
+      "bulan_no": 8,
+      "negeri": "Perak",
+      "pelancong_domestik": 1131,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 59507
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Ogos",
+      "bulan_no": 8,
+      "negeri": "Selangor",
+      "pelancong_domestik": 2677,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 174260
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Ogos",
+      "bulan_no": 8,
+      "negeri": "Melaka",
+      "pelancong_domestik": 1005,
+      "pelancong_asing": 70,
+      "jumlah_pendapatan_rm": 124070
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Ogos",
+      "bulan_no": 8,
+      "negeri": "N. Sembilan",
+      "pelancong_domestik": 500,
+      "pelancong_asing": 22,
+      "jumlah_pendapatan_rm": 82078
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Ogos",
+      "bulan_no": 8,
+      "negeri": "Johor",
+      "pelancong_domestik": 30571,
+      "pelancong_asing": 20,
+      "jumlah_pendapatan_rm": 341505
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Ogos",
+      "bulan_no": 8,
+      "negeri": "Kelantan",
+      "pelancong_domestik": 324,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 23850
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Ogos",
+      "bulan_no": 8,
+      "negeri": "Terengganu",
+      "pelancong_domestik": 581,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 229670
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Ogos",
+      "bulan_no": 8,
+      "negeri": "Pahang",
+      "pelancong_domestik": 27554,
+      "pelancong_asing": 86,
+      "jumlah_pendapatan_rm": 1107800
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Ogos",
+      "bulan_no": 8,
+      "negeri": "Sarawak",
+      "pelancong_domestik": 3054,
+      "pelancong_asing": 810,
+      "jumlah_pendapatan_rm": 261469.5
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Ogos",
+      "bulan_no": 8,
+      "negeri": "Sabah",
+      "pelancong_domestik": 9378,
+      "pelancong_asing": 7819,
+      "jumlah_pendapatan_rm": 261469.5
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Ogos",
+      "bulan_no": 8,
+      "negeri": "W.P Labuan",
+      "pelancong_domestik": 329,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 37860
+    },
+    {
+      "tahun": 2023,
+      "bulan": "September",
+      "bulan_no": 9,
+      "negeri": "Perlis",
+      "pelancong_domestik": 226,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 7490
+    },
+    {
+      "tahun": 2023,
+      "bulan": "September",
+      "bulan_no": 9,
+      "negeri": "Kedah",
+      "pelancong_domestik": 2271,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 110169
+    },
+    {
+      "tahun": 2023,
+      "bulan": "September",
+      "bulan_no": 9,
+      "negeri": "Pulau Pinang",
+      "pelancong_domestik": 4275,
+      "pelancong_asing": 797,
+      "jumlah_pendapatan_rm": 75058
+    },
+    {
+      "tahun": 2023,
+      "bulan": "September",
+      "bulan_no": 9,
+      "negeri": "Perak",
+      "pelancong_domestik": 1354,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 67180
+    },
+    {
+      "tahun": 2023,
+      "bulan": "September",
+      "bulan_no": 9,
+      "negeri": "Selangor",
+      "pelancong_domestik": 2279,
+      "pelancong_asing": 30,
+      "jumlah_pendapatan_rm": 159115
+    },
+    {
+      "tahun": 2023,
+      "bulan": "September",
+      "bulan_no": 9,
+      "negeri": "Melaka",
+      "pelancong_domestik": 519,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 52520
+    },
+    {
+      "tahun": 2023,
+      "bulan": "September",
+      "bulan_no": 9,
+      "negeri": "N. Sembilan",
+      "pelancong_domestik": 917,
+      "pelancong_asing": 375,
+      "jumlah_pendapatan_rm": 170059
+    },
+    {
+      "tahun": 2023,
+      "bulan": "September",
+      "bulan_no": 9,
+      "negeri": "Johor",
+      "pelancong_domestik": 32543,
+      "pelancong_asing": 76,
+      "jumlah_pendapatan_rm": 473804
+    },
+    {
+      "tahun": 2023,
+      "bulan": "September",
+      "bulan_no": 9,
+      "negeri": "Kelantan",
+      "pelancong_domestik": 682,
+      "pelancong_asing": 2,
+      "jumlah_pendapatan_rm": 35110
+    },
+    {
+      "tahun": 2023,
+      "bulan": "September",
+      "bulan_no": 9,
+      "negeri": "Terengganu",
+      "pelancong_domestik": 475,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 188080
+    },
+    {
+      "tahun": 2023,
+      "bulan": "September",
+      "bulan_no": 9,
+      "negeri": "Pahang",
+      "pelancong_domestik": 12857,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 1164545.2
+    },
+    {
+      "tahun": 2023,
+      "bulan": "September",
+      "bulan_no": 9,
+      "negeri": "Sarawak",
+      "pelancong_domestik": 2361,
+      "pelancong_asing": 124,
+      "jumlah_pendapatan_rm": 363370.85
+    },
+    {
+      "tahun": 2023,
+      "bulan": "September",
+      "bulan_no": 9,
+      "negeri": "Sabah",
+      "pelancong_domestik": 11361,
+      "pelancong_asing": 4335,
+      "jumlah_pendapatan_rm": 846761.83
+    },
+    {
+      "tahun": 2023,
+      "bulan": "September",
+      "bulan_no": 9,
+      "negeri": "W.P Labuan",
+      "pelancong_domestik": 248,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 32940
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Oktober",
+      "bulan_no": 10,
+      "negeri": "Perlis",
+      "pelancong_domestik": 39,
+      "pelancong_asing": 2,
+      "jumlah_pendapatan_rm": 2375
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Oktober",
+      "bulan_no": 10,
+      "negeri": "Kedah",
+      "pelancong_domestik": 1850,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 94366
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Oktober",
+      "bulan_no": 10,
+      "negeri": "Pulau Pinang",
+      "pelancong_domestik": 3809,
+      "pelancong_asing": 594,
+      "jumlah_pendapatan_rm": 103660
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Oktober",
+      "bulan_no": 10,
+      "negeri": "Perak",
+      "pelancong_domestik": 393,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 49846
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Oktober",
+      "bulan_no": 10,
+      "negeri": "Selangor",
+      "pelancong_domestik": 2697,
+      "pelancong_asing": 269,
+      "jumlah_pendapatan_rm": 198357
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Oktober",
+      "bulan_no": 10,
+      "negeri": "Melaka",
+      "pelancong_domestik": 519,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 95369
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Oktober",
+      "bulan_no": 10,
+      "negeri": "N. Sembilan",
+      "pelancong_domestik": 888,
+      "pelancong_asing": 120,
+      "jumlah_pendapatan_rm": 211019
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Oktober",
+      "bulan_no": 10,
+      "negeri": "Johor",
+      "pelancong_domestik": 70628,
+      "pelancong_asing": 181,
+      "jumlah_pendapatan_rm": 550360
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Oktober",
+      "bulan_no": 10,
+      "negeri": "Kelantan",
+      "pelancong_domestik": 1097,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 18830
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Oktober",
+      "bulan_no": 10,
+      "negeri": "Terengganu",
+      "pelancong_domestik": 475,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 188080
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Oktober",
+      "bulan_no": 10,
+      "negeri": "Pahang",
+      "pelancong_domestik": 12089,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 1101215
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Oktober",
+      "bulan_no": 10,
+      "negeri": "Sarawak",
+      "pelancong_domestik": 2926,
+      "pelancong_asing": 57,
+      "jumlah_pendapatan_rm": 348080
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Oktober",
+      "bulan_no": 10,
+      "negeri": "Sabah",
+      "pelancong_domestik": 9430,
+      "pelancong_asing": 3993,
+      "jumlah_pendapatan_rm": 966003
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Oktober",
+      "bulan_no": 10,
+      "negeri": "W.P Labuan",
+      "pelancong_domestik": 251,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 34220
+    },
+    {
+      "tahun": 2023,
+      "bulan": "November",
+      "bulan_no": 11,
+      "negeri": "Perlis",
+      "pelancong_domestik": 694,
+      "pelancong_asing": 3,
+      "jumlah_pendapatan_rm": 42110
+    },
+    {
+      "tahun": 2023,
+      "bulan": "November",
+      "bulan_no": 11,
+      "negeri": "Kedah",
+      "pelancong_domestik": 2095,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 150295
+    },
+    {
+      "tahun": 2023,
+      "bulan": "November",
+      "bulan_no": 11,
+      "negeri": "Pulau Pinang",
+      "pelancong_domestik": 1451,
+      "pelancong_asing": 289,
+      "jumlah_pendapatan_rm": 77666
+    },
+    {
+      "tahun": 2023,
+      "bulan": "November",
+      "bulan_no": 11,
+      "negeri": "Perak",
+      "pelancong_domestik": 725,
+      "pelancong_asing": 30,
+      "jumlah_pendapatan_rm": 62869
+    },
+    {
+      "tahun": 2023,
+      "bulan": "November",
+      "bulan_no": 11,
+      "negeri": "Selangor",
+      "pelancong_domestik": 6384,
+      "pelancong_asing": 180,
+      "jumlah_pendapatan_rm": 207682
+    },
+    {
+      "tahun": 2023,
+      "bulan": "November",
+      "bulan_no": 11,
+      "negeri": "Melaka",
+      "pelancong_domestik": 1316,
+      "pelancong_asing": 179,
+      "jumlah_pendapatan_rm": 24810
+    },
+    {
+      "tahun": 2023,
+      "bulan": "November",
+      "bulan_no": 11,
+      "negeri": "N. Sembilan",
+      "pelancong_domestik": 954,
+      "pelancong_asing": 155,
+      "jumlah_pendapatan_rm": 171435
+    },
+    {
+      "tahun": 2023,
+      "bulan": "November",
+      "bulan_no": 11,
+      "negeri": "Johor",
+      "pelancong_domestik": 36617,
+      "pelancong_asing": 77,
+      "jumlah_pendapatan_rm": 542701
+    },
+    {
+      "tahun": 2023,
+      "bulan": "November",
+      "bulan_no": 11,
+      "negeri": "Kelantan",
+      "pelancong_domestik": 177,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 34775
+    },
+    {
+      "tahun": 2023,
+      "bulan": "November",
+      "bulan_no": 11,
+      "negeri": "Terengganu",
+      "pelancong_domestik": 374,
+      "pelancong_asing": 124,
+      "jumlah_pendapatan_rm": 193595
+    },
+    {
+      "tahun": 2023,
+      "bulan": "November",
+      "bulan_no": 11,
+      "negeri": "Pahang",
+      "pelancong_domestik": 9941,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 1189469
+    },
+    {
+      "tahun": 2023,
+      "bulan": "November",
+      "bulan_no": 11,
+      "negeri": "Sarawak",
+      "pelancong_domestik": 2491,
+      "pelancong_asing": 174,
+      "jumlah_pendapatan_rm": 158195
+    },
+    {
+      "tahun": 2023,
+      "bulan": "November",
+      "bulan_no": 11,
+      "negeri": "Sabah",
+      "pelancong_domestik": 9900,
+      "pelancong_asing": 3422,
+      "jumlah_pendapatan_rm": 995040
+    },
+    {
+      "tahun": 2023,
+      "bulan": "November",
+      "bulan_no": 11,
+      "negeri": "W.P Labuan",
+      "pelancong_domestik": 137,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 16669
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Disember",
+      "bulan_no": 12,
+      "negeri": "Perlis",
+      "pelancong_domestik": 2832,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 83405
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Disember",
+      "bulan_no": 12,
+      "negeri": "Kedah",
+      "pelancong_domestik": 2990,
+      "pelancong_asing": 32,
+      "jumlah_pendapatan_rm": 127176
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Disember",
+      "bulan_no": 12,
+      "negeri": "Pulau Pinang",
+      "pelancong_domestik": 4883,
+      "pelancong_asing": 1009,
+      "jumlah_pendapatan_rm": 100665
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Disember",
+      "bulan_no": 12,
+      "negeri": "Perak",
+      "pelancong_domestik": 894,
+      "pelancong_asing": 44,
+      "jumlah_pendapatan_rm": 103623
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Disember",
+      "bulan_no": 12,
+      "negeri": "Selangor",
+      "pelancong_domestik": 2869,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 263716
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Disember",
+      "bulan_no": 12,
+      "negeri": "Melaka",
+      "pelancong_domestik": 2297,
+      "pelancong_asing": 124,
+      "jumlah_pendapatan_rm": 255953.04
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Disember",
+      "bulan_no": 12,
+      "negeri": "N. Sembilan",
+      "pelancong_domestik": 680,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 112340
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Disember",
+      "bulan_no": 12,
+      "negeri": "Johor",
+      "pelancong_domestik": 32283,
+      "pelancong_asing": 6129,
+      "jumlah_pendapatan_rm": 597769
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Disember",
+      "bulan_no": 12,
+      "negeri": "Kelantan",
+      "pelancong_domestik": 130,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 10040
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Disember",
+      "bulan_no": 12,
+      "negeri": "Terengganu",
+      "pelancong_domestik": 264,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 85255
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Disember",
+      "bulan_no": 12,
+      "negeri": "Pahang",
+      "pelancong_domestik": 10754,
+      "pelancong_asing": 4,
+      "jumlah_pendapatan_rm": 1111398
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Disember",
+      "bulan_no": 12,
+      "negeri": "Sarawak",
+      "pelancong_domestik": 6203,
+      "pelancong_asing": 158,
+      "jumlah_pendapatan_rm": 374371
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Disember",
+      "bulan_no": 12,
+      "negeri": "Sabah",
+      "pelancong_domestik": 19927,
+      "pelancong_asing": 4371,
+      "jumlah_pendapatan_rm": 1372781
+    },
+    {
+      "tahun": 2023,
+      "bulan": "Disember",
+      "bulan_no": 12,
+      "negeri": "W.P Labuan",
+      "pelancong_domestik": 278,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 30470
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Januari",
+      "bulan_no": 1,
+      "negeri": "Perlis",
+      "pelancong_domestik": 379,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 26900
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Januari",
+      "bulan_no": 1,
+      "negeri": "Kedah",
+      "pelancong_domestik": 2021,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 129719
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Januari",
+      "bulan_no": 1,
+      "negeri": "Pulau Pinang",
+      "pelancong_domestik": 1276,
+      "pelancong_asing": 354,
+      "jumlah_pendapatan_rm": 139084
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Januari",
+      "bulan_no": 1,
+      "negeri": "Perak",
+      "pelancong_domestik": 1688,
+      "pelancong_asing": 40,
+      "jumlah_pendapatan_rm": 111757
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Januari",
+      "bulan_no": 1,
+      "negeri": "Selangor",
+      "pelancong_domestik": 3001,
+      "pelancong_asing": 282,
+      "jumlah_pendapatan_rm": 265729
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Januari",
+      "bulan_no": 1,
+      "negeri": "Melaka",
+      "pelancong_domestik": 1380,
+      "pelancong_asing": 42,
+      "jumlah_pendapatan_rm": 137415.44
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Januari",
+      "bulan_no": 1,
+      "negeri": "N. Sembilan",
+      "pelancong_domestik": 678,
+      "pelancong_asing": 1,
+      "jumlah_pendapatan_rm": 81574
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Januari",
+      "bulan_no": 1,
+      "negeri": "Johor",
+      "pelancong_domestik": 20050,
+      "pelancong_asing": 16025,
+      "jumlah_pendapatan_rm": 829981
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Januari",
+      "bulan_no": 1,
+      "negeri": "Kelantan",
+      "pelancong_domestik": 138,
+      "pelancong_asing": 3,
+      "jumlah_pendapatan_rm": 16058
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Januari",
+      "bulan_no": 1,
+      "negeri": "Terengganu",
+      "pelancong_domestik": 158,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 45280
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Januari",
+      "bulan_no": 1,
+      "negeri": "Pahang",
+      "pelancong_domestik": 8764,
+      "pelancong_asing": 6,
+      "jumlah_pendapatan_rm": 743440
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Januari",
+      "bulan_no": 1,
+      "negeri": "Sarawak",
+      "pelancong_domestik": 2312,
+      "pelancong_asing": 202,
+      "jumlah_pendapatan_rm": 387902
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Januari",
+      "bulan_no": 1,
+      "negeri": "Sabah",
+      "pelancong_domestik": 10163,
+      "pelancong_asing": 6031,
+      "jumlah_pendapatan_rm": 1102106
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Januari",
+      "bulan_no": 1,
+      "negeri": "W.P Labuan",
+      "pelancong_domestik": 256,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 25800
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Februari",
+      "bulan_no": 2,
+      "negeri": "Perlis",
+      "pelancong_domestik": 263,
+      "pelancong_asing": 1,
+      "jumlah_pendapatan_rm": 21445
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Februari",
+      "bulan_no": 2,
+      "negeri": "Kedah",
+      "pelancong_domestik": 2752,
+      "pelancong_asing": 18,
+      "jumlah_pendapatan_rm": 130201
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Februari",
+      "bulan_no": 2,
+      "negeri": "Pulau Pinang",
+      "pelancong_domestik": 5814,
+      "pelancong_asing": 1201,
+      "jumlah_pendapatan_rm": 144556
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Februari",
+      "bulan_no": 2,
+      "negeri": "Perak",
+      "pelancong_domestik": 779,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 73970
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Februari",
+      "bulan_no": 2,
+      "negeri": "Selangor",
+      "pelancong_domestik": 3292,
+      "pelancong_asing": 159,
+      "jumlah_pendapatan_rm": 187408
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Februari",
+      "bulan_no": 2,
+      "negeri": "Melaka",
+      "pelancong_domestik": 1950,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 152654.6
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Februari",
+      "bulan_no": 2,
+      "negeri": "N. Sembilan",
+      "pelancong_domestik": 900,
+      "pelancong_asing": 27,
+      "jumlah_pendapatan_rm": 140470
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Februari",
+      "bulan_no": 2,
+      "negeri": "Johor",
+      "pelancong_domestik": 36718,
+      "pelancong_asing": 441,
+      "jumlah_pendapatan_rm": 759308
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Februari",
+      "bulan_no": 2,
+      "negeri": "Kelantan",
+      "pelancong_domestik": 815,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 42690
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Februari",
+      "bulan_no": 2,
+      "negeri": "Terengganu",
+      "pelancong_domestik": 508,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 120330
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Februari",
+      "bulan_no": 2,
+      "negeri": "Pahang",
+      "pelancong_domestik": 7924,
+      "pelancong_asing": 10,
+      "jumlah_pendapatan_rm": 1003186.8
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Februari",
+      "bulan_no": 2,
+      "negeri": "Sarawak",
+      "pelancong_domestik": 8445,
+      "pelancong_asing": 205,
+      "jumlah_pendapatan_rm": 505121.65
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Februari",
+      "bulan_no": 2,
+      "negeri": "Sabah",
+      "pelancong_domestik": 14470,
+      "pelancong_asing": 5720,
+      "jumlah_pendapatan_rm": 1241951.96
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Februari",
+      "bulan_no": 2,
+      "negeri": "W.P Labuan",
+      "pelancong_domestik": 190,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 35150
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Mac",
+      "bulan_no": 3,
+      "negeri": "Perlis",
+      "pelancong_domestik": 243,
+      "pelancong_asing": 4,
+      "jumlah_pendapatan_rm": 13084
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Mac",
+      "bulan_no": 3,
+      "negeri": "Kedah",
+      "pelancong_domestik": 802,
+      "pelancong_asing": 31,
+      "jumlah_pendapatan_rm": 63487.9
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Mac",
+      "bulan_no": 3,
+      "negeri": "Pulau Pinang",
+      "pelancong_domestik": 1204,
+      "pelancong_asing": 9,
+      "jumlah_pendapatan_rm": 229283
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Mac",
+      "bulan_no": 3,
+      "negeri": "Perak",
+      "pelancong_domestik": 601,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 45676
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Mac",
+      "bulan_no": 3,
+      "negeri": "Selangor",
+      "pelancong_domestik": 931,
+      "pelancong_asing": 270,
+      "jumlah_pendapatan_rm": 124765
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Mac",
+      "bulan_no": 3,
+      "negeri": "Melaka",
+      "pelancong_domestik": 556,
+      "pelancong_asing": 60,
+      "jumlah_pendapatan_rm": 56114
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Mac",
+      "bulan_no": 3,
+      "negeri": "N. Sembilan",
+      "pelancong_domestik": 267,
+      "pelancong_asing": 207,
+      "jumlah_pendapatan_rm": 111697
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Mac",
+      "bulan_no": 3,
+      "negeri": "Johor",
+      "pelancong_domestik": 28697,
+      "pelancong_asing": 694,
+      "jumlah_pendapatan_rm": 751054
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Mac",
+      "bulan_no": 3,
+      "negeri": "Kelantan",
+      "pelancong_domestik": 120,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 9380
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Mac",
+      "bulan_no": 3,
+      "negeri": "Terengganu",
+      "pelancong_domestik": 320,
+      "pelancong_asing": 4,
+      "jumlah_pendapatan_rm": 89300
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Mac",
+      "bulan_no": 3,
+      "negeri": "Pahang",
+      "pelancong_domestik": 10472,
+      "pelancong_asing": 2,
+      "jumlah_pendapatan_rm": 432260.5
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Mac",
+      "bulan_no": 3,
+      "negeri": "Sarawak",
+      "pelancong_domestik": 4209,
+      "pelancong_asing": 122,
+      "jumlah_pendapatan_rm": 565189.2
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Mac",
+      "bulan_no": 3,
+      "negeri": "Sabah",
+      "pelancong_domestik": 6331,
+      "pelancong_asing": 4167,
+      "jumlah_pendapatan_rm": 816685.09
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Mac",
+      "bulan_no": 3,
+      "negeri": "W.P Labuan",
+      "pelancong_domestik": 283,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 25995
+    },
+    {
+      "tahun": 2024,
+      "bulan": "April",
+      "bulan_no": 4,
+      "negeri": "Perlis",
+      "pelancong_domestik": 353,
+      "pelancong_asing": 2,
+      "jumlah_pendapatan_rm": 25790
+    },
+    {
+      "tahun": 2024,
+      "bulan": "April",
+      "bulan_no": 4,
+      "negeri": "Kedah",
+      "pelancong_domestik": 1541,
+      "pelancong_asing": 8,
+      "jumlah_pendapatan_rm": 70337.1
+    },
+    {
+      "tahun": 2024,
+      "bulan": "April",
+      "bulan_no": 4,
+      "negeri": "Pulau Pinang",
+      "pelancong_domestik": 1002,
+      "pelancong_asing": 58,
+      "jumlah_pendapatan_rm": 166440
+    },
+    {
+      "tahun": 2024,
+      "bulan": "April",
+      "bulan_no": 4,
+      "negeri": "Perak",
+      "pelancong_domestik": 645,
+      "pelancong_asing": 10,
+      "jumlah_pendapatan_rm": 68575
+    },
+    {
+      "tahun": 2024,
+      "bulan": "April",
+      "bulan_no": 4,
+      "negeri": "Selangor",
+      "pelancong_domestik": 1098,
+      "pelancong_asing": 24,
+      "jumlah_pendapatan_rm": 150407
+    },
+    {
+      "tahun": 2024,
+      "bulan": "April",
+      "bulan_no": 4,
+      "negeri": "Melaka",
+      "pelancong_domestik": 577,
+      "pelancong_asing": 3,
+      "jumlah_pendapatan_rm": 70160
+    },
+    {
+      "tahun": 2024,
+      "bulan": "April",
+      "bulan_no": 4,
+      "negeri": "N. Sembilan",
+      "pelancong_domestik": 1014,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 142358
+    },
+    {
+      "tahun": 2024,
+      "bulan": "April",
+      "bulan_no": 4,
+      "negeri": "Johor",
+      "pelancong_domestik": 23001,
+      "pelancong_asing": 217,
+      "jumlah_pendapatan_rm": 733147
+    },
+    {
+      "tahun": 2024,
+      "bulan": "April",
+      "bulan_no": 4,
+      "negeri": "Kelantan",
+      "pelancong_domestik": 281,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 16290
+    },
+    {
+      "tahun": 2024,
+      "bulan": "April",
+      "bulan_no": 4,
+      "negeri": "Terengganu",
+      "pelancong_domestik": 77,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 48880
+    },
+    {
+      "tahun": 2024,
+      "bulan": "April",
+      "bulan_no": 4,
+      "negeri": "Pahang",
+      "pelancong_domestik": 9370,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 761655.8
+    },
+    {
+      "tahun": 2024,
+      "bulan": "April",
+      "bulan_no": 4,
+      "negeri": "Sarawak",
+      "pelancong_domestik": 5042,
+      "pelancong_asing": 148,
+      "jumlah_pendapatan_rm": 556391.88
+    },
+    {
+      "tahun": 2024,
+      "bulan": "April",
+      "bulan_no": 4,
+      "negeri": "Sabah",
+      "pelancong_domestik": 8927,
+      "pelancong_asing": 3987,
+      "jumlah_pendapatan_rm": 1088218.97
+    },
+    {
+      "tahun": 2024,
+      "bulan": "April",
+      "bulan_no": 4,
+      "negeri": "W.P Labuan",
+      "pelancong_domestik": 256,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 33440
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Mei",
+      "bulan_no": 5,
+      "negeri": "Perlis",
+      "pelancong_domestik": 754,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 51925
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Mei",
+      "bulan_no": 5,
+      "negeri": "Kedah",
+      "pelancong_domestik": 3062,
+      "pelancong_asing": 12,
+      "jumlah_pendapatan_rm": 134201.9
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Mei",
+      "bulan_no": 5,
+      "negeri": "Pulau Pinang",
+      "pelancong_domestik": 8733,
+      "pelancong_asing": 3632,
+      "jumlah_pendapatan_rm": 104213
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Mei",
+      "bulan_no": 5,
+      "negeri": "Perak",
+      "pelancong_domestik": 3851,
+      "pelancong_asing": 55,
+      "jumlah_pendapatan_rm": 77843.5
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Mei",
+      "bulan_no": 5,
+      "negeri": "Selangor",
+      "pelancong_domestik": 1496,
+      "pelancong_asing": 75,
+      "jumlah_pendapatan_rm": 115470
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Mei",
+      "bulan_no": 5,
+      "negeri": "Melaka",
+      "pelancong_domestik": 1480,
+      "pelancong_asing": 188,
+      "jumlah_pendapatan_rm": 161470
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Mei",
+      "bulan_no": 5,
+      "negeri": "N. Sembilan",
+      "pelancong_domestik": 832,
+      "pelancong_asing": 41,
+      "jumlah_pendapatan_rm": 149971
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Mei",
+      "bulan_no": 5,
+      "negeri": "Johor",
+      "pelancong_domestik": 24038,
+      "pelancong_asing": 651,
+      "jumlah_pendapatan_rm": 751513
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Mei",
+      "bulan_no": 5,
+      "negeri": "Kelantan",
+      "pelancong_domestik": 396,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 23650
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Mei",
+      "bulan_no": 5,
+      "negeri": "Terengganu",
+      "pelancong_domestik": 549,
+      "pelancong_asing": 1,
+      "jumlah_pendapatan_rm": 185960
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Mei",
+      "bulan_no": 5,
+      "negeri": "Pahang",
+      "pelancong_domestik": 12112,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 1172022
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Mei",
+      "bulan_no": 5,
+      "negeri": "Sarawak",
+      "pelancong_domestik": 2782,
+      "pelancong_asing": 94,
+      "jumlah_pendapatan_rm": 322027
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Mei",
+      "bulan_no": 5,
+      "negeri": "Sabah",
+      "pelancong_domestik": 13291,
+      "pelancong_asing": 4029,
+      "jumlah_pendapatan_rm": 1183997.41
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Mei",
+      "bulan_no": 5,
+      "negeri": "W.P Labuan",
+      "pelancong_domestik": 335,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 42450
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Jun",
+      "bulan_no": 6,
+      "negeri": "Perlis",
+      "pelancong_domestik": 516,
+      "pelancong_asing": 1,
+      "jumlah_pendapatan_rm": 27980
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Jun",
+      "bulan_no": 6,
+      "negeri": "Kedah",
+      "pelancong_domestik": 3419,
+      "pelancong_asing": 65,
+      "jumlah_pendapatan_rm": 94440
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Jun",
+      "bulan_no": 6,
+      "negeri": "Pulau Pinang",
+      "pelancong_domestik": 5259,
+      "pelancong_asing": 2251,
+      "jumlah_pendapatan_rm": 126110
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Jun",
+      "bulan_no": 6,
+      "negeri": "Perak",
+      "pelancong_domestik": 673,
+      "pelancong_asing": 43,
+      "jumlah_pendapatan_rm": 73650
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Jun",
+      "bulan_no": 6,
+      "negeri": "Selangor",
+      "pelancong_domestik": 1037,
+      "pelancong_asing": 325,
+      "jumlah_pendapatan_rm": 151465
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Jun",
+      "bulan_no": 6,
+      "negeri": "Melaka",
+      "pelancong_domestik": 1524,
+      "pelancong_asing": 45,
+      "jumlah_pendapatan_rm": 131437
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Jun",
+      "bulan_no": 6,
+      "negeri": "N. Sembilan",
+      "pelancong_domestik": 820,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 100068
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Jun",
+      "bulan_no": 6,
+      "negeri": "Johor",
+      "pelancong_domestik": 2414,
+      "pelancong_asing": 500,
+      "jumlah_pendapatan_rm": 748495
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Jun",
+      "bulan_no": 6,
+      "negeri": "Kelantan",
+      "pelancong_domestik": 355,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 30230
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Jun",
+      "bulan_no": 6,
+      "negeri": "Terengganu",
+      "pelancong_domestik": 873,
+      "pelancong_asing": 168,
+      "jumlah_pendapatan_rm": 250170
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Jun",
+      "bulan_no": 6,
+      "negeri": "Pahang",
+      "pelancong_domestik": 11150,
+      "pelancong_asing": 8,
+      "jumlah_pendapatan_rm": 1022249
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Jun",
+      "bulan_no": 6,
+      "negeri": "Sarawak",
+      "pelancong_domestik": 2567,
+      "pelancong_asing": 294,
+      "jumlah_pendapatan_rm": 628380.24
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Jun",
+      "bulan_no": 6,
+      "negeri": "Sabah",
+      "pelancong_domestik": 12511,
+      "pelancong_asing": 4535,
+      "jumlah_pendapatan_rm": 1172297.3
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Jun",
+      "bulan_no": 6,
+      "negeri": "W.P Labuan",
+      "pelancong_domestik": 342,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 60330
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Julai",
+      "bulan_no": 7,
+      "negeri": "Perlis",
+      "pelancong_domestik": 54,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 4890
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Julai",
+      "bulan_no": 7,
+      "negeri": "Kedah",
+      "pelancong_domestik": 2596,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 192322
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Julai",
+      "bulan_no": 7,
+      "negeri": "Pulau Pinang",
+      "pelancong_domestik": 1862,
+      "pelancong_asing": 2754,
+      "jumlah_pendapatan_rm": 108897
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Julai",
+      "bulan_no": 7,
+      "negeri": "Perak",
+      "pelancong_domestik": 1328,
+      "pelancong_asing": 17,
+      "jumlah_pendapatan_rm": 78680
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Julai",
+      "bulan_no": 7,
+      "negeri": "Selangor",
+      "pelancong_domestik": 1222,
+      "pelancong_asing": 298,
+      "jumlah_pendapatan_rm": 150713
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Julai",
+      "bulan_no": 7,
+      "negeri": "Melaka",
+      "pelancong_domestik": 690,
+      "pelancong_asing": 258,
+      "jumlah_pendapatan_rm": 69125
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Julai",
+      "bulan_no": 7,
+      "negeri": "N. Sembilan",
+      "pelancong_domestik": 954,
+      "pelancong_asing": 51,
+      "jumlah_pendapatan_rm": 122042.5
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Julai",
+      "bulan_no": 7,
+      "negeri": "Johor",
+      "pelancong_domestik": 3028,
+      "pelancong_asing": 466,
+      "jumlah_pendapatan_rm": 591370
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Julai",
+      "bulan_no": 7,
+      "negeri": "Kelantan",
+      "pelancong_domestik": 551,
+      "pelancong_asing": 3,
+      "jumlah_pendapatan_rm": 21940
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Julai",
+      "bulan_no": 7,
+      "negeri": "Terengganu",
+      "pelancong_domestik": 1105,
+      "pelancong_asing": 72,
+      "jumlah_pendapatan_rm": 253300
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Julai",
+      "bulan_no": 7,
+      "negeri": "Pahang",
+      "pelancong_domestik": 12227,
+      "pelancong_asing": 2,
+      "jumlah_pendapatan_rm": 453649.6
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Julai",
+      "bulan_no": 7,
+      "negeri": "Sarawak",
+      "pelancong_domestik": 5627,
+      "pelancong_asing": 415,
+      "jumlah_pendapatan_rm": 676457.78
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Julai",
+      "bulan_no": 7,
+      "negeri": "Sabah",
+      "pelancong_domestik": 11262,
+      "pelancong_asing": 9070,
+      "jumlah_pendapatan_rm": 2083521.36
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Julai",
+      "bulan_no": 7,
+      "negeri": "W.P Labuan",
+      "pelancong_domestik": 440,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 71540
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Ogos",
+      "bulan_no": 8,
+      "negeri": "Perlis",
+      "pelancong_domestik": 225,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 20531
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Ogos",
+      "bulan_no": 8,
+      "negeri": "Kedah",
+      "pelancong_domestik": 2258,
+      "pelancong_asing": 15,
+      "jumlah_pendapatan_rm": 165848
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Ogos",
+      "bulan_no": 8,
+      "negeri": "Pulau Pinang",
+      "pelancong_domestik": 645,
+      "pelancong_asing": 57,
+      "jumlah_pendapatan_rm": 173707
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Ogos",
+      "bulan_no": 8,
+      "negeri": "Perak",
+      "pelancong_domestik": 1008,
+      "pelancong_asing": 80,
+      "jumlah_pendapatan_rm": 80640
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Ogos",
+      "bulan_no": 8,
+      "negeri": "Selangor",
+      "pelancong_domestik": 1401,
+      "pelancong_asing": 267,
+      "jumlah_pendapatan_rm": 107089
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Ogos",
+      "bulan_no": 8,
+      "negeri": "Melaka",
+      "pelancong_domestik": 1572,
+      "pelancong_asing": 190,
+      "jumlah_pendapatan_rm": 164153.6
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Ogos",
+      "bulan_no": 8,
+      "negeri": "N. Sembilan",
+      "pelancong_domestik": 913,
+      "pelancong_asing": 57,
+      "jumlah_pendapatan_rm": 129407
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Ogos",
+      "bulan_no": 8,
+      "negeri": "Johor",
+      "pelancong_domestik": 2447,
+      "pelancong_asing": 429,
+      "jumlah_pendapatan_rm": 694715
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Ogos",
+      "bulan_no": 8,
+      "negeri": "Kelantan",
+      "pelancong_domestik": 2861,
+      "pelancong_asing": 2,
+      "jumlah_pendapatan_rm": 78520
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Ogos",
+      "bulan_no": 8,
+      "negeri": "Terengganu",
+      "pelancong_domestik": 2387,
+      "pelancong_asing": 50,
+      "jumlah_pendapatan_rm": 305214
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Ogos",
+      "bulan_no": 8,
+      "negeri": "Pahang",
+      "pelancong_domestik": 13339,
+      "pelancong_asing": 53,
+      "jumlah_pendapatan_rm": 1153666.35
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Ogos",
+      "bulan_no": 8,
+      "negeri": "Sarawak",
+      "pelancong_domestik": 6080,
+      "pelancong_asing": 549,
+      "jumlah_pendapatan_rm": 678400.17
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Ogos",
+      "bulan_no": 8,
+      "negeri": "Sabah",
+      "pelancong_domestik": 9782,
+      "pelancong_asing": 9160,
+      "jumlah_pendapatan_rm": 678400.17
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Ogos",
+      "bulan_no": 8,
+      "negeri": "W.P Labuan",
+      "pelancong_domestik": 403,
+      "pelancong_asing": 7,
+      "jumlah_pendapatan_rm": 57190
+    },
+    {
+      "tahun": 2024,
+      "bulan": "September",
+      "bulan_no": 9,
+      "negeri": "Perlis",
+      "pelancong_domestik": 210,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 9960
+    },
+    {
+      "tahun": 2024,
+      "bulan": "September",
+      "bulan_no": 9,
+      "negeri": "Kedah",
+      "pelancong_domestik": 2016,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 114679
+    },
+    {
+      "tahun": 2024,
+      "bulan": "September",
+      "bulan_no": 9,
+      "negeri": "Pulau Pinang",
+      "pelancong_domestik": 6933,
+      "pelancong_asing": 4035,
+      "jumlah_pendapatan_rm": 245842.32
+    },
+    {
+      "tahun": 2024,
+      "bulan": "September",
+      "bulan_no": 9,
+      "negeri": "Perak",
+      "pelancong_domestik": 930,
+      "pelancong_asing": 94,
+      "jumlah_pendapatan_rm": 102307
+    },
+    {
+      "tahun": 2024,
+      "bulan": "September",
+      "bulan_no": 9,
+      "negeri": "Selangor",
+      "pelancong_domestik": 2555,
+      "pelancong_asing": 327,
+      "jumlah_pendapatan_rm": 171415
+    },
+    {
+      "tahun": 2024,
+      "bulan": "September",
+      "bulan_no": 9,
+      "negeri": "Melaka",
+      "pelancong_domestik": 1923,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 176282
+    },
+    {
+      "tahun": 2024,
+      "bulan": "September",
+      "bulan_no": 9,
+      "negeri": "N. Sembilan",
+      "pelancong_domestik": 1987,
+      "pelancong_asing": 161,
+      "jumlah_pendapatan_rm": 146133.5
+    },
+    {
+      "tahun": 2024,
+      "bulan": "September",
+      "bulan_no": 9,
+      "negeri": "Johor",
+      "pelancong_domestik": 2667,
+      "pelancong_asing": 380,
+      "jumlah_pendapatan_rm": 705231
+    },
+    {
+      "tahun": 2024,
+      "bulan": "September",
+      "bulan_no": 9,
+      "negeri": "Kelantan",
+      "pelancong_domestik": 2094,
+      "pelancong_asing": 6,
+      "jumlah_pendapatan_rm": 86690
+    },
+    {
+      "tahun": 2024,
+      "bulan": "September",
+      "bulan_no": 9,
+      "negeri": "Terengganu",
+      "pelancong_domestik": 3189,
+      "pelancong_asing": 6,
+      "jumlah_pendapatan_rm": 349332
+    },
+    {
+      "tahun": 2024,
+      "bulan": "September",
+      "bulan_no": 9,
+      "negeri": "Pahang",
+      "pelancong_domestik": 15447,
+      "pelancong_asing": 2,
+      "jumlah_pendapatan_rm": 1154546.94
+    },
+    {
+      "tahun": 2024,
+      "bulan": "September",
+      "bulan_no": 9,
+      "negeri": "Sarawak",
+      "pelancong_domestik": 1803,
+      "pelancong_asing": 149,
+      "jumlah_pendapatan_rm": 349165.85
+    },
+    {
+      "tahun": 2024,
+      "bulan": "September",
+      "bulan_no": 9,
+      "negeri": "Sabah",
+      "pelancong_domestik": 11231,
+      "pelancong_asing": 4995,
+      "jumlah_pendapatan_rm": 1256622.38
+    },
+    {
+      "tahun": 2024,
+      "bulan": "September",
+      "bulan_no": 9,
+      "negeri": "W.P Labuan",
+      "pelancong_domestik": 435,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 49645
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Oktober",
+      "bulan_no": 10,
+      "negeri": "Perlis",
+      "pelancong_domestik": 74,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 6560
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Oktober",
+      "bulan_no": 10,
+      "negeri": "Kedah",
+      "pelancong_domestik": 1667,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 112008
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Oktober",
+      "bulan_no": 10,
+      "negeri": "Pulau Pinang",
+      "pelancong_domestik": 3964,
+      "pelancong_asing": 2912,
+      "jumlah_pendapatan_rm": 135479.5
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Oktober",
+      "bulan_no": 10,
+      "negeri": "Perak",
+      "pelancong_domestik": 1262,
+      "pelancong_asing": 93,
+      "jumlah_pendapatan_rm": 89486
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Oktober",
+      "bulan_no": 10,
+      "negeri": "Selangor",
+      "pelancong_domestik": 1835,
+      "pelancong_asing": 337,
+      "jumlah_pendapatan_rm": 170235
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Oktober",
+      "bulan_no": 10,
+      "negeri": "Melaka",
+      "pelancong_domestik": 1792,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 211974.2
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Oktober",
+      "bulan_no": 10,
+      "negeri": "N. Sembilan",
+      "pelancong_domestik": 2504,
+      "pelancong_asing": 23,
+      "jumlah_pendapatan_rm": 142387
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Oktober",
+      "bulan_no": 10,
+      "negeri": "Johor",
+      "pelancong_domestik": 22975,
+      "pelancong_asing": 930,
+      "jumlah_pendapatan_rm": 654170
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Oktober",
+      "bulan_no": 10,
+      "negeri": "Kelantan",
+      "pelancong_domestik": 1627,
+      "pelancong_asing": 2,
+      "jumlah_pendapatan_rm": 59860
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Oktober",
+      "bulan_no": 10,
+      "negeri": "Terengganu",
+      "pelancong_domestik": 3629,
+      "pelancong_asing": 316,
+      "jumlah_pendapatan_rm": 507540
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Oktober",
+      "bulan_no": 10,
+      "negeri": "Pahang",
+      "pelancong_domestik": 10332,
+      "pelancong_asing": 3,
+      "jumlah_pendapatan_rm": 1056847.5
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Oktober",
+      "bulan_no": 10,
+      "negeri": "Sarawak",
+      "pelancong_domestik": 3886,
+      "pelancong_asing": 213,
+      "jumlah_pendapatan_rm": 607438.25
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Oktober",
+      "bulan_no": 10,
+      "negeri": "Sabah",
+      "pelancong_domestik": 10581,
+      "pelancong_asing": 3495,
+      "jumlah_pendapatan_rm": 1062424.38
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Oktober",
+      "bulan_no": 10,
+      "negeri": "W.P Labuan",
+      "pelancong_domestik": 318,
+      "pelancong_asing": 3,
+      "jumlah_pendapatan_rm": 49855
+    },
+    {
+      "tahun": 2024,
+      "bulan": "November",
+      "bulan_no": 11,
+      "negeri": "Perlis",
+      "pelancong_domestik": 99,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 7910
+    },
+    {
+      "tahun": 2024,
+      "bulan": "November",
+      "bulan_no": 11,
+      "negeri": "Kedah",
+      "pelancong_domestik": 1555,
+      "pelancong_asing": 95,
+      "jumlah_pendapatan_rm": 149020
+    },
+    {
+      "tahun": 2024,
+      "bulan": "November",
+      "bulan_no": 11,
+      "negeri": "Pulau Pinang",
+      "pelancong_domestik": 6264,
+      "pelancong_asing": 1332,
+      "jumlah_pendapatan_rm": 115996
+    },
+    {
+      "tahun": 2024,
+      "bulan": "November",
+      "bulan_no": 11,
+      "negeri": "Perak",
+      "pelancong_domestik": 1015,
+      "pelancong_asing": 32,
+      "jumlah_pendapatan_rm": 70916
+    },
+    {
+      "tahun": 2024,
+      "bulan": "November",
+      "bulan_no": 11,
+      "negeri": "Selangor",
+      "pelancong_domestik": 1425,
+      "pelancong_asing": 157,
+      "jumlah_pendapatan_rm": 156580
+    },
+    {
+      "tahun": 2024,
+      "bulan": "November",
+      "bulan_no": 11,
+      "negeri": "Melaka",
+      "pelancong_domestik": 1285,
+      "pelancong_asing": 563,
+      "jumlah_pendapatan_rm": 139909.99
+    },
+    {
+      "tahun": 2024,
+      "bulan": "November",
+      "bulan_no": 11,
+      "negeri": "N. Sembilan",
+      "pelancong_domestik": 1173,
+      "pelancong_asing": 70,
+      "jumlah_pendapatan_rm": 146552
+    },
+    {
+      "tahun": 2024,
+      "bulan": "November",
+      "bulan_no": 11,
+      "negeri": "Johor",
+      "pelancong_domestik": 26663,
+      "pelancong_asing": 374,
+      "jumlah_pendapatan_rm": 690331
+    },
+    {
+      "tahun": 2024,
+      "bulan": "November",
+      "bulan_no": 11,
+      "negeri": "Kelantan",
+      "pelancong_domestik": 937,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 31530
+    },
+    {
+      "tahun": 2024,
+      "bulan": "November",
+      "bulan_no": 11,
+      "negeri": "Terengganu",
+      "pelancong_domestik": 1289,
+      "pelancong_asing": 20,
+      "jumlah_pendapatan_rm": 238025
+    },
+    {
+      "tahun": 2024,
+      "bulan": "November",
+      "bulan_no": 11,
+      "negeri": "Pahang",
+      "pelancong_domestik": 5409,
+      "pelancong_asing": 7,
+      "jumlah_pendapatan_rm": 699207.18
+    },
+    {
+      "tahun": 2024,
+      "bulan": "November",
+      "bulan_no": 11,
+      "negeri": "Sarawak",
+      "pelancong_domestik": 3710,
+      "pelancong_asing": 309,
+      "jumlah_pendapatan_rm": 654785.25
+    },
+    {
+      "tahun": 2024,
+      "bulan": "November",
+      "bulan_no": 11,
+      "negeri": "Sabah",
+      "pelancong_domestik": 9700,
+      "pelancong_asing": 4790,
+      "jumlah_pendapatan_rm": 1486717.35
+    },
+    {
+      "tahun": 2024,
+      "bulan": "November",
+      "bulan_no": 11,
+      "negeri": "W.P Labuan",
+      "pelancong_domestik": 458,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 57850
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Disember",
+      "bulan_no": 12,
+      "negeri": "Perlis",
+      "pelancong_domestik": 799,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 51365
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Disember",
+      "bulan_no": 12,
+      "negeri": "Kedah",
+      "pelancong_domestik": 2932,
+      "pelancong_asing": 10,
+      "jumlah_pendapatan_rm": 156569
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Disember",
+      "bulan_no": 12,
+      "negeri": "Pulau Pinang",
+      "pelancong_domestik": 5154,
+      "pelancong_asing": 1460,
+      "jumlah_pendapatan_rm": 191230
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Disember",
+      "bulan_no": 12,
+      "negeri": "Perak",
+      "pelancong_domestik": 926,
+      "pelancong_asing": 253,
+      "jumlah_pendapatan_rm": 99506.6
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Disember",
+      "bulan_no": 12,
+      "negeri": "Selangor",
+      "pelancong_domestik": 2976,
+      "pelancong_asing": 236,
+      "jumlah_pendapatan_rm": 252730
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Disember",
+      "bulan_no": 12,
+      "negeri": "Melaka",
+      "pelancong_domestik": 1403,
+      "pelancong_asing": 61,
+      "jumlah_pendapatan_rm": 164876
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Disember",
+      "bulan_no": 12,
+      "negeri": "N. Sembilan",
+      "pelancong_domestik": 1067,
+      "pelancong_asing": 650,
+      "jumlah_pendapatan_rm": 538476
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Disember",
+      "bulan_no": 12,
+      "negeri": "Johor",
+      "pelancong_domestik": 28790,
+      "pelancong_asing": 274,
+      "jumlah_pendapatan_rm": 696152
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Disember",
+      "bulan_no": 12,
+      "negeri": "Kelantan",
+      "pelancong_domestik": 305,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 22140
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Disember",
+      "bulan_no": 12,
+      "negeri": "Terengganu",
+      "pelancong_domestik": 1157,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 106520
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Disember",
+      "bulan_no": 12,
+      "negeri": "Pahang",
+      "pelancong_domestik": 10384,
+      "pelancong_asing": 6,
+      "jumlah_pendapatan_rm": 1021766.3
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Disember",
+      "bulan_no": 12,
+      "negeri": "Sarawak",
+      "pelancong_domestik": 5946,
+      "pelancong_asing": 277,
+      "jumlah_pendapatan_rm": 572582.15
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Disember",
+      "bulan_no": 12,
+      "negeri": "Sabah",
+      "pelancong_domestik": 17293,
+      "pelancong_asing": 6532,
+      "jumlah_pendapatan_rm": 1976697.07
+    },
+    {
+      "tahun": 2024,
+      "bulan": "Disember",
+      "bulan_no": 12,
+      "negeri": "W.P Labuan",
+      "pelancong_domestik": 290,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 42335
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Januari",
+      "bulan_no": 1,
+      "negeri": "Perlis",
+      "pelancong_domestik": 325,
+      "pelancong_asing": 6,
+      "jumlah_pendapatan_rm": 17474
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Januari",
+      "bulan_no": 1,
+      "negeri": "Kedah",
+      "pelancong_domestik": 2520,
+      "pelancong_asing": 9,
+      "jumlah_pendapatan_rm": 117085
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Januari",
+      "bulan_no": 1,
+      "negeri": "Pulau Pinang",
+      "pelancong_domestik": 5223,
+      "pelancong_asing": 2805,
+      "jumlah_pendapatan_rm": 175485
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Januari",
+      "bulan_no": 1,
+      "negeri": "Perak",
+      "pelancong_domestik": 309,
+      "pelancong_asing": 69,
+      "jumlah_pendapatan_rm": 67542.5
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Januari",
+      "bulan_no": 1,
+      "negeri": "Selangor",
+      "pelancong_domestik": 2081,
+      "pelancong_asing": 204,
+      "jumlah_pendapatan_rm": 244204
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Januari",
+      "bulan_no": 1,
+      "negeri": "Melaka",
+      "pelancong_domestik": 1756,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 116660.8
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Januari",
+      "bulan_no": 1,
+      "negeri": "N. Sembilan",
+      "pelancong_domestik": 909,
+      "pelancong_asing": 18,
+      "jumlah_pendapatan_rm": 156450
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Januari",
+      "bulan_no": 1,
+      "negeri": "Johor",
+      "pelancong_domestik": 32382,
+      "pelancong_asing": 348,
+      "jumlah_pendapatan_rm": 706960
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Januari",
+      "bulan_no": 1,
+      "negeri": "Kelantan",
+      "pelancong_domestik": 1109,
+      "pelancong_asing": 1,
+      "jumlah_pendapatan_rm": 44550
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Januari",
+      "bulan_no": 1,
+      "negeri": "Terengganu",
+      "pelancong_domestik": 1682,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 126928
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Januari",
+      "bulan_no": 1,
+      "negeri": "Pahang",
+      "pelancong_domestik": 15100,
+      "pelancong_asing": 12,
+      "jumlah_pendapatan_rm": 1163082.1
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Januari",
+      "bulan_no": 1,
+      "negeri": "Sarawak",
+      "pelancong_domestik": 5645,
+      "pelancong_asing": 239,
+      "jumlah_pendapatan_rm": 650126.96
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Januari",
+      "bulan_no": 1,
+      "negeri": "Sabah",
+      "pelancong_domestik": 13347,
+      "pelancong_asing": 7136,
+      "jumlah_pendapatan_rm": 1674910.25
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Januari",
+      "bulan_no": 1,
+      "negeri": "W.P Labuan",
+      "pelancong_domestik": 195,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 31950
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Februari",
+      "bulan_no": 2,
+      "negeri": "Perlis",
+      "pelancong_domestik": 135,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 8610
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Februari",
+      "bulan_no": 2,
+      "negeri": "Kedah",
+      "pelancong_domestik": 1806,
+      "pelancong_asing": 53,
+      "jumlah_pendapatan_rm": 151962
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Februari",
+      "bulan_no": 2,
+      "negeri": "Pulau Pinang",
+      "pelancong_domestik": 2791,
+      "pelancong_asing": 2481,
+      "jumlah_pendapatan_rm": 105982
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Februari",
+      "bulan_no": 2,
+      "negeri": "Perak",
+      "pelancong_domestik": 991,
+      "pelancong_asing": 91,
+      "jumlah_pendapatan_rm": 68748
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Februari",
+      "bulan_no": 2,
+      "negeri": "Selangor",
+      "pelancong_domestik": 2407,
+      "pelancong_asing": 188,
+      "jumlah_pendapatan_rm": 170680
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Februari",
+      "bulan_no": 2,
+      "negeri": "Melaka",
+      "pelancong_domestik": 1325,
+      "pelancong_asing": 105,
+      "jumlah_pendapatan_rm": 134162.6
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Februari",
+      "bulan_no": 2,
+      "negeri": "N. Sembilan",
+      "pelancong_domestik": 764,
+      "pelancong_asing": 88,
+      "jumlah_pendapatan_rm": 190566.5
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Februari",
+      "bulan_no": 2,
+      "negeri": "Johor",
+      "pelancong_domestik": 29226,
+      "pelancong_asing": 359,
+      "jumlah_pendapatan_rm": 647698
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Februari",
+      "bulan_no": 2,
+      "negeri": "Kelantan",
+      "pelancong_domestik": 619,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 31275
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Februari",
+      "bulan_no": 2,
+      "negeri": "Terengganu",
+      "pelancong_domestik": 3163,
+      "pelancong_asing": 70,
+      "jumlah_pendapatan_rm": 171912
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Februari",
+      "bulan_no": 2,
+      "negeri": "Pahang",
+      "pelancong_domestik": 17557,
+      "pelancong_asing": 4,
+      "jumlah_pendapatan_rm": 1141196.3
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Februari",
+      "bulan_no": 2,
+      "negeri": "Sarawak",
+      "pelancong_domestik": 2889,
+      "pelancong_asing": 105,
+      "jumlah_pendapatan_rm": 619015.36
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Februari",
+      "bulan_no": 2,
+      "negeri": "Sabah",
+      "pelancong_domestik": 11485,
+      "pelancong_asing": 7226,
+      "jumlah_pendapatan_rm": 1643362.9
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Februari",
+      "bulan_no": 2,
+      "negeri": "W.P Labuan",
+      "pelancong_domestik": 183,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 41915
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Mac",
+      "bulan_no": 3,
+      "negeri": "Perlis",
+      "pelancong_domestik": 76,
+      "pelancong_asing": 4,
+      "jumlah_pendapatan_rm": 2040
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Mac",
+      "bulan_no": 3,
+      "negeri": "Kedah",
+      "pelancong_domestik": 397,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 28378
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Mac",
+      "bulan_no": 3,
+      "negeri": "Pulau Pinang",
+      "pelancong_domestik": 3677,
+      "pelancong_asing": 13,
+      "jumlah_pendapatan_rm": 356582
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Mac",
+      "bulan_no": 3,
+      "negeri": "Perak",
+      "pelancong_domestik": 663,
+      "pelancong_asing": 38,
+      "jumlah_pendapatan_rm": 55895
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Mac",
+      "bulan_no": 3,
+      "negeri": "Selangor",
+      "pelancong_domestik": 532,
+      "pelancong_asing": 555,
+      "jumlah_pendapatan_rm": 115330
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Mac",
+      "bulan_no": 3,
+      "negeri": "Melaka",
+      "pelancong_domestik": 203,
+      "pelancong_asing": 100,
+      "jumlah_pendapatan_rm": 41514
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Mac",
+      "bulan_no": 3,
+      "negeri": "N. Sembilan",
+      "pelancong_domestik": 183,
+      "pelancong_asing": 136,
+      "jumlah_pendapatan_rm": 79026
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Mac",
+      "bulan_no": 3,
+      "negeri": "Johor",
+      "pelancong_domestik": 1982,
+      "pelancong_asing": 158,
+      "jumlah_pendapatan_rm": 492257
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Mac",
+      "bulan_no": 3,
+      "negeri": "Kelantan",
+      "pelancong_domestik": 99,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 12720
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Mac",
+      "bulan_no": 3,
+      "negeri": "Terengganu",
+      "pelancong_domestik": 1036,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 87125
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Mac",
+      "bulan_no": 3,
+      "negeri": "Pahang",
+      "pelancong_domestik": 675,
+      "pelancong_asing": 21,
+      "jumlah_pendapatan_rm": 163668
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Mac",
+      "bulan_no": 3,
+      "negeri": "Sarawak",
+      "pelancong_domestik": 4081,
+      "pelancong_asing": 181,
+      "jumlah_pendapatan_rm": 572261.88
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Mac",
+      "bulan_no": 3,
+      "negeri": "Sabah",
+      "pelancong_domestik": 7601,
+      "pelancong_asing": 4503,
+      "jumlah_pendapatan_rm": 1157120.62
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Mac",
+      "bulan_no": 3,
+      "negeri": "W.P Labuan",
+      "pelancong_domestik": 137,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 43855
+    },
+    {
+      "tahun": 2025,
+      "bulan": "April",
+      "bulan_no": 4,
+      "negeri": "Perlis",
+      "pelancong_domestik": 33,
+      "pelancong_asing": 2,
+      "jumlah_pendapatan_rm": 4420
+    },
+    {
+      "tahun": 2025,
+      "bulan": "April",
+      "bulan_no": 4,
+      "negeri": "Kedah",
+      "pelancong_domestik": 1102,
+      "pelancong_asing": 22,
+      "jumlah_pendapatan_rm": 99106
+    },
+    {
+      "tahun": 2025,
+      "bulan": "April",
+      "bulan_no": 4,
+      "negeri": "Pulau Pinang",
+      "pelancong_domestik": 2495,
+      "pelancong_asing": 2118,
+      "jumlah_pendapatan_rm": 183133.5
+    },
+    {
+      "tahun": 2025,
+      "bulan": "April",
+      "bulan_no": 4,
+      "negeri": "Perak",
+      "pelancong_domestik": 358,
+      "pelancong_asing": 12,
+      "jumlah_pendapatan_rm": 68185
+    },
+    {
+      "tahun": 2025,
+      "bulan": "April",
+      "bulan_no": 4,
+      "negeri": "Selangor",
+      "pelancong_domestik": 591,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 54880
+    },
+    {
+      "tahun": 2025,
+      "bulan": "April",
+      "bulan_no": 4,
+      "negeri": "Melaka",
+      "pelancong_domestik": 814,
+      "pelancong_asing": 30,
+      "jumlah_pendapatan_rm": 100232
+    },
+    {
+      "tahun": 2025,
+      "bulan": "April",
+      "bulan_no": 4,
+      "negeri": "N. Sembilan",
+      "pelancong_domestik": 1085,
+      "pelancong_asing": 70,
+      "jumlah_pendapatan_rm": 114239
+    },
+    {
+      "tahun": 2025,
+      "bulan": "April",
+      "bulan_no": 4,
+      "negeri": "Johor",
+      "pelancong_domestik": 29575,
+      "pelancong_asing": 176,
+      "jumlah_pendapatan_rm": 615014
+    },
+    {
+      "tahun": 2025,
+      "bulan": "April",
+      "bulan_no": 4,
+      "negeri": "Kelantan",
+      "pelancong_domestik": 817,
+      "pelancong_asing": 7,
+      "jumlah_pendapatan_rm": 40310
+    },
+    {
+      "tahun": 2025,
+      "bulan": "April",
+      "bulan_no": 4,
+      "negeri": "Terengganu",
+      "pelancong_domestik": 2956,
+      "pelancong_asing": 3,
+      "jumlah_pendapatan_rm": 122100
+    },
+    {
+      "tahun": 2025,
+      "bulan": "April",
+      "bulan_no": 4,
+      "negeri": "Pahang",
+      "pelancong_domestik": 8289,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 965112
+    },
+    {
+      "tahun": 2025,
+      "bulan": "April",
+      "bulan_no": 4,
+      "negeri": "Sarawak",
+      "pelancong_domestik": 3822,
+      "pelancong_asing": 247,
+      "jumlah_pendapatan_rm": 677446.35
+    },
+    {
+      "tahun": 2025,
+      "bulan": "April",
+      "bulan_no": 4,
+      "negeri": "Sabah",
+      "pelancong_domestik": 20801,
+      "pelancong_asing": 3379,
+      "jumlah_pendapatan_rm": 1366271.87
+    },
+    {
+      "tahun": 2025,
+      "bulan": "April",
+      "bulan_no": 4,
+      "negeri": "W.P Labuan",
+      "pelancong_domestik": 198,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 52240
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Mei",
+      "bulan_no": 5,
+      "negeri": "Perlis",
+      "pelancong_domestik": 54,
+      "pelancong_asing": 6,
+      "jumlah_pendapatan_rm": 6024
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Mei",
+      "bulan_no": 5,
+      "negeri": "Kedah",
+      "pelancong_domestik": 897,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 95827
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Mei",
+      "bulan_no": 5,
+      "negeri": "Pulau Pinang",
+      "pelancong_domestik": 4156,
+      "pelancong_asing": 2511,
+      "jumlah_pendapatan_rm": 146020
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Mei",
+      "bulan_no": 5,
+      "negeri": "Perak",
+      "pelancong_domestik": 281,
+      "pelancong_asing": 80,
+      "jumlah_pendapatan_rm": 70981
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Mei",
+      "bulan_no": 5,
+      "negeri": "Selangor",
+      "pelancong_domestik": 848,
+      "pelancong_asing": 394,
+      "jumlah_pendapatan_rm": 112330
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Mei",
+      "bulan_no": 5,
+      "negeri": "Melaka",
+      "pelancong_domestik": 1721,
+      "pelancong_asing": 454,
+      "jumlah_pendapatan_rm": 167196.4
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Mei",
+      "bulan_no": 5,
+      "negeri": "N. Sembilan",
+      "pelancong_domestik": 1015,
+      "pelancong_asing": 5,
+      "jumlah_pendapatan_rm": 108626
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Mei",
+      "bulan_no": 5,
+      "negeri": "Johor",
+      "pelancong_domestik": 2031,
+      "pelancong_asing": 233,
+      "jumlah_pendapatan_rm": 675063
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Mei",
+      "bulan_no": 5,
+      "negeri": "Kelantan",
+      "pelancong_domestik": 1110,
+      "pelancong_asing": 1,
+      "jumlah_pendapatan_rm": 37020
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Mei",
+      "bulan_no": 5,
+      "negeri": "Terengganu",
+      "pelancong_domestik": 3944,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 137389
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Mei",
+      "bulan_no": 5,
+      "negeri": "Pahang",
+      "pelancong_domestik": 11469,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 1207923.06
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Mei",
+      "bulan_no": 5,
+      "negeri": "Sarawak",
+      "pelancong_domestik": 5045,
+      "pelancong_asing": 295,
+      "jumlah_pendapatan_rm": 725557.55
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Mei",
+      "bulan_no": 5,
+      "negeri": "Sabah",
+      "pelancong_domestik": 14955,
+      "pelancong_asing": 3645,
+      "jumlah_pendapatan_rm": 1652743.68
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Mei",
+      "bulan_no": 5,
+      "negeri": "W.P Labuan",
+      "pelancong_domestik": 160,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 46930
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Jun",
+      "bulan_no": 6,
+      "negeri": "Perlis",
+      "pelancong_domestik": 331,
+      "pelancong_asing": 6,
+      "jumlah_pendapatan_rm": 16220
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Jun",
+      "bulan_no": 6,
+      "negeri": "Kedah",
+      "pelancong_domestik": 1882,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 147605
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Jun",
+      "bulan_no": 6,
+      "negeri": "Pulau Pinang",
+      "pelancong_domestik": 2710,
+      "pelancong_asing": 497,
+      "jumlah_pendapatan_rm": 240399
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Jun",
+      "bulan_no": 6,
+      "negeri": "Perak",
+      "pelancong_domestik": 522,
+      "pelancong_asing": 46,
+      "jumlah_pendapatan_rm": 69767
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Jun",
+      "bulan_no": 6,
+      "negeri": "Selangor",
+      "pelancong_domestik": 936,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 49140
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Jun",
+      "bulan_no": 6,
+      "negeri": "Melaka",
+      "pelancong_domestik": 405,
+      "pelancong_asing": 120,
+      "jumlah_pendapatan_rm": 48489
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Jun",
+      "bulan_no": 6,
+      "negeri": "N. Sembilan",
+      "pelancong_domestik": 683,
+      "pelancong_asing": 3,
+      "jumlah_pendapatan_rm": 99382
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Jun",
+      "bulan_no": 6,
+      "negeri": "Johor",
+      "pelancong_domestik": 29214,
+      "pelancong_asing": 417,
+      "jumlah_pendapatan_rm": 679715
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Jun",
+      "bulan_no": 6,
+      "negeri": "Kelantan",
+      "pelancong_domestik": 1410,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 40730
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Jun",
+      "bulan_no": 6,
+      "negeri": "Terengganu",
+      "pelancong_domestik": 5759,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 168188
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Jun",
+      "bulan_no": 6,
+      "negeri": "Pahang",
+      "pelancong_domestik": 11693,
+      "pelancong_asing": 16,
+      "jumlah_pendapatan_rm": 1072129.4
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Jun",
+      "bulan_no": 6,
+      "negeri": "Sarawak",
+      "pelancong_domestik": 4414,
+      "pelancong_asing": 331,
+      "jumlah_pendapatan_rm": 786688.43
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Jun",
+      "bulan_no": 6,
+      "negeri": "Sabah",
+      "pelancong_domestik": 18644,
+      "pelancong_asing": 4249,
+      "jumlah_pendapatan_rm": 1910627.92
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Jun",
+      "bulan_no": 6,
+      "negeri": "W.P Labuan",
+      "pelancong_domestik": 250,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 53690
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Julai",
+      "bulan_no": 7,
+      "negeri": "Perlis",
+      "pelancong_domestik": 295,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 12560
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Julai",
+      "bulan_no": 7,
+      "negeri": "Kedah",
+      "pelancong_domestik": 1215,
+      "pelancong_asing": 20,
+      "jumlah_pendapatan_rm": 105636
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Julai",
+      "bulan_no": 7,
+      "negeri": "Pulau Pinang",
+      "pelancong_domestik": 5624,
+      "pelancong_asing": 1266,
+      "jumlah_pendapatan_rm": 242395
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Julai",
+      "bulan_no": 7,
+      "negeri": "Perak",
+      "pelancong_domestik": 884,
+      "pelancong_asing": 59,
+      "jumlah_pendapatan_rm": 85863
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Julai",
+      "bulan_no": 7,
+      "negeri": "Selangor",
+      "pelancong_domestik": 359,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 19280
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Julai",
+      "bulan_no": 7,
+      "negeri": "Melaka",
+      "pelancong_domestik": 815,
+      "pelancong_asing": 151,
+      "jumlah_pendapatan_rm": 90800
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Julai",
+      "bulan_no": 7,
+      "negeri": "N. Sembilan",
+      "pelancong_domestik": 910,
+      "pelancong_asing": 189,
+      "jumlah_pendapatan_rm": 128799
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Julai",
+      "bulan_no": 7,
+      "negeri": "Johor",
+      "pelancong_domestik": 28530,
+      "pelancong_asing": 192,
+      "jumlah_pendapatan_rm": 767996.9
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Julai",
+      "bulan_no": 7,
+      "negeri": "Kelantan",
+      "pelancong_domestik": 1601,
+      "pelancong_asing": 11,
+      "jumlah_pendapatan_rm": 52458
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Julai",
+      "bulan_no": 7,
+      "negeri": "Terengganu",
+      "pelancong_domestik": 8935,
+      "pelancong_asing": 20,
+      "jumlah_pendapatan_rm": 216351
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Julai",
+      "bulan_no": 7,
+      "negeri": "Pahang",
+      "pelancong_domestik": 13794,
+      "pelancong_asing": 56,
+      "jumlah_pendapatan_rm": 1227100.5
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Julai",
+      "bulan_no": 7,
+      "negeri": "Sarawak",
+      "pelancong_domestik": 6171,
+      "pelancong_asing": 539,
+      "jumlah_pendapatan_rm": 854105.45
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Julai",
+      "bulan_no": 7,
+      "negeri": "Sabah",
+      "pelancong_domestik": 13454,
+      "pelancong_asing": 9231,
+      "jumlah_pendapatan_rm": 2172145.99
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Julai",
+      "bulan_no": 7,
+      "negeri": "W.P Labuan",
+      "pelancong_domestik": 282,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 52310
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Ogos",
+      "bulan_no": 8,
+      "negeri": "Perlis",
+      "pelancong_domestik": 235,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 7840
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Ogos",
+      "bulan_no": 8,
+      "negeri": "Kedah",
+      "pelancong_domestik": 1822,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 94412
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Ogos",
+      "bulan_no": 8,
+      "negeri": "Pulau Pinang",
+      "pelancong_domestik": 7758,
+      "pelancong_asing": 1166,
+      "jumlah_pendapatan_rm": 278675
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Ogos",
+      "bulan_no": 8,
+      "negeri": "Perak",
+      "pelancong_domestik": 1848,
+      "pelancong_asing": 87,
+      "jumlah_pendapatan_rm": 99710
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Ogos",
+      "bulan_no": 8,
+      "negeri": "Selangor",
+      "pelancong_domestik": 812,
+      "pelancong_asing": 171,
+      "jumlah_pendapatan_rm": 57676
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Ogos",
+      "bulan_no": 8,
+      "negeri": "Melaka",
+      "pelancong_domestik": 1440,
+      "pelancong_asing": 183,
+      "jumlah_pendapatan_rm": 114949.4
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Ogos",
+      "bulan_no": 8,
+      "negeri": "N. Sembilan",
+      "pelancong_domestik": 903,
+      "pelancong_asing": 14,
+      "jumlah_pendapatan_rm": 112211
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Ogos",
+      "bulan_no": 8,
+      "negeri": "Johor",
+      "pelancong_domestik": 28414,
+      "pelancong_asing": 247,
+      "jumlah_pendapatan_rm": 293766
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Ogos",
+      "bulan_no": 8,
+      "negeri": "Kelantan",
+      "pelancong_domestik": 1099,
+      "pelancong_asing": 6,
+      "jumlah_pendapatan_rm": 56930
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Ogos",
+      "bulan_no": 8,
+      "negeri": "Terengganu",
+      "pelancong_domestik": 16076,
+      "pelancong_asing": 65,
+      "jumlah_pendapatan_rm": 269733
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Ogos",
+      "bulan_no": 8,
+      "negeri": "Pahang",
+      "pelancong_domestik": 13868,
+      "pelancong_asing": 40,
+      "jumlah_pendapatan_rm": 1351918.06
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Ogos",
+      "bulan_no": 8,
+      "negeri": "Sarawak",
+      "pelancong_domestik": 4684,
+      "pelancong_asing": 370,
+      "jumlah_pendapatan_rm": 776975.75
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Ogos",
+      "bulan_no": 8,
+      "negeri": "Sabah",
+      "pelancong_domestik": 14627,
+      "pelancong_asing": 6783,
+      "jumlah_pendapatan_rm": 1506837.97
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Ogos",
+      "bulan_no": 8,
+      "negeri": "W.P Labuan",
+      "pelancong_domestik": 189,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 53040
+    },
+    {
+      "tahun": 2025,
+      "bulan": "September",
+      "bulan_no": 9,
+      "negeri": "Perlis",
+      "pelancong_domestik": 235,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 7840
+    },
+    {
+      "tahun": 2025,
+      "bulan": "September",
+      "bulan_no": 9,
+      "negeri": "Kedah",
+      "pelancong_domestik": 1570,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 83886
+    },
+    {
+      "tahun": 2025,
+      "bulan": "September",
+      "bulan_no": 9,
+      "negeri": "Pulau Pinang",
+      "pelancong_domestik": 1255,
+      "pelancong_asing": 13,
+      "jumlah_pendapatan_rm": 272574
+    },
+    {
+      "tahun": 2025,
+      "bulan": "September",
+      "bulan_no": 9,
+      "negeri": "Perak",
+      "pelancong_domestik": 1925,
+      "pelancong_asing": 31,
+      "jumlah_pendapatan_rm": 54640
+    },
+    {
+      "tahun": 2025,
+      "bulan": "September",
+      "bulan_no": 9,
+      "negeri": "Selangor",
+      "pelancong_domestik": 890,
+      "pelancong_asing": 231,
+      "jumlah_pendapatan_rm": 74320
+    },
+    {
+      "tahun": 2025,
+      "bulan": "September",
+      "bulan_no": 9,
+      "negeri": "Melaka",
+      "pelancong_domestik": 752,
+      "pelancong_asing": 50,
+      "jumlah_pendapatan_rm": 85030
+    },
+    {
+      "tahun": 2025,
+      "bulan": "September",
+      "bulan_no": 9,
+      "negeri": "N. Sembilan",
+      "pelancong_domestik": 1134,
+      "pelancong_asing": 269,
+      "jumlah_pendapatan_rm": 199205
+    },
+    {
+      "tahun": 2025,
+      "bulan": "September",
+      "bulan_no": 9,
+      "negeri": "Johor",
+      "pelancong_domestik": 3708,
+      "pelancong_asing": 155,
+      "jumlah_pendapatan_rm": 827043.5
+    },
+    {
+      "tahun": 2025,
+      "bulan": "September",
+      "bulan_no": 9,
+      "negeri": "Kelantan",
+      "pelancong_domestik": 1301,
+      "pelancong_asing": 2,
+      "jumlah_pendapatan_rm": 63630
+    },
+    {
+      "tahun": 2025,
+      "bulan": "September",
+      "bulan_no": 9,
+      "negeri": "Terengganu",
+      "pelancong_domestik": 15449,
+      "pelancong_asing": 455,
+      "jumlah_pendapatan_rm": 331438
+    },
+    {
+      "tahun": 2025,
+      "bulan": "September",
+      "bulan_no": 9,
+      "negeri": "Pahang",
+      "pelancong_domestik": 13950,
+      "pelancong_asing": 2,
+      "jumlah_pendapatan_rm": 1292036.6
+    },
+    {
+      "tahun": 2025,
+      "bulan": "September",
+      "bulan_no": 9,
+      "negeri": "Sarawak",
+      "pelancong_domestik": 9014,
+      "pelancong_asing": 455,
+      "jumlah_pendapatan_rm": 909727.15
+    },
+    {
+      "tahun": 2025,
+      "bulan": "September",
+      "bulan_no": 9,
+      "negeri": "Sabah",
+      "pelancong_domestik": 16458,
+      "pelancong_asing": 3766,
+      "jumlah_pendapatan_rm": 2149487.88
+    },
+    {
+      "tahun": 2025,
+      "bulan": "September",
+      "bulan_no": 9,
+      "negeri": "W.P Labuan",
+      "pelancong_domestik": 219,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 47820
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Oktober",
+      "bulan_no": 10,
+      "negeri": "Perlis",
+      "pelancong_domestik": 204,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 8745
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Oktober",
+      "bulan_no": 10,
+      "negeri": "Kedah",
+      "pelancong_domestik": 1506,
+      "pelancong_asing": 6,
+      "jumlah_pendapatan_rm": 114400
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Oktober",
+      "bulan_no": 10,
+      "negeri": "Pulau Pinang",
+      "pelancong_domestik": 772,
+      "pelancong_asing": 4,
+      "jumlah_pendapatan_rm": 222600
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Oktober",
+      "bulan_no": 10,
+      "negeri": "Perak",
+      "pelancong_domestik": 1118,
+      "pelancong_asing": 16,
+      "jumlah_pendapatan_rm": 80305
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Oktober",
+      "bulan_no": 10,
+      "negeri": "Selangor",
+      "pelancong_domestik": 609,
+      "pelancong_asing": 53,
+      "jumlah_pendapatan_rm": 42360
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Oktober",
+      "bulan_no": 10,
+      "negeri": "Melaka",
+      "pelancong_domestik": 290,
+      "pelancong_asing": 9,
+      "jumlah_pendapatan_rm": 58040
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Oktober",
+      "bulan_no": 10,
+      "negeri": "N. Sembilan",
+      "pelancong_domestik": 1098,
+      "pelancong_asing": 75,
+      "jumlah_pendapatan_rm": 163487
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Oktober",
+      "bulan_no": 10,
+      "negeri": "Johor",
+      "pelancong_domestik": 29235,
+      "pelancong_asing": 724,
+      "jumlah_pendapatan_rm": 757755.7
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Oktober",
+      "bulan_no": 10,
+      "negeri": "Kelantan",
+      "pelancong_domestik": 1233,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 89570
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Oktober",
+      "bulan_no": 10,
+      "negeri": "Terengganu",
+      "pelancong_domestik": 15908,
+      "pelancong_asing": 455,
+      "jumlah_pendapatan_rm": 315792
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Oktober",
+      "bulan_no": 10,
+      "negeri": "Pahang",
+      "pelancong_domestik": 11742,
+      "pelancong_asing": 1,
+      "jumlah_pendapatan_rm": 834213.24
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Oktober",
+      "bulan_no": 10,
+      "negeri": "Sarawak",
+      "pelancong_domestik": 6556,
+      "pelancong_asing": 241,
+      "jumlah_pendapatan_rm": 903805.07
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Oktober",
+      "bulan_no": 10,
+      "negeri": "Sabah",
+      "pelancong_domestik": 14054,
+      "pelancong_asing": 3722,
+      "jumlah_pendapatan_rm": 1698672.12
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Oktober",
+      "bulan_no": 10,
+      "negeri": "W.P Labuan",
+      "pelancong_domestik": 345,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 56050
+    },
+    {
+      "tahun": 2025,
+      "bulan": "November",
+      "bulan_no": 11,
+      "negeri": "Perlis",
+      "pelancong_domestik": 64,
+      "pelancong_asing": 2,
+      "jumlah_pendapatan_rm": 3960
+    },
+    {
+      "tahun": 2025,
+      "bulan": "November",
+      "bulan_no": 11,
+      "negeri": "Kedah",
+      "pelancong_domestik": 1482,
+      "pelancong_asing": 35,
+      "jumlah_pendapatan_rm": 104014
+    },
+    {
+      "tahun": 2025,
+      "bulan": "November",
+      "bulan_no": 11,
+      "negeri": "Pulau Pinang",
+      "pelancong_domestik": 4029,
+      "pelancong_asing": 1074,
+      "jumlah_pendapatan_rm": 240656.5
+    },
+    {
+      "tahun": 2025,
+      "bulan": "November",
+      "bulan_no": 11,
+      "negeri": "Perak",
+      "pelancong_domestik": 564,
+      "pelancong_asing": 23,
+      "jumlah_pendapatan_rm": 61170
+    },
+    {
+      "tahun": 2025,
+      "bulan": "November",
+      "bulan_no": 11,
+      "negeri": "Selangor",
+      "pelancong_domestik": 1499,
+      "pelancong_asing": 305,
+      "jumlah_pendapatan_rm": 113584
+    },
+    {
+      "tahun": 2025,
+      "bulan": "November",
+      "bulan_no": 11,
+      "negeri": "Melaka",
+      "pelancong_domestik": 833,
+      "pelancong_asing": 300,
+      "jumlah_pendapatan_rm": 104712
+    },
+    {
+      "tahun": 2025,
+      "bulan": "November",
+      "bulan_no": 11,
+      "negeri": "N. Sembilan",
+      "pelancong_domestik": 919,
+      "pelancong_asing": 265,
+      "jumlah_pendapatan_rm": 137655.8
+    },
+    {
+      "tahun": 2025,
+      "bulan": "November",
+      "bulan_no": 11,
+      "negeri": "Johor",
+      "pelancong_domestik": 31143,
+      "pelancong_asing": 702,
+      "jumlah_pendapatan_rm": 849297.2
+    },
+    {
+      "tahun": 2025,
+      "bulan": "November",
+      "bulan_no": 11,
+      "negeri": "Kelantan",
+      "pelancong_domestik": 621,
+      "pelancong_asing": 1,
+      "jumlah_pendapatan_rm": 32540
+    },
+    {
+      "tahun": 2025,
+      "bulan": "November",
+      "bulan_no": 11,
+      "negeri": "Terengganu",
+      "pelancong_domestik": 12943,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 182038
+    },
+    {
+      "tahun": 2025,
+      "bulan": "November",
+      "bulan_no": 11,
+      "negeri": "Pahang",
+      "pelancong_domestik": 9851,
+      "pelancong_asing": 9,
+      "jumlah_pendapatan_rm": 1206505.5
+    },
+    {
+      "tahun": 2025,
+      "bulan": "November",
+      "bulan_no": 11,
+      "negeri": "Sarawak",
+      "pelancong_domestik": 5727,
+      "pelancong_asing": 283,
+      "jumlah_pendapatan_rm": 863093.72
+    },
+    {
+      "tahun": 2025,
+      "bulan": "November",
+      "bulan_no": 11,
+      "negeri": "Sabah",
+      "pelancong_domestik": 11486,
+      "pelancong_asing": 3056,
+      "jumlah_pendapatan_rm": 1286551.72
+    },
+    {
+      "tahun": 2025,
+      "bulan": "November",
+      "bulan_no": 11,
+      "negeri": "W.P Labuan",
+      "pelancong_domestik": 369,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 47060
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Disember",
+      "bulan_no": 12,
+      "negeri": "Perlis",
+      "pelancong_domestik": 235,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 7840
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Disember",
+      "bulan_no": 12,
+      "negeri": "Kedah",
+      "pelancong_domestik": 2938,
+      "pelancong_asing": 23,
+      "jumlah_pendapatan_rm": 140576
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Disember",
+      "bulan_no": 12,
+      "negeri": "Pulau Pinang",
+      "pelancong_domestik": 2171,
+      "pelancong_asing": 409,
+      "jumlah_pendapatan_rm": 298831
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Disember",
+      "bulan_no": 12,
+      "negeri": "Perak",
+      "pelancong_domestik": 669,
+      "pelancong_asing": 53,
+      "jumlah_pendapatan_rm": 80273
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Disember",
+      "bulan_no": 12,
+      "negeri": "Selangor",
+      "pelancong_domestik": 1126,
+      "pelancong_asing": 296,
+      "jumlah_pendapatan_rm": 104394
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Disember",
+      "bulan_no": 12,
+      "negeri": "Melaka",
+      "pelancong_domestik": 740,
+      "pelancong_asing": 20,
+      "jumlah_pendapatan_rm": 82297
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Disember",
+      "bulan_no": 12,
+      "negeri": "N. Sembilan",
+      "pelancong_domestik": 1825,
+      "pelancong_asing": 46,
+      "jumlah_pendapatan_rm": 254957
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Disember",
+      "bulan_no": 12,
+      "negeri": "Johor",
+      "pelancong_domestik": 36637,
+      "pelancong_asing": 311,
+      "jumlah_pendapatan_rm": 890336
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Disember",
+      "bulan_no": 12,
+      "negeri": "Kelantan",
+      "pelancong_domestik": 310,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 25050
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Disember",
+      "bulan_no": 12,
+      "negeri": "Terengganu",
+      "pelancong_domestik": 14647,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 83594
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Disember",
+      "bulan_no": 12,
+      "negeri": "Pahang",
+      "pelancong_domestik": 7505,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 1073912
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Disember",
+      "bulan_no": 12,
+      "negeri": "Sarawak",
+      "pelancong_domestik": 7844,
+      "pelancong_asing": 546,
+      "jumlah_pendapatan_rm": 876127.49
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Disember",
+      "bulan_no": 12,
+      "negeri": "Sabah",
+      "pelancong_domestik": 20256,
+      "pelancong_asing": 4846,
+      "jumlah_pendapatan_rm": 1665952.43
+    },
+    {
+      "tahun": 2025,
+      "bulan": "Disember",
+      "bulan_no": 12,
+      "negeri": "W.P Labuan",
+      "pelancong_domestik": 411,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 48865
+    },
+    {
+      "tahun": 2026,
+      "bulan": "Januari",
+      "bulan_no": 1,
+      "negeri": "Perlis",
+      "pelancong_domestik": 334,
+      "pelancong_asing": 15,
+      "jumlah_pendapatan_rm": 11490
+    },
+    {
+      "tahun": 2026,
+      "bulan": "Januari",
+      "bulan_no": 1,
+      "negeri": "Kedah",
+      "pelancong_domestik": 1786,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 109308
+    },
+    {
+      "tahun": 2026,
+      "bulan": "Januari",
+      "bulan_no": 1,
+      "negeri": "Pulau Pinang",
+      "pelancong_domestik": 5843,
+      "pelancong_asing": 1013,
+      "jumlah_pendapatan_rm": 244182
+    },
+    {
+      "tahun": 2026,
+      "bulan": "Januari",
+      "bulan_no": 1,
+      "negeri": "Perak",
+      "pelancong_domestik": 723,
+      "pelancong_asing": 49,
+      "jumlah_pendapatan_rm": 72845
+    },
+    {
+      "tahun": 2026,
+      "bulan": "Januari",
+      "bulan_no": 1,
+      "negeri": "Selangor",
+      "pelancong_domestik": 962,
+      "pelancong_asing": 307,
+      "jumlah_pendapatan_rm": 102226
+    },
+    {
+      "tahun": 2026,
+      "bulan": "Januari",
+      "bulan_no": 1,
+      "negeri": "Melaka",
+      "pelancong_domestik": 853,
+      "pelancong_asing": 2,
+      "jumlah_pendapatan_rm": 109245
+    },
+    {
+      "tahun": 2026,
+      "bulan": "Januari",
+      "bulan_no": 1,
+      "negeri": "N. Sembilan",
+      "pelancong_domestik": 684,
+      "pelancong_asing": 35,
+      "jumlah_pendapatan_rm": 100691
+    },
+    {
+      "tahun": 2026,
+      "bulan": "Januari",
+      "bulan_no": 1,
+      "negeri": "Johor",
+      "pelancong_domestik": 29498,
+      "pelancong_asing": 316,
+      "jumlah_pendapatan_rm": 740522
+    },
+    {
+      "tahun": 2026,
+      "bulan": "Januari",
+      "bulan_no": 1,
+      "negeri": "Kelantan",
+      "pelancong_domestik": 454,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 27988
+    },
+    {
+      "tahun": 2026,
+      "bulan": "Januari",
+      "bulan_no": 1,
+      "negeri": "Terengganu",
+      "pelancong_domestik": 734,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 134342
+    },
+    {
+      "tahun": 2026,
+      "bulan": "Januari",
+      "bulan_no": 1,
+      "negeri": "Pahang",
+      "pelancong_domestik": 8242,
+      "pelancong_asing": 12,
+      "jumlah_pendapatan_rm": 971922
+    },
+    {
+      "tahun": 2026,
+      "bulan": "Januari",
+      "bulan_no": 1,
+      "negeri": "Sarawak",
+      "pelancong_domestik": 4923,
+      "pelancong_asing": 233,
+      "jumlah_pendapatan_rm": 794900.24
+    },
+    {
+      "tahun": 2026,
+      "bulan": "Januari",
+      "bulan_no": 1,
+      "negeri": "Sabah",
+      "pelancong_domestik": 13182,
+      "pelancong_asing": 4199,
+      "jumlah_pendapatan_rm": 1358075.08
+    },
+    {
+      "tahun": 2026,
+      "bulan": "Januari",
+      "bulan_no": 1,
+      "negeri": "W.P Labuan",
+      "pelancong_domestik": 230,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 34535
+    },
+    {
+      "tahun": 2026,
+      "bulan": "Februari",
+      "bulan_no": 2,
+      "negeri": "Perlis",
+      "pelancong_domestik": 71,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 2950
+    },
+    {
+      "tahun": 2026,
+      "bulan": "Februari",
+      "bulan_no": 2,
+      "negeri": "Kedah",
+      "pelancong_domestik": 1238,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 75584
+    },
+    {
+      "tahun": 2026,
+      "bulan": "Februari",
+      "bulan_no": 2,
+      "negeri": "Pulau Pinang",
+      "pelancong_domestik": 439,
+      "pelancong_asing": 14,
+      "jumlah_pendapatan_rm": 309310
+    },
+    {
+      "tahun": 2026,
+      "bulan": "Februari",
+      "bulan_no": 2,
+      "negeri": "Perak",
+      "pelancong_domestik": 299,
+      "pelancong_asing": 29,
+      "jumlah_pendapatan_rm": 38040
+    },
+    {
+      "tahun": 2026,
+      "bulan": "Februari",
+      "bulan_no": 2,
+      "negeri": "Selangor",
+      "pelancong_domestik": 1979,
+      "pelancong_asing": 202,
+      "jumlah_pendapatan_rm": 130381
+    },
+    {
+      "tahun": 2026,
+      "bulan": "Februari",
+      "bulan_no": 2,
+      "negeri": "Melaka",
+      "pelancong_domestik": 716,
+      "pelancong_asing": 35,
+      "jumlah_pendapatan_rm": 58455
+    },
+    {
+      "tahun": 2026,
+      "bulan": "Februari",
+      "bulan_no": 2,
+      "negeri": "N. Sembilan",
+      "pelancong_domestik": 673,
+      "pelancong_asing": 15,
+      "jumlah_pendapatan_rm": 74124.2
+    },
+    {
+      "tahun": 2026,
+      "bulan": "Februari",
+      "bulan_no": 2,
+      "negeri": "Johor",
+      "pelancong_domestik": 20366,
+      "pelancong_asing": 290,
+      "jumlah_pendapatan_rm": 179808
+    },
+    {
+      "tahun": 2026,
+      "bulan": "Februari",
+      "bulan_no": 2,
+      "negeri": "Kelantan",
+      "pelancong_domestik": 391,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 34040
+    },
+    {
+      "tahun": 2026,
+      "bulan": "Februari",
+      "bulan_no": 2,
+      "negeri": "Terengganu",
+      "pelancong_domestik": 1335,
+      "pelancong_asing": 26,
+      "jumlah_pendapatan_rm": 172001
+    },
+    {
+      "tahun": 2026,
+      "bulan": "Februari",
+      "bulan_no": 2,
+      "negeri": "Pahang",
+      "pelancong_domestik": 5451,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 737856.7
+    },
+    {
+      "tahun": 2026,
+      "bulan": "Februari",
+      "bulan_no": 2,
+      "negeri": "Sarawak",
+      "pelancong_domestik": 5903,
+      "pelancong_asing": 143,
+      "jumlah_pendapatan_rm": 778958.41
+    },
+    {
+      "tahun": 2026,
+      "bulan": "Februari",
+      "bulan_no": 2,
+      "negeri": "Sabah",
+      "pelancong_domestik": 12011,
+      "pelancong_asing": 5067,
+      "jumlah_pendapatan_rm": 1345245.69
+    },
+    {
+      "tahun": 2026,
+      "bulan": "Februari",
+      "bulan_no": 2,
+      "negeri": "W.P Labuan",
+      "pelancong_domestik": 260,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 36290
+    },
+    {
+      "tahun": 2026,
+      "bulan": "Mac",
+      "bulan_no": 3,
+      "negeri": "Perlis",
+      "pelancong_domestik": 30,
+      "pelancong_asing": 2,
+      "jumlah_pendapatan_rm": 950
+    },
+    {
+      "tahun": 2026,
+      "bulan": "Mac",
+      "bulan_no": 3,
+      "negeri": "Kedah",
+      "pelancong_domestik": 657,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 71824
+    },
+    {
+      "tahun": 2026,
+      "bulan": "Mac",
+      "bulan_no": 3,
+      "negeri": "Pulau Pinang",
+      "pelancong_domestik": 544,
+      "pelancong_asing": 12,
+      "jumlah_pendapatan_rm": 356425
+    },
+    {
+      "tahun": 2026,
+      "bulan": "Mac",
+      "bulan_no": 3,
+      "negeri": "Perak",
+      "pelancong_domestik": 256,
+      "pelancong_asing": 3,
+      "jumlah_pendapatan_rm": 40885
+    },
+    {
+      "tahun": 2026,
+      "bulan": "Mac",
+      "bulan_no": 3,
+      "negeri": "Selangor",
+      "pelancong_domestik": 942,
+      "pelancong_asing": 683,
+      "jumlah_pendapatan_rm": 100740
+    },
+    {
+      "tahun": 2026,
+      "bulan": "Mac",
+      "bulan_no": 3,
+      "negeri": "Melaka",
+      "pelancong_domestik": 554,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 139957
+    },
+    {
+      "tahun": 2026,
+      "bulan": "Mac",
+      "bulan_no": 3,
+      "negeri": "N. Sembilan",
+      "pelancong_domestik": 1649,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 130734
+    },
+    {
+      "tahun": 2026,
+      "bulan": "Mac",
+      "bulan_no": 3,
+      "negeri": "Johor",
+      "pelancong_domestik": 7780,
+      "pelancong_asing": 119,
+      "jumlah_pendapatan_rm": 510855
+    },
+    {
+      "tahun": 2026,
+      "bulan": "Mac",
+      "bulan_no": 3,
+      "negeri": "Kelantan",
+      "pelancong_domestik": 415,
+      "pelancong_asing": 18,
+      "jumlah_pendapatan_rm": 30760
+    },
+    {
+      "tahun": 2026,
+      "bulan": "Mac",
+      "bulan_no": 3,
+      "negeri": "Terengganu",
+      "pelancong_domestik": 2127,
+      "pelancong_asing": 1,
+      "jumlah_pendapatan_rm": 113991
+    },
+    {
+      "tahun": 2026,
+      "bulan": "Mac",
+      "bulan_no": 3,
+      "negeri": "Pahang",
+      "pelancong_domestik": 8438,
+      "pelancong_asing": 20,
+      "jumlah_pendapatan_rm": 573680.45
+    },
+    {
+      "tahun": 2026,
+      "bulan": "Mac",
+      "bulan_no": 3,
+      "negeri": "Sarawak",
+      "pelancong_domestik": 5671,
+      "pelancong_asing": 277,
+      "jumlah_pendapatan_rm": 827658.53
+    },
+    {
+      "tahun": 2026,
+      "bulan": "Mac",
+      "bulan_no": 3,
+      "negeri": "Sabah",
+      "pelancong_domestik": 11444,
+      "pelancong_asing": 2849,
+      "jumlah_pendapatan_rm": 1210446.69
+    },
+    {
+      "tahun": 2026,
+      "bulan": "Mac",
+      "bulan_no": 3,
+      "negeri": "W.P Labuan",
+      "pelancong_domestik": 303,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 33370
+    },
+    {
+      "tahun": 2026,
+      "bulan": "April",
+      "bulan_no": 4,
+      "negeri": "Perlis",
+      "pelancong_domestik": 0,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 0
+    },
+    {
+      "tahun": 2026,
+      "bulan": "April",
+      "bulan_no": 4,
+      "negeri": "Kedah",
+      "pelancong_domestik": 1008,
+      "pelancong_asing": 12,
+      "jumlah_pendapatan_rm": 79425
+    },
+    {
+      "tahun": 2026,
+      "bulan": "April",
+      "bulan_no": 4,
+      "negeri": "Pulau Pinang",
+      "pelancong_domestik": 3411,
+      "pelancong_asing": 325,
+      "jumlah_pendapatan_rm": 220435
+    },
+    {
+      "tahun": 2026,
+      "bulan": "April",
+      "bulan_no": 4,
+      "negeri": "Perak",
+      "pelancong_domestik": 86,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 29567
+    },
+    {
+      "tahun": 2026,
+      "bulan": "April",
+      "bulan_no": 4,
+      "negeri": "Selangor",
+      "pelancong_domestik": 767,
+      "pelancong_asing": 63,
+      "jumlah_pendapatan_rm": 49065
+    },
+    {
+      "tahun": 2026,
+      "bulan": "April",
+      "bulan_no": 4,
+      "negeri": "Melaka",
+      "pelancong_domestik": 1020,
+      "pelancong_asing": 1,
+      "jumlah_pendapatan_rm": 129690
+    },
+    {
+      "tahun": 2026,
+      "bulan": "April",
+      "bulan_no": 4,
+      "negeri": "N. Sembilan",
+      "pelancong_domestik": 1011,
+      "pelancong_asing": 1,
+      "jumlah_pendapatan_rm": 90252.5
+    },
+    {
+      "tahun": 2026,
+      "bulan": "April",
+      "bulan_no": 4,
+      "negeri": "Johor",
+      "pelancong_domestik": 29954,
+      "pelancong_asing": 179,
+      "jumlah_pendapatan_rm": 718761.8
+    },
+    {
+      "tahun": 2026,
+      "bulan": "April",
+      "bulan_no": 4,
+      "negeri": "Kelantan",
+      "pelancong_domestik": 397,
+      "pelancong_asing": 1,
+      "jumlah_pendapatan_rm": 37940
+    },
+    {
+      "tahun": 2026,
+      "bulan": "April",
+      "bulan_no": 4,
+      "negeri": "Terengganu",
+      "pelancong_domestik": 3144,
+      "pelancong_asing": 45,
+      "jumlah_pendapatan_rm": 200550
+    },
+    {
+      "tahun": 2026,
+      "bulan": "April",
+      "bulan_no": 4,
+      "negeri": "Pahang",
+      "pelancong_domestik": 1766,
+      "pelancong_asing": 36,
+      "jumlah_pendapatan_rm": 152225.67
+    },
+    {
+      "tahun": 2026,
+      "bulan": "April",
+      "bulan_no": 4,
+      "negeri": "Sarawak",
+      "pelancong_domestik": 8709,
+      "pelancong_asing": 675,
+      "jumlah_pendapatan_rm": 985496.73
+    },
+    {
+      "tahun": 2026,
+      "bulan": "April",
+      "bulan_no": 4,
+      "negeri": "Sabah",
+      "pelancong_domestik": 12001,
+      "pelancong_asing": 2605,
+      "jumlah_pendapatan_rm": 1306576.31
+    },
+    {
+      "tahun": 2026,
+      "bulan": "April",
+      "bulan_no": 4,
+      "negeri": "W.P Labuan",
+      "pelancong_domestik": 100,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 26860
+    },
+    {
+      "tahun": 2026,
+      "bulan": "Mei",
+      "bulan_no": 5,
+      "negeri": "Perlis",
+      "pelancong_domestik": 99,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 3620
+    },
+    {
+      "tahun": 2026,
+      "bulan": "Mei",
+      "bulan_no": 5,
+      "negeri": "Kedah",
+      "pelancong_domestik": 1216,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 179887
+    },
+    {
+      "tahun": 2026,
+      "bulan": "Mei",
+      "bulan_no": 5,
+      "negeri": "Pulau Pinang",
+      "pelancong_domestik": 2291,
+      "pelancong_asing": 724,
+      "jumlah_pendapatan_rm": 260145
+    },
+    {
+      "tahun": 2026,
+      "bulan": "Mei",
+      "bulan_no": 5,
+      "negeri": "Perak",
+      "pelancong_domestik": 519,
+      "pelancong_asing": 35,
+      "jumlah_pendapatan_rm": 63896
+    },
+    {
+      "tahun": 2026,
+      "bulan": "Mei",
+      "bulan_no": 5,
+      "negeri": "Selangor",
+      "pelancong_domestik": 604,
+      "pelancong_asing": 200,
+      "jumlah_pendapatan_rm": 50210
+    },
+    {
+      "tahun": 2026,
+      "bulan": "Mei",
+      "bulan_no": 5,
+      "negeri": "Melaka",
+      "pelancong_domestik": 938,
+      "pelancong_asing": 440,
+      "jumlah_pendapatan_rm": 211229
+    },
+    {
+      "tahun": 2026,
+      "bulan": "Mei",
+      "bulan_no": 5,
+      "negeri": "N. Sembilan",
+      "pelancong_domestik": 1372,
+      "pelancong_asing": 23,
+      "jumlah_pendapatan_rm": 111726.5
+    },
+    {
+      "tahun": 2026,
+      "bulan": "Mei",
+      "bulan_no": 5,
+      "negeri": "Johor",
+      "pelancong_domestik": 30529,
+      "pelancong_asing": 164,
+      "jumlah_pendapatan_rm": 710262
+    },
+    {
+      "tahun": 2026,
+      "bulan": "Mei",
+      "bulan_no": 5,
+      "negeri": "Kelantan",
+      "pelancong_domestik": 881,
+      "pelancong_asing": 3,
+      "jumlah_pendapatan_rm": 56310
+    },
+    {
+      "tahun": 2026,
+      "bulan": "Mei",
+      "bulan_no": 5,
+      "negeri": "Terengganu",
+      "pelancong_domestik": 4496,
+      "pelancong_asing": 10,
+      "jumlah_pendapatan_rm": 260143
+    },
+    {
+      "tahun": 2026,
+      "bulan": "Mei",
+      "bulan_no": 5,
+      "negeri": "Pahang",
+      "pelancong_domestik": 10435,
+      "pelancong_asing": 6,
+      "jumlah_pendapatan_rm": 1137714.98
+    },
+    {
+      "tahun": 2026,
+      "bulan": "Mei",
+      "bulan_no": 5,
+      "negeri": "Sarawak",
+      "pelancong_domestik": 5908,
+      "pelancong_asing": 378,
+      "jumlah_pendapatan_rm": 974710.04
+    },
+    {
+      "tahun": 2026,
+      "bulan": "Mei",
+      "bulan_no": 5,
+      "negeri": "Sabah",
+      "pelancong_domestik": 18578,
+      "pelancong_asing": 3036,
+      "jumlah_pendapatan_rm": 1558261.77
+    },
+    {
+      "tahun": 2026,
+      "bulan": "Mei",
+      "bulan_no": 5,
+      "negeri": "W.P Labuan",
+      "pelancong_domestik": 424,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 49885
+    },
+    {
+      "tahun": 2026,
+      "bulan": "Jun",
+      "bulan_no": 6,
+      "negeri": "Perlis",
+      "pelancong_domestik": 0,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 0
+    },
+    {
+      "tahun": 2026,
+      "bulan": "Jun",
+      "bulan_no": 6,
+      "negeri": "Kedah",
+      "pelancong_domestik": 1314,
+      "pelancong_asing": 32,
+      "jumlah_pendapatan_rm": 100903
+    },
+    {
+      "tahun": 2026,
+      "bulan": "Jun",
+      "bulan_no": 6,
+      "negeri": "Pulau Pinang",
+      "pelancong_domestik": 2384,
+      "pelancong_asing": 158,
+      "jumlah_pendapatan_rm": 259643
+    },
+    {
+      "tahun": 2026,
+      "bulan": "Jun",
+      "bulan_no": 6,
+      "negeri": "Perak",
+      "pelancong_domestik": 653,
+      "pelancong_asing": 38,
+      "jumlah_pendapatan_rm": 56924
+    },
+    {
+      "tahun": 2026,
+      "bulan": "Jun",
+      "bulan_no": 6,
+      "negeri": "Selangor",
+      "pelancong_domestik": 1040,
+      "pelancong_asing": 255,
+      "jumlah_pendapatan_rm": 95321
+    },
+    {
+      "tahun": 2026,
+      "bulan": "Jun",
+      "bulan_no": 6,
+      "negeri": "Melaka",
+      "pelancong_domestik": 308,
+      "pelancong_asing": 15,
+      "jumlah_pendapatan_rm": 28590
+    },
+    {
+      "tahun": 2026,
+      "bulan": "Jun",
+      "bulan_no": 6,
+      "negeri": "N. Sembilan",
+      "pelancong_domestik": 1039,
+      "pelancong_asing": 42,
+      "jumlah_pendapatan_rm": 136392.25
+    },
+    {
+      "tahun": 2026,
+      "bulan": "Jun",
+      "bulan_no": 6,
+      "negeri": "Johor",
+      "pelancong_domestik": 29651,
+      "pelancong_asing": 477,
+      "jumlah_pendapatan_rm": 661239
+    },
+    {
+      "tahun": 2026,
+      "bulan": "Jun",
+      "bulan_no": 6,
+      "negeri": "Kelantan",
+      "pelancong_domestik": 1082,
+      "pelancong_asing": 8,
+      "jumlah_pendapatan_rm": 58713
+    },
+    {
+      "tahun": 2026,
+      "bulan": "Jun",
+      "bulan_no": 6,
+      "negeri": "Terengganu",
+      "pelancong_domestik": 3706,
+      "pelancong_asing": 1,
+      "jumlah_pendapatan_rm": 265348
+    },
+    {
+      "tahun": 2026,
+      "bulan": "Jun",
+      "bulan_no": 6,
+      "negeri": "Pahang",
+      "pelancong_domestik": 11575,
+      "pelancong_asing": 9,
+      "jumlah_pendapatan_rm": 2020791.21
+    },
+    {
+      "tahun": 2026,
+      "bulan": "Jun",
+      "bulan_no": 6,
+      "negeri": "Sarawak",
+      "pelancong_domestik": 6754,
+      "pelancong_asing": 324,
+      "jumlah_pendapatan_rm": 927203.34
+    },
+    {
+      "tahun": 2026,
+      "bulan": "Jun",
+      "bulan_no": 6,
+      "negeri": "Sabah",
+      "pelancong_domestik": 9402,
+      "pelancong_asing": 1953,
+      "jumlah_pendapatan_rm": 1044186.68
+    },
+    {
+      "tahun": 2026,
+      "bulan": "Jun",
+      "bulan_no": 6,
+      "negeri": "W.P Labuan",
+      "pelancong_domestik": 402,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 54000
+    },
+    {
+      "tahun": 2026,
+      "bulan": "Julai",
+      "bulan_no": 7,
+      "negeri": "Perlis",
+      "pelancong_domestik": 0,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 0
+    },
+    {
+      "tahun": 2026,
+      "bulan": "Julai",
+      "bulan_no": 7,
+      "negeri": "Kedah",
+      "pelancong_domestik": 1605,
+      "pelancong_asing": 15,
+      "jumlah_pendapatan_rm": 118047
+    },
+    {
+      "tahun": 2026,
+      "bulan": "Julai",
+      "bulan_no": 7,
+      "negeri": "Pulau Pinang",
+      "pelancong_domestik": 954,
+      "pelancong_asing": 6,
+      "jumlah_pendapatan_rm": 270965
+    },
+    {
+      "tahun": 2026,
+      "bulan": "Julai",
+      "bulan_no": 7,
+      "negeri": "Perak",
+      "pelancong_domestik": 821,
+      "pelancong_asing": 126,
+      "jumlah_pendapatan_rm": 72405
+    },
+    {
+      "tahun": 2026,
+      "bulan": "Julai",
+      "bulan_no": 7,
+      "negeri": "Selangor",
+      "pelancong_domestik": 557,
+      "pelancong_asing": 2,
+      "jumlah_pendapatan_rm": 75550
+    },
+    {
+      "tahun": 2026,
+      "bulan": "Julai",
+      "bulan_no": 7,
+      "negeri": "Melaka",
+      "pelancong_domestik": 132,
+      "pelancong_asing": 6,
+      "jumlah_pendapatan_rm": 81764
+    },
+    {
+      "tahun": 2026,
+      "bulan": "Julai",
+      "bulan_no": 7,
+      "negeri": "N. Sembilan",
+      "pelancong_domestik": 749,
+      "pelancong_asing": 212,
+      "jumlah_pendapatan_rm": 134259.8
+    },
+    {
+      "tahun": 2026,
+      "bulan": "Julai",
+      "bulan_no": 7,
+      "negeri": "Johor",
+      "pelancong_domestik": 30101,
+      "pelancong_asing": 312,
+      "jumlah_pendapatan_rm": 685910.5
+    },
+    {
+      "tahun": 2026,
+      "bulan": "Julai",
+      "bulan_no": 7,
+      "negeri": "Kelantan",
+      "pelancong_domestik": 1120,
+      "pelancong_asing": 4,
+      "jumlah_pendapatan_rm": 58180
+    },
+    {
+      "tahun": 2026,
+      "bulan": "Julai",
+      "bulan_no": 7,
+      "negeri": "Terengganu",
+      "pelancong_domestik": 9313,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 275338
+    },
+    {
+      "tahun": 2026,
+      "bulan": "Julai",
+      "bulan_no": 7,
+      "negeri": "Pahang",
+      "pelancong_domestik": 10047,
+      "pelancong_asing": 34,
+      "jumlah_pendapatan_rm": 1249522.05
+    },
+    {
+      "tahun": 2026,
+      "bulan": "Julai",
+      "bulan_no": 7,
+      "negeri": "Sarawak",
+      "pelancong_domestik": 7371,
+      "pelancong_asing": 643,
+      "jumlah_pendapatan_rm": 1365293.32
+    },
+    {
+      "tahun": 2026,
+      "bulan": "Julai",
+      "bulan_no": 7,
+      "negeri": "Sabah",
+      "pelancong_domestik": 13130,
+      "pelancong_asing": 5064,
+      "jumlah_pendapatan_rm": 2215124.22
+    },
+    {
+      "tahun": 2026,
+      "bulan": "Julai",
+      "bulan_no": 7,
+      "negeri": "W.P Labuan",
+      "pelancong_domestik": 390,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 63159
+    },
+    {
+      "tahun": 2026,
+      "bulan": "Ogos",
+      "bulan_no": 8,
+      "negeri": "Perlis",
+      "pelancong_domestik": 998,
+      "pelancong_asing": 2,
+      "jumlah_pendapatan_rm": 54479.47
+    },
+    {
+      "tahun": 2026,
+      "bulan": "Ogos",
+      "bulan_no": 8,
+      "negeri": "Kedah",
+      "pelancong_domestik": 2024,
+      "pelancong_asing": 18,
+      "jumlah_pendapatan_rm": 111840
+    },
+    {
+      "tahun": 2026,
+      "bulan": "Ogos",
+      "bulan_no": 8,
+      "negeri": "Pulau Pinang",
+      "pelancong_domestik": 9995,
+      "pelancong_asing": 1955,
+      "jumlah_pendapatan_rm": 270160
+    },
+    {
+      "tahun": 2026,
+      "bulan": "Ogos",
+      "bulan_no": 8,
+      "negeri": "Perak",
+      "pelancong_domestik": 868,
+      "pelancong_asing": 165,
+      "jumlah_pendapatan_rm": 79074
+    },
+    {
+      "tahun": 2026,
+      "bulan": "Ogos",
+      "bulan_no": 8,
+      "negeri": "Selangor",
+      "pelancong_domestik": 0,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 0
+    },
+    {
+      "tahun": 2026,
+      "bulan": "Ogos",
+      "bulan_no": 8,
+      "negeri": "Melaka",
+      "pelancong_domestik": 933,
+      "pelancong_asing": 52,
+      "jumlah_pendapatan_rm": 122291
+    },
+    {
+      "tahun": 2026,
+      "bulan": "Ogos",
+      "bulan_no": 8,
+      "negeri": "N. Sembilan",
+      "pelancong_domestik": 1121,
+      "pelancong_asing": 97,
+      "jumlah_pendapatan_rm": 118378
+    },
+    {
+      "tahun": 2026,
+      "bulan": "Ogos",
+      "bulan_no": 8,
+      "negeri": "Johor",
+      "pelancong_domestik": 32498,
+      "pelancong_asing": 229,
+      "jumlah_pendapatan_rm": 674213
+    },
+    {
+      "tahun": 2026,
+      "bulan": "Ogos",
+      "bulan_no": 8,
+      "negeri": "Kelantan",
+      "pelancong_domestik": 2433,
+      "pelancong_asing": 1,
+      "jumlah_pendapatan_rm": 72520
+    },
+    {
+      "tahun": 2026,
+      "bulan": "Ogos",
+      "bulan_no": 8,
+      "negeri": "Terengganu",
+      "pelancong_domestik": 10151,
+      "pelancong_asing": 466,
+      "jumlah_pendapatan_rm": 421271
+    },
+    {
+      "tahun": 2026,
+      "bulan": "Ogos",
+      "bulan_no": 8,
+      "negeri": "Pahang",
+      "pelancong_domestik": 8111,
+      "pelancong_asing": 23,
+      "jumlah_pendapatan_rm": 1218858.28
+    },
+    {
+      "tahun": 2026,
+      "bulan": "Ogos",
+      "bulan_no": 8,
+      "negeri": "Sarawak",
+      "pelancong_domestik": 7328,
+      "pelancong_asing": 485,
+      "jumlah_pendapatan_rm": 991405.05
+    },
+    {
+      "tahun": 2026,
+      "bulan": "Ogos",
+      "bulan_no": 8,
+      "negeri": "Sabah",
+      "pelancong_domestik": 16546,
+      "pelancong_asing": 5486,
+      "jumlah_pendapatan_rm": 1986487.92
+    },
+    {
+      "tahun": 2026,
+      "bulan": "Ogos",
+      "bulan_no": 8,
+      "negeri": "W.P Labuan",
+      "pelancong_domestik": 417,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 64790
+    },
+    {
+      "tahun": 2026,
+      "bulan": "September",
+      "bulan_no": 9,
+      "negeri": "Perlis",
+      "pelancong_domestik": 547,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 22959
+    },
+    {
+      "tahun": 2026,
+      "bulan": "September",
+      "bulan_no": 9,
+      "negeri": "Kedah",
+      "pelancong_domestik": 1269,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 80473
+    },
+    {
+      "tahun": 2026,
+      "bulan": "September",
+      "bulan_no": 9,
+      "negeri": "Pulau Pinang",
+      "pelancong_domestik": 1119,
+      "pelancong_asing": 22,
+      "jumlah_pendapatan_rm": 290702.2
+    },
+    {
+      "tahun": 2026,
+      "bulan": "September",
+      "bulan_no": 9,
+      "negeri": "Perak",
+      "pelancong_domestik": 435,
+      "pelancong_asing": 109,
+      "jumlah_pendapatan_rm": 86275
+    },
+    {
+      "tahun": 2026,
+      "bulan": "September",
+      "bulan_no": 9,
+      "negeri": "Selangor",
+      "pelancong_domestik": 0,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 0
+    },
+    {
+      "tahun": 2026,
+      "bulan": "September",
+      "bulan_no": 9,
+      "negeri": "Melaka",
+      "pelancong_domestik": 160,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 23100
+    },
+    {
+      "tahun": 2026,
+      "bulan": "September",
+      "bulan_no": 9,
+      "negeri": "N. Sembilan",
+      "pelancong_domestik": 895,
+      "pelancong_asing": 56,
+      "jumlah_pendapatan_rm": 111104
+    },
+    {
+      "tahun": 2026,
+      "bulan": "September",
+      "bulan_no": 9,
+      "negeri": "Johor",
+      "pelancong_domestik": 28745,
+      "pelancong_asing": 191,
+      "jumlah_pendapatan_rm": 716729
+    },
+    {
+      "tahun": 2026,
+      "bulan": "September",
+      "bulan_no": 9,
+      "negeri": "Kelantan",
+      "pelancong_domestik": 2112,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 64780
+    },
+    {
+      "tahun": 2026,
+      "bulan": "September",
+      "bulan_no": 9,
+      "negeri": "Terengganu",
+      "pelancong_domestik": 10821,
+      "pelancong_asing": 567,
+      "jumlah_pendapatan_rm": 489617
+    },
+    {
+      "tahun": 2026,
+      "bulan": "September",
+      "bulan_no": 9,
+      "negeri": "Pahang",
+      "pelancong_domestik": 14276,
+      "pelancong_asing": 247,
+      "jumlah_pendapatan_rm": 1339964.42
+    },
+    {
+      "tahun": 2026,
+      "bulan": "September",
+      "bulan_no": 9,
+      "negeri": "Sarawak",
+      "pelancong_domestik": 4788,
+      "pelancong_asing": 347,
+      "jumlah_pendapatan_rm": 735378.35
+    },
+    {
+      "tahun": 2026,
+      "bulan": "September",
+      "bulan_no": 9,
+      "negeri": "Sabah",
+      "pelancong_domestik": 8146,
+      "pelancong_asing": 2773,
+      "jumlah_pendapatan_rm": 871797.51
+    },
+    {
+      "tahun": 2026,
+      "bulan": "September",
+      "bulan_no": 9,
+      "negeri": "W.P Labuan",
+      "pelancong_domestik": 483,
+      "pelancong_asing": 0,
+      "jumlah_pendapatan_rm": 71170
+    }
+  ],
+  "meta": {
+    "title": "Program Pengalaman Homestay Malaysia mengikut Negeri (2023–2026) - Muat turun percuma",
+    "description": "Bilangan bulanan pelancong domestik dan asing yang menyertai Program Pengalaman Homestay Malaysia (PPHM) serta jumlah pendapatan (RM) mengikut negeri, data MOTAC melalui data.gov.my. Mengandungi 630 rekod. Muat turun dalam format Excel, CSV, PDF.",
+    "seo_title": "Program Pengalaman Homestay Malaysia mengikut Negeri (2023–2026) | ListBase",
+    "seo_description": "Muat turun Program Pengalaman Homestay Malaysia mengikut Negeri (2023–2026) — 630 rekod. Tersedia dalam format Excel, CSV, PDF.",
+    "key_takeaways": [
+      "Mengandungi 630 rekod / 7 medan",
+      "Muat turun percuma dalam format Excel, CSV dan PDF",
+      "Sumber data: https://data.gov.my/data-catalogue/pengalaman_homestay"
+    ]
+  }
+}
