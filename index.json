@@ -1,8 +1,8 @@
 {
   "lang": "ms",
-  "generated": "2026-12-14T02:37:41.163Z",
-  "total_datasets": 789,
-  "total_records": 570427,
+  "generated": "2026-12-14T02:37:52.245Z",
+  "total_datasets": 790,
+  "total_records": 570483,
   "categories": [
     {
       "id": "agriculture",
@@ -74,7 +74,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 16
+      "dataset_count": 17
     },
     {
       "id": "sports",
@@ -20218,6 +20218,33 @@
         "xlsx": {
           "name": "ms-persatuan-di-malaysia_MS.xlsx",
           "size": 12068
+        }
+      }
+    },
+    {
+      "id": "ms-tokoh-maal-hijrah-kebangsaan",
+      "name": "Senarai Penerima Anugerah Tokoh Maal Hijrah Kebangsaan dan Antarabangsa",
+      "category": "society",
+      "record_count": 56,
+      "columns": [
+        "peringkat",
+        "tahun_hijrah",
+        "tahun_masihi",
+        "nama",
+        "negara",
+        "catatan"
+      ],
+      "source": "https://ms.wikipedia.org/wiki/Anugerah_Maal_Hijrah_di_Malaysia",
+      "updated": "2026-12",
+      "size": 14141,
+      "files": {
+        "csv": {
+          "name": "ms-tokoh-maal-hijrah-kebangsaan_MS.csv",
+          "size": 5214
+        },
+        "xlsx": {
+          "name": "ms-tokoh-maal-hijrah-kebangsaan_MS.xlsx",
+          "size": 9567
         }
       }
     },
