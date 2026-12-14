@@ -1,8 +1,8 @@
 {
   "lang": "ms",
-  "generated": "2026-12-14T02:37:28.220Z",
-  "total_datasets": 788,
-  "total_records": 570388,
+  "generated": "2026-12-14T02:37:41.163Z",
+  "total_datasets": 789,
+  "total_records": 570427,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "law",
@@ -7118,6 +7118,30 @@
         "xlsx": {
           "name": "ms-peribahasa-melayu_MS.xlsx",
           "size": 117002
+        }
+      }
+    },
+    {
+      "id": "ms-slanga-internet-singkatan",
+      "name": "Senarai Slanga dan Singkatan Internet Bahasa Melayu",
+      "category": "language",
+      "record_count": 39,
+      "columns": [
+        "huruf",
+        "singkatan_slanga",
+        "maksud"
+      ],
+      "source": "https://ms.wikipedia.org/wiki/Senarai_slanga_Internet",
+      "updated": "2026-12",
+      "size": 5805,
+      "files": {
+        "csv": {
+          "name": "ms-slanga-internet-singkatan_MS.csv",
+          "size": 1429
+        },
+        "xlsx": {
+          "name": "ms-slanga-internet-singkatan_MS.xlsx",
+          "size": 7899
         }
       }
     },
