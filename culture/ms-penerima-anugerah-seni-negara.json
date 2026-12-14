@@ -1,0 +1,709 @@
+{
+  "id": "ms-penerima-anugerah-seni-negara",
+  "name": "Senarai Penerima Anugerah Seni Negara Malaysia",
+  "title": "Senarai Penerima Anugerah Seni Negara Malaysia",
+  "description": "Penerima Anugerah Seni Negara Malaysia mengikut kategori (Seniman Agung, Seniman Negara, Karyawan Seni, Pendukung Seni dan Bakat Muda) beserta tahun dan bidang seni.",
+  "category": "culture",
+  "source": "https://ms.wikipedia.org/wiki/Anugerah_Seni_Negara",
+  "source_url": "https://ms.wikipedia.org/wiki/Anugerah_Seni_Negara",
+  "updated": "2026-12",
+  "record_count": 94,
+  "columns": [
+    {
+      "key": "anugerah",
+      "label": "Anugerah",
+      "type": "string"
+    },
+    {
+      "key": "nama",
+      "label": "Nama",
+      "type": "string"
+    },
+    {
+      "key": "nama_pentas",
+      "label": "Nama Pentas",
+      "type": "string"
+    },
+    {
+      "key": "tahun",
+      "label": "Tahun",
+      "type": "number"
+    },
+    {
+      "key": "bidang_kategori",
+      "label": "Bidang Kategori",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "anugerah": "Anugerah Seniman Agung",
+      "nama": "Teuku Zakaria bin Teuku Nyak Puteh",
+      "nama_pentas": "P. Ramlee",
+      "tahun": 1978,
+      "bidang_kategori": "Seni muzik, seni lakon dan perfileman"
+    },
+    {
+      "anugerah": "Anugerah Seniman Negara",
+      "nama": "Che Hamzah bin Awang Amat",
+      "nama_pentas": "Tok Dalang Hamzah",
+      "tahun": 1993,
+      "bidang_kategori": "Wayang kulit"
+    },
+    {
+      "anugerah": "Anugerah Seniman Negara",
+      "nama": "Syed Ahmad bin Syed Jamal",
+      "nama_pentas": "Syed Ahmad Jamal",
+      "tahun": 1995,
+      "bidang_kategori": "Seni lukis visual"
+    },
+    {
+      "anugerah": "Anugerah Seniman Negara",
+      "nama": "Wan Su bin Othman",
+      "nama_pentas": "Wan Su Othman",
+      "tahun": 1997,
+      "bidang_kategori": "Seni tampak ukir"
+    },
+    {
+      "anugerah": "Anugerah Seniman Negara",
+      "nama": "Khatijah binti Awang",
+      "nama_pentas": "Khatijah Awang / Mak Jah",
+      "tahun": 1999,
+      "bidang_kategori": "Seni makyong"
+    },
+    {
+      "anugerah": "Anugerah Seniman Negara",
+      "nama": "Dato' Syed Alwi bin Syed Hassan",
+      "nama_pentas": "Syed Alwi",
+      "tahun": 2002,
+      "bidang_kategori": "Seni teater"
+    },
+    {
+      "anugerah": "Anugerah Seniman Negara",
+      "nama": "A Rahman Bakar",
+      "nama_pentas": "Rahman B",
+      "tahun": 2004,
+      "bidang_kategori": "Seni teater bangsawan"
+    },
+    {
+      "anugerah": "Anugerah Seniman Negara",
+      "nama": "Dato' Ahmad Khan bin Nawab Khan",
+      "nama_pentas": "Ahmad Nawab",
+      "tahun": 2006,
+      "bidang_kategori": "Seni muzik"
+    },
+    {
+      "anugerah": "Anugerah Seniman Negara",
+      "nama": "Tan Sri Mohamed Jin bin Samsudin",
+      "nama_pentas": "Jins Shamsuddin",
+      "tahun": 2009,
+      "bidang_kategori": "Seni lakon dan perfileman"
+    },
+    {
+      "anugerah": "Anugerah Seniman Negara",
+      "nama": "Seniman Diraja Dato' Mohd Nor bin Khalid",
+      "nama_pentas": "Lat",
+      "tahun": 2024,
+      "bidang_kategori": "Seni lukis"
+    },
+    {
+      "anugerah": "Anugerah Karyawan Seni",
+      "nama": "Johari Salleh",
+      "nama_pentas": "Johari Salleh",
+      "tahun": 2004,
+      "bidang_kategori": "Seni muzik"
+    },
+    {
+      "anugerah": "Anugerah Karyawan Seni",
+      "nama": "Prof Dr. Mohamed Ghouse Nasuruddin",
+      "nama_pentas": "Prof Dr. Mohamed Ghouse Nasuruddin",
+      "tahun": 2004,
+      "bidang_kategori": "Seni teater"
+    },
+    {
+      "anugerah": "Anugerah Karyawan Seni",
+      "nama": "Ahmad Omar Ibrahim",
+      "nama_pentas": "Ahmad Omar Ibrahim",
+      "tahun": 2004,
+      "bidang_kategori": "Seni tari"
+    },
+    {
+      "anugerah": "Anugerah Karyawan Seni",
+      "nama": "Idris Abdul Salam",
+      "nama_pentas": "Idris Salam",
+      "tahun": 2004,
+      "bidang_kategori": "Seni tampak"
+    },
+    {
+      "anugerah": "Anugerah Karyawan Seni",
+      "nama": "Dato' Mohd Nor bin Khalid",
+      "nama_pentas": "Lat",
+      "tahun": 2006,
+      "bidang_kategori": "Seni tampak (Seni lukis)"
+    },
+    {
+      "anugerah": "Anugerah Karyawan Seni",
+      "nama": "Ramlan Abdullah",
+      "nama_pentas": "Ramlan Abdullah",
+      "tahun": 2006,
+      "bidang_kategori": "Seni tampak (Seni arca)"
+    },
+    {
+      "anugerah": "Anugerah Karyawan Seni",
+      "nama": "Ramli Ibrahim",
+      "nama_pentas": "Ramli Ibrahim",
+      "tahun": 2006,
+      "bidang_kategori": "Seni tari (Koreografer)"
+    },
+    {
+      "anugerah": "Anugerah Karyawan Seni",
+      "nama": "Umesh Shetty",
+      "nama_pentas": "Umesh Shetty",
+      "tahun": 2006,
+      "bidang_kategori": "Seni tari (Penari)"
+    },
+    {
+      "anugerah": "Anugerah Karyawan Seni",
+      "nama": "Suhaimi Mohd Zain",
+      "nama_pentas": "Pak Ngah",
+      "tahun": 2006,
+      "bidang_kategori": "Seni muzik (Pencipta muzik)"
+    },
+    {
+      "anugerah": "Anugerah Karyawan Seni",
+      "nama": "Ooi Eow Jin",
+      "nama_pentas": "Ooi Eow Jin",
+      "tahun": 2006,
+      "bidang_kategori": "Seni muzik (Penggubah muzik)"
+    },
+    {
+      "anugerah": "Anugerah Karyawan Seni",
+      "nama": "Woon Wen Kin",
+      "nama_pentas": "Woon Wen Kin",
+      "tahun": 2006,
+      "bidang_kategori": "Seni Muzik (Pengarah muzik)"
+    },
+    {
+      "anugerah": "Anugerah Karyawan Seni",
+      "nama": "Mohd Noh Jantan",
+      "nama_pentas": "Rahim Jantan",
+      "tahun": 2006,
+      "bidang_kategori": "Seni muzik (Pemuzik)"
+    },
+    {
+      "anugerah": "Anugerah Karyawan Seni",
+      "nama": "Prof. Dr. Mohamad Hatta bin Azad Khan",
+      "nama_pentas": "Hatta Azad Khan",
+      "tahun": 2006,
+      "bidang_kategori": "Seni teater (Penulis skrip)"
+    },
+    {
+      "anugerah": "Anugerah Karyawan Seni",
+      "nama": "Zahim Al Bakri bin Ikmal Hisham Hariri Al Bakri",
+      "nama_pentas": "Zahim Albakri",
+      "tahun": 2006,
+      "bidang_kategori": "Seni teater (Pengarah)"
+    },
+    {
+      "anugerah": "Anugerah Karyawan Seni",
+      "nama": "Khalid Salleh",
+      "nama_pentas": "Khalid Salleh",
+      "tahun": 2006,
+      "bidang_kategori": "Seni teater (Pelakon)"
+    },
+    {
+      "anugerah": "Anugerah Karyawan Seni",
+      "nama": "Mac Chan",
+      "nama_pentas": "Mac Chan",
+      "tahun": 2006,
+      "bidang_kategori": "Seni teater (Penata cahaya)"
+    },
+    {
+      "anugerah": "Anugerah Karyawan Seni",
+      "nama": "Raja Khalid Raja Mohd Iskandar",
+      "nama_pentas": "Raja Malek / Raja Maliq",
+      "tahun": 2006,
+      "bidang_kategori": "Seni teater (Pereka set)"
+    },
+    {
+      "anugerah": "Anugerah Karyawan Seni",
+      "nama": "Narawi Rashidi",
+      "nama_pentas": "Narawi CD",
+      "tahun": 2009,
+      "bidang_kategori": "Seni muzik (Pencipta muzik)"
+    },
+    {
+      "anugerah": "Anugerah Karyawan Seni",
+      "nama": "Kumar Kathigesu",
+      "nama_pentas": "Kumar Kathigesu",
+      "tahun": 2009,
+      "bidang_kategori": "Seni muzik (Penggubah muzik)"
+    },
+    {
+      "anugerah": "Anugerah Karyawan Seni",
+      "nama": "Omar Taib",
+      "nama_pentas": "Omar Taib",
+      "tahun": 2009,
+      "bidang_kategori": "Seni muzik (Pengarah muzik)"
+    },
+    {
+      "anugerah": "Anugerah Karyawan Seni",
+      "nama": "Ibrahim Senik",
+      "nama_pentas": "Ibrahim Senik",
+      "tahun": 2009,
+      "bidang_kategori": "Seni muzik (Pemuzik)"
+    },
+    {
+      "anugerah": "Anugerah Karyawan Seni",
+      "nama": "Sharifah Mahani Syed Kassim",
+      "nama_pentas": "Sharifah Mahani Syed Kassim",
+      "tahun": 2009,
+      "bidang_kategori": "Seni tari (Koreografer)"
+    },
+    {
+      "anugerah": "Anugerah Karyawan Seni",
+      "nama": "Norsiah Mohd Yatim",
+      "nama_pentas": "Norsiah Mohd Yatim",
+      "tahun": 2009,
+      "bidang_kategori": "Seni tari (Penari)"
+    },
+    {
+      "anugerah": "Anugerah Karyawan Seni",
+      "nama": "Zakaria Ariffin",
+      "nama_pentas": "Zakaria Ariffin",
+      "tahun": 2009,
+      "bidang_kategori": "Seni teater (Penulis skrip)"
+    },
+    {
+      "anugerah": "Anugerah Karyawan Seni",
+      "nama": "Fauziah Nawi",
+      "nama_pentas": "Fauziah Nawi",
+      "tahun": 2009,
+      "bidang_kategori": "Seni teater (Pengarah)"
+    },
+    {
+      "anugerah": "Anugerah Karyawan Seni",
+      "nama": "Jalaluddin Hassan",
+      "nama_pentas": "Jalaluddin Hassan",
+      "tahun": 2009,
+      "bidang_kategori": "Seni teater (Pelakon)"
+    },
+    {
+      "anugerah": "Anugerah Karyawan Seni",
+      "nama": "Ben Tan",
+      "nama_pentas": "Ben Tan",
+      "tahun": 2009,
+      "bidang_kategori": "Seni teater (Pereka set)"
+    },
+    {
+      "anugerah": "Anugerah Karyawan Seni",
+      "nama": "Azizul Zahid Jamal",
+      "nama_pentas": "Azizul Zahid Jamal",
+      "tahun": 2009,
+      "bidang_kategori": "Seni teater (Penata cahaya)"
+    },
+    {
+      "anugerah": "Anugerah Karyawan Seni",
+      "nama": "Muhammad Juhari Muhammad Said",
+      "nama_pentas": "Juhari Said",
+      "tahun": 2009,
+      "bidang_kategori": "Seni visual (Dua dimensi)"
+    },
+    {
+      "anugerah": "Anugerah Karyawan Seni",
+      "nama": "Hasnul Jamal Saidon",
+      "nama_pentas": "Hasnul Jamal Saidon",
+      "tahun": 2009,
+      "bidang_kategori": "Seni visual (Multidimensi)"
+    },
+    {
+      "anugerah": "Anugerah Karyawan Seni",
+      "nama": "Shuhaimi Baba",
+      "nama_pentas": "Shuhaimi Baba",
+      "tahun": 2009,
+      "bidang_kategori": "Seni filem (Pengarah)"
+    },
+    {
+      "anugerah": "Anugerah Karyawan Seni",
+      "nama": "Aziz M Osman",
+      "nama_pentas": "Aziz M Osman",
+      "tahun": 2009,
+      "bidang_kategori": "Seni filem (Penulis cerita asal)"
+    },
+    {
+      "anugerah": "Anugerah Karyawan Seni",
+      "nama": "Mohd Nor Shamsuddin",
+      "nama_pentas": "Rosyam Nor",
+      "tahun": 2009,
+      "bidang_kategori": "Seni filem (Pelakon)"
+    },
+    {
+      "anugerah": "Anugerah Karyawan Seni",
+      "nama": "Datuk Mokhzani Ismail",
+      "nama_pentas": "Datuk Mokhzani Ismail",
+      "tahun": 2024,
+      "bidang_kategori": "Seni muzik"
+    },
+    {
+      "anugerah": "Anugerah Karyawan Seni",
+      "nama": "Zakaria Ariffin",
+      "nama_pentas": "Zakaria Ariffin",
+      "tahun": 2024,
+      "bidang_kategori": "Seni lakon/pementasan"
+    },
+    {
+      "anugerah": "Anugerah Karyawan Seni",
+      "nama": "Wong Kit Yaw",
+      "nama_pentas": "Wong Kit Yaw",
+      "tahun": 2024,
+      "bidang_kategori": "Seni tari"
+    },
+    {
+      "anugerah": "Anugerah Karyawan Seni",
+      "nama": "Bangie anak Embol",
+      "nama_pentas": "Bangie a/k Embol",
+      "tahun": 2024,
+      "bidang_kategori": "Seni kraftangan"
+    },
+    {
+      "anugerah": "Anugerah Karyawan Seni",
+      "nama": "Wong Hoy Cheong",
+      "nama_pentas": "Wong Hoy Cheong",
+      "tahun": 2024,
+      "bidang_kategori": "Seni visual"
+    },
+    {
+      "anugerah": "Anugerah Pendukung Seni",
+      "nama": "Datuk Shahrum Yub",
+      "nama_pentas": "",
+      "tahun": 2004,
+      "bidang_kategori": "Individu"
+    },
+    {
+      "anugerah": "Anugerah Pendukung Seni",
+      "nama": "Ku Seman Ku Husin",
+      "nama_pentas": "",
+      "tahun": 2004,
+      "bidang_kategori": "Media/Wartawan"
+    },
+    {
+      "anugerah": "Anugerah Pendukung Seni",
+      "nama": "Soka Gakkai Malaysia",
+      "nama_pentas": "",
+      "tahun": 2004,
+      "bidang_kategori": "NGO"
+    },
+    {
+      "anugerah": "Anugerah Pendukung Seni",
+      "nama": "Yayasan Warisan Johor",
+      "nama_pentas": "",
+      "tahun": 2004,
+      "bidang_kategori": "Sektor Awam"
+    },
+    {
+      "anugerah": "Anugerah Pendukung Seni",
+      "nama": "Sanggar Teater Fauziah Nawi Malaysia Sdn Bhd",
+      "nama_pentas": "",
+      "tahun": 2004,
+      "bidang_kategori": "Sektor Swasta"
+    },
+    {
+      "anugerah": "Anugerah Pendukung Seni",
+      "nama": "Goh Eng Boon / Andre Goh",
+      "nama_pentas": "",
+      "tahun": 2006,
+      "bidang_kategori": "Individu"
+    },
+    {
+      "anugerah": "Anugerah Pendukung Seni",
+      "nama": "Datuk Mohammed Yaman Haji Ahmad Mus",
+      "nama_pentas": "",
+      "tahun": 2006,
+      "bidang_kategori": "Individu"
+    },
+    {
+      "anugerah": "Anugerah Pendukung Seni",
+      "nama": "Klasik Nasional",
+      "nama_pentas": "",
+      "tahun": 2006,
+      "bidang_kategori": "Media/Wartawan"
+    },
+    {
+      "anugerah": "Anugerah Pendukung Seni",
+      "nama": "Bahagian Sekolah, Kementerian Pelajaran Malaysia",
+      "nama_pentas": "",
+      "tahun": 2006,
+      "bidang_kategori": "Sektor Awam"
+    },
+    {
+      "anugerah": "Anugerah Pendukung Seni",
+      "nama": "The Actors Studio",
+      "nama_pentas": "",
+      "tahun": 2006,
+      "bidang_kategori": "Sektor Swasta"
+    },
+    {
+      "anugerah": "Anugerah Pendukung Seni",
+      "nama": "Digi Telecomunication Sdn Bhd",
+      "nama_pentas": "",
+      "tahun": 2006,
+      "bidang_kategori": "Sektor Korporat"
+    },
+    {
+      "anugerah": "Anugerah Pendukung Seni",
+      "nama": "Datin Paduka Raja Fuziah Tun Uda",
+      "nama_pentas": "",
+      "tahun": 2009,
+      "bidang_kategori": "Individu"
+    },
+    {
+      "anugerah": "Anugerah Pendukung Seni",
+      "nama": "Berita Harian",
+      "nama_pentas": "",
+      "tahun": 2009,
+      "bidang_kategori": "Media/Wartawan"
+    },
+    {
+      "anugerah": "Anugerah Pendukung Seni",
+      "nama": "Persatuan Seni Khat Kebangsaan",
+      "nama_pentas": "",
+      "tahun": 2009,
+      "bidang_kategori": "NGO"
+    },
+    {
+      "anugerah": "Anugerah Pendukung Seni",
+      "nama": "Dewan Bandaraya Kuala Lumpur",
+      "nama_pentas": "",
+      "tahun": 2009,
+      "bidang_kategori": "Sektor Awam"
+    },
+    {
+      "anugerah": "Anugerah Pendukung Seni",
+      "nama": "Permodalan Nasional Berhad",
+      "nama_pentas": "",
+      "tahun": 2009,
+      "bidang_kategori": "Sektor Swasta"
+    },
+    {
+      "anugerah": "Anugerah Pendukung Seni",
+      "nama": "Radio Televisyen Malaysia",
+      "nama_pentas": "",
+      "tahun": 2024,
+      "bidang_kategori": "Media"
+    },
+    {
+      "anugerah": "Anugerah Pendukung Seni",
+      "nama": "Yayasan Hasanah",
+      "nama_pentas": "",
+      "tahun": 2024,
+      "bidang_kategori": "Korporat"
+    },
+    {
+      "anugerah": "Anugerah Pendukung Seni",
+      "nama": "The Temple of Fine Arts",
+      "nama_pentas": "",
+      "tahun": 2024,
+      "bidang_kategori": "NGO"
+    },
+    {
+      "anugerah": "Anugerah Bakat Muda",
+      "nama": "Chuah Chong Yong",
+      "nama_pentas": "Chuah Chong Yong",
+      "tahun": 2006,
+      "bidang_kategori": "Seni tampak (Seni lukis)"
+    },
+    {
+      "anugerah": "Anugerah Bakat Muda",
+      "nama": "Mohd Faizal Ramli",
+      "nama_pentas": "Mohd Faizal Ramli",
+      "tahun": 2006,
+      "bidang_kategori": "Seni tampak (Seni arca)"
+    },
+    {
+      "anugerah": "Anugerah Bakat Muda",
+      "nama": "Shafirul Azmi Suhaimi",
+      "nama_pentas": "Shafirul Azmi Suhaimi",
+      "tahun": 2006,
+      "bidang_kategori": "Seni tari (Koreografer)"
+    },
+    {
+      "anugerah": "Anugerah Bakat Muda",
+      "nama": "Zamzuriah Zahari",
+      "nama_pentas": "Zamzuriah Zahari",
+      "tahun": 2006,
+      "bidang_kategori": "Seni tari (Penari)"
+    },
+    {
+      "anugerah": "Anugerah Bakat Muda",
+      "nama": "Azlan Abu Hassan",
+      "nama_pentas": "Azlan Abu Hassan",
+      "tahun": 2006,
+      "bidang_kategori": "Seni muzik (Pencipta muzik)"
+    },
+    {
+      "anugerah": "Anugerah Bakat Muda",
+      "nama": "Jason Voon",
+      "nama_pentas": "Jason Voon",
+      "tahun": 2006,
+      "bidang_kategori": "Seni muzik (Penggubah muzik)"
+    },
+    {
+      "anugerah": "Anugerah Bakat Muda",
+      "nama": "Eric Lee Yin Fah",
+      "nama_pentas": "Eric Lee Yin Fah",
+      "tahun": 2006,
+      "bidang_kategori": "Seni Muzik (Pengarah muzik)"
+    },
+    {
+      "anugerah": "Anugerah Bakat Muda",
+      "nama": "Prakash Kandasamy",
+      "nama_pentas": "Prakash Kandasamy",
+      "tahun": 2006,
+      "bidang_kategori": "Seni muzik (Pemuzik)"
+    },
+    {
+      "anugerah": "Anugerah Bakat Muda",
+      "nama": "Mohd Faisal Musa",
+      "nama_pentas": "Faisal Tehrani",
+      "tahun": 2006,
+      "bidang_kategori": "Seni teater (Penulis skrip)"
+    },
+    {
+      "anugerah": "Anugerah Bakat Muda",
+      "nama": "Gavin Yap",
+      "nama_pentas": "Gavin Yap",
+      "tahun": 2006,
+      "bidang_kategori": "Seni teater (Pengarah)"
+    },
+    {
+      "anugerah": "Anugerah Bakat Muda",
+      "nama": "Juhara Ayob",
+      "nama_pentas": "Juhara Ayob",
+      "tahun": 2006,
+      "bidang_kategori": "Seni teater (Pelakon)"
+    },
+    {
+      "anugerah": "Anugerah Bakat Muda",
+      "nama": "Ee Chee Wei",
+      "nama_pentas": "Ee Chee Wei",
+      "tahun": 2006,
+      "bidang_kategori": "Seni teater (Penata cahaya)"
+    },
+    {
+      "anugerah": "Anugerah Bakat Muda",
+      "nama": "A Aris A Kadir",
+      "nama_pentas": "A Aris A Kadir",
+      "tahun": 2009,
+      "bidang_kategori": "Seni tari (Koreografer)"
+    },
+    {
+      "anugerah": "Anugerah Bakat Muda",
+      "nama": "Dr Dhanya Thurairajah",
+      "nama_pentas": "Dr Dhanya Thurairajah",
+      "tahun": 2009,
+      "bidang_kategori": "Seni tari (Penari)"
+    },
+    {
+      "anugerah": "Anugerah Bakat Muda",
+      "nama": "Lim Fang Yee",
+      "nama_pentas": "Lim Fang Yee",
+      "tahun": 2009,
+      "bidang_kategori": "Seni muzik (Pencipta muzik)"
+    },
+    {
+      "anugerah": "Anugerah Bakat Muda",
+      "nama": "Genervie Kam Shi Ling",
+      "nama_pentas": "Genervie Kam",
+      "tahun": 2009,
+      "bidang_kategori": "Seni muzik (Penggubah muzik)"
+    },
+    {
+      "anugerah": "Anugerah Bakat Muda",
+      "nama": "Mohd Kamrulbahri Hussin",
+      "nama_pentas": "Kamrulbahri Hussin",
+      "tahun": 2009,
+      "bidang_kategori": "Seni Muzik (Pengarah muzik)"
+    },
+    {
+      "anugerah": "Anugerah Bakat Muda",
+      "nama": "John Ashley Thomas",
+      "nama_pentas": "John Ashley Thomas",
+      "tahun": 2009,
+      "bidang_kategori": "Seni muzik (Pemuzik)"
+    },
+    {
+      "anugerah": "Anugerah Bakat Muda",
+      "nama": "Siti Jasmina Ibrahim",
+      "nama_pentas": "Siti Jasmina Ibrahim",
+      "tahun": 2009,
+      "bidang_kategori": "Seni teater (Penulis skrip)"
+    },
+    {
+      "anugerah": "Anugerah Bakat Muda",
+      "nama": "Christopher Ling",
+      "nama_pentas": "Christopher Ling",
+      "tahun": 2009,
+      "bidang_kategori": "Seni teater (Pengarah)"
+    },
+    {
+      "anugerah": "Anugerah Bakat Muda",
+      "nama": "Gan Hui Yee",
+      "nama_pentas": "Gan Hui Yee",
+      "tahun": 2009,
+      "bidang_kategori": "Seni teater (Pelakon)"
+    },
+    {
+      "anugerah": "Anugerah Bakat Muda",
+      "nama": "Muhammad Hafiz Hussin",
+      "nama_pentas": "Muhammad Hafiz Hussin",
+      "tahun": 2009,
+      "bidang_kategori": "Seni teater (Penata cahaya)"
+    },
+    {
+      "anugerah": "Anugerah Bakat Muda",
+      "nama": "Caecar Chong",
+      "nama_pentas": "Caecar Chong",
+      "tahun": 2009,
+      "bidang_kategori": "Seni teater (Pereka set)"
+    },
+    {
+      "anugerah": "Anugerah Bakat Muda",
+      "nama": "Susyilawati Sulaiman",
+      "nama_pentas": "Susyilawati Sulaiman",
+      "tahun": 2009,
+      "bidang_kategori": "Seni visual (Kurator muda)"
+    },
+    {
+      "anugerah": "Anugerah Bakat Muda",
+      "nama": "Rachel Jenagaratnam",
+      "nama_pentas": "Rachel Jenagaratnam",
+      "tahun": 2009,
+      "bidang_kategori": "Seni visual (Penulis muda)"
+    },
+    {
+      "anugerah": "Anugerah Bakat Muda",
+      "nama": "Osman Ali",
+      "nama_pentas": "Osman Ali",
+      "tahun": 2009,
+      "bidang_kategori": "Seni filem (Pengarah)"
+    },
+    {
+      "anugerah": "Anugerah Bakat Muda",
+      "nama": "Farid Kamil Zahari",
+      "nama_pentas": "Farid Kamil",
+      "tahun": 2009,
+      "bidang_kategori": "Seni filem (Pelakon)"
+    }
+  ],
+  "meta": {
+    "title": "Senarai Penerima Anugerah Seni Negara Malaysia - Muat turun percuma",
+    "description": "Penerima Anugerah Seni Negara Malaysia mengikut kategori (Seniman Agung, Seniman Negara, Karyawan Seni, Pendukung Seni dan Bakat Muda) beserta tahun dan bidang seni. Mengandungi 94 rekod. Muat turun dalam format Excel, CSV, PDF.",
+    "seo_title": "Senarai Penerima Anugerah Seni Negara Malaysia | ListBase",
+    "seo_description": "Muat turun Senarai Penerima Anugerah Seni Negara Malaysia — 94 rekod. Tersedia dalam format Excel, CSV, PDF.",
+    "key_takeaways": [
+      "Mengandungi 94 rekod / 5 medan",
+      "Muat turun percuma dalam format Excel, CSV dan PDF",
+      "Sumber data: https://ms.wikipedia.org/wiki/Anugerah_Seni_Negara"
+    ]
+  }
+}

@@ -1,8 +1,8 @@
 {
   "lang": "ms",
-  "generated": "2026-12-11T02:21:37.486Z",
-  "total_datasets": 787,
-  "total_records": 570294,
+  "generated": "2026-12-14T02:37:28.220Z",
+  "total_datasets": 788,
+  "total_records": 570388,
   "categories": [
     {
       "id": "agriculture",
@@ -10,7 +10,7 @@
     },
     {
       "id": "culture",
-      "dataset_count": 51
+      "dataset_count": 52
     },
     {
       "id": "economy",
@@ -1424,6 +1424,32 @@
         "xlsx": {
           "name": "ms-pahang-surau_MS.xlsx",
           "size": 76710
+        }
+      }
+    },
+    {
+      "id": "ms-penerima-anugerah-seni-negara",
+      "name": "Senarai Penerima Anugerah Seni Negara Malaysia",
+      "category": "culture",
+      "record_count": 94,
+      "columns": [
+        "anugerah",
+        "nama",
+        "nama_pentas",
+        "tahun",
+        "bidang_kategori"
+      ],
+      "source": "https://ms.wikipedia.org/wiki/Anugerah_Seni_Negara",
+      "updated": "2026-12",
+      "size": 20490,
+      "files": {
+        "csv": {
+          "name": "ms-penerima-anugerah-seni-negara_MS.csv",
+          "size": 8589
+        },
+        "xlsx": {
+          "name": "ms-penerima-anugerah-seni-negara_MS.xlsx",
+          "size": 10439
         }
       }
     },
