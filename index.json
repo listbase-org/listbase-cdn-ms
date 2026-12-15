@@ -1,8 +1,8 @@
 {
   "lang": "ms",
-  "generated": "2026-12-14T02:37:52.245Z",
-  "total_datasets": 790,
-  "total_records": 570483,
+  "generated": "2026-12-15T02:23:33.809Z",
+  "total_datasets": 791,
+  "total_records": 570889,
   "categories": [
     {
       "id": "agriculture",
@@ -74,7 +74,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 17
+      "dataset_count": 18
     },
     {
       "id": "sports",
@@ -20054,6 +20054,31 @@
         "xlsx": {
           "name": "ms-kelahiran-hidup-negeri-tahunan_MS.xlsx",
           "size": 15459
+        }
+      }
+    },
+    {
+      "id": "ms-kematian-tahunan-negeri",
+      "name": "Kematian Tahunan mengikut Negeri (2000–2025)",
+      "category": "society",
+      "record_count": 406,
+      "columns": [
+        "negeri",
+        "tahun",
+        "bilangan_kematian",
+        "kadar_kematian_kasar_per_1000"
+      ],
+      "source": "https://data.gov.my/data-catalogue/deaths_state",
+      "updated": "2026-12",
+      "size": 58119,
+      "files": {
+        "csv": {
+          "name": "ms-kematian-tahunan-negeri_MS.csv",
+          "size": 12966
+        },
+        "xlsx": {
+          "name": "ms-kematian-tahunan-negeri_MS.xlsx",
+          "size": 15408
         }
       }
     },
