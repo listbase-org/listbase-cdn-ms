@@ -1,8 +1,8 @@
 {
   "lang": "ms",
-  "generated": "2026-12-15T02:23:33.809Z",
-  "total_datasets": 791,
-  "total_records": 570889,
+  "generated": "2026-12-16T02:20:09.350Z",
+  "total_datasets": 792,
+  "total_records": 570902,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "language",
@@ -6597,6 +6597,31 @@
         "xlsx": {
           "name": "ms-gempa-bumi_MS.xlsx",
           "size": 9867
+        }
+      }
+    },
+    {
+      "id": "ms-perang-melibatkan-malaysia",
+      "name": "Senarai Perang dan Konflik Melibatkan Malaysia",
+      "category": "history",
+      "record_count": 13,
+      "columns": [
+        "conflict",
+        "belligerent_1",
+        "belligerent_2",
+        "result"
+      ],
+      "source": "https://ms.wikipedia.org/wiki/Senarai_perang_melibatkan_Malaysia",
+      "updated": "2026-12",
+      "size": 6552,
+      "files": {
+        "csv": {
+          "name": "ms-perang-melibatkan-malaysia_MS.csv",
+          "size": 3610
+        },
+        "xlsx": {
+          "name": "ms-perang-melibatkan-malaysia_MS.xlsx",
+          "size": 8481
         }
       }
     },
