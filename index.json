@@ -1,8 +1,8 @@
 {
   "lang": "ms",
-  "generated": "2026-12-17T02:24:04.164Z",
-  "total_datasets": 793,
-  "total_records": 570926,
+  "generated": "2026-12-17T02:24:23.496Z",
+  "total_datasets": 794,
+  "total_records": 570943,
   "categories": [
     {
       "id": "agriculture",
@@ -78,7 +78,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "tech",
@@ -20625,6 +20625,33 @@
         "xlsx": {
           "name": "ms-pingat-malaysia-sukan-asia-mengikut-sukan_MS.xlsx",
           "size": 7541
+        }
+      }
+    },
+    {
+      "id": "ms-pingat-malaysia-sukan-komanwel-mengikut-sukan",
+      "name": "Pingat Malaysia di Sukan Komanwel mengikut sukan",
+      "category": "sports",
+      "record_count": 17,
+      "columns": [
+        "sport",
+        "rank",
+        "gold",
+        "silver",
+        "bronze",
+        "total"
+      ],
+      "source": "https://ms.wikipedia.org/wiki/Malaysia_di_Sukan_Komanwel",
+      "updated": "2026-12",
+      "size": 4093,
+      "files": {
+        "csv": {
+          "name": "ms-pingat-malaysia-sukan-komanwel-mengikut-sukan_MS.csv",
+          "size": 615
+        },
+        "xlsx": {
+          "name": "ms-pingat-malaysia-sukan-komanwel-mengikut-sukan_MS.xlsx",
+          "size": 7310
         }
       }
     },
