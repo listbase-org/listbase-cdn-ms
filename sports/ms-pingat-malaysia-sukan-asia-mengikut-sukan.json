@@ -1,0 +1,248 @@
+{
+  "id": "ms-pingat-malaysia-sukan-asia-mengikut-sukan",
+  "name": "Pingat Malaysia di Sukan Asia mengikut sukan",
+  "title": "Pingat Malaysia di Sukan Asia mengikut sukan",
+  "description": "Jumlah pingat emas, perak dan gangsa yang dimenangi Malaysia di Sukan Asia mengikut jenis sukan, beserta kedudukan Malaysia dalam setiap sukan.",
+  "category": "sports",
+  "source": "https://ms.wikipedia.org/wiki/Malaysia_di_Sukan_Asia",
+  "source_url": "https://ms.wikipedia.org/wiki/Malaysia_di_Sukan_Asia",
+  "updated": "2026-12",
+  "record_count": 24,
+  "columns": [
+    {
+      "key": "sport",
+      "label": "Sport",
+      "type": "string"
+    },
+    {
+      "key": "rank",
+      "label": "Rank",
+      "type": "number"
+    },
+    {
+      "key": "gold",
+      "label": "Gold",
+      "type": "number"
+    },
+    {
+      "key": "silver",
+      "label": "Silver",
+      "type": "number"
+    },
+    {
+      "key": "bronze",
+      "label": "Bronze",
+      "type": "number"
+    },
+    {
+      "key": "total",
+      "label": "Total",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "sport": "Badminton",
+      "rank": 5,
+      "gold": 6,
+      "silver": 6,
+      "bronze": 19,
+      "total": 31
+    },
+    {
+      "sport": "Bina badan",
+      "rank": 12,
+      "gold": 0,
+      "silver": 2,
+      "bronze": 0,
+      "total": 2
+    },
+    {
+      "sport": "Bola sepak",
+      "rank": 16,
+      "gold": 0,
+      "silver": 0,
+      "bronze": 1,
+      "total": 1
+    },
+    {
+      "sport": "Boling",
+      "rank": 3,
+      "gold": 12,
+      "silver": 13,
+      "bronze": 7,
+      "total": 32
+    },
+    {
+      "sport": "E-sukan",
+      "rank": 5,
+      "gold": 0,
+      "silver": 1,
+      "bronze": 1,
+      "total": 2
+    },
+    {
+      "sport": "Ekuestrian",
+      "rank": 10,
+      "gold": 1,
+      "silver": 4,
+      "bronze": 6,
+      "total": 11
+    },
+    {
+      "sport": "Gimnastik",
+      "rank": 12,
+      "gold": 0,
+      "silver": 1,
+      "bronze": 1,
+      "total": 2
+    },
+    {
+      "sport": "Hoki padang",
+      "rank": 6,
+      "gold": 0,
+      "silver": 2,
+      "bronze": 6,
+      "total": 8
+    },
+    {
+      "sport": "Karate",
+      "rank": 3,
+      "gold": 9,
+      "silver": 9,
+      "bronze": 16,
+      "total": 34
+    },
+    {
+      "sport": "Lumba basikal",
+      "rank": 9,
+      "gold": 4,
+      "silver": 6,
+      "bronze": 8,
+      "total": 18
+    },
+    {
+      "sport": "Lumba layar",
+      "rank": 7,
+      "gold": 5,
+      "silver": 9,
+      "bronze": 7,
+      "total": 21
+    },
+    {
+      "sport": "Memanah",
+      "rank": 10,
+      "gold": 0,
+      "silver": 1,
+      "bronze": 2,
+      "total": 3
+    },
+    {
+      "sport": "Menembak",
+      "rank": 22,
+      "gold": 0,
+      "silver": 3,
+      "bronze": 3,
+      "total": 6
+    },
+    {
+      "sport": "Olahraga",
+      "rank": 16,
+      "gold": 7,
+      "silver": 6,
+      "bronze": 17,
+      "total": 30
+    },
+    {
+      "sport": "Pencak silat",
+      "rank": 3,
+      "gold": 0,
+      "silver": 4,
+      "bronze": 4,
+      "total": 8
+    },
+    {
+      "sport": "Renang",
+      "rank": 11,
+      "gold": 1,
+      "silver": 5,
+      "bronze": 3,
+      "total": 9
+    },
+    {
+      "sport": "Sepak takraw",
+      "rank": 3,
+      "gold": 4,
+      "silver": 10,
+      "bronze": 5,
+      "total": 19
+    },
+    {
+      "sport": "Skuasy",
+      "rank": 1,
+      "gold": 14,
+      "silver": 7,
+      "bronze": 10,
+      "total": 31
+    },
+    {
+      "sport": "Sukan kiu",
+      "rank": 9,
+      "gold": 1,
+      "silver": 3,
+      "bronze": 0,
+      "total": 4
+    },
+    {
+      "sport": "Taekwondo",
+      "rank": 16,
+      "gold": 0,
+      "silver": 2,
+      "bronze": 7,
+      "total": 9
+    },
+    {
+      "sport": "Tenis",
+      "rank": 17,
+      "gold": 0,
+      "silver": 0,
+      "bronze": 1,
+      "total": 1
+    },
+    {
+      "sport": "Terjun",
+      "rank": 7,
+      "gold": 0,
+      "silver": 9,
+      "bronze": 21,
+      "total": 30
+    },
+    {
+      "sport": "Tinju",
+      "rank": 25,
+      "gold": 0,
+      "silver": 0,
+      "bronze": 4,
+      "total": 4
+    },
+    {
+      "sport": "Wusyu",
+      "rank": 6,
+      "gold": 3,
+      "silver": 2,
+      "bronze": 5,
+      "total": 10
+    }
+  ],
+  "meta": {
+    "title": "Pingat Malaysia di Sukan Asia mengikut sukan - Muat turun percuma",
+    "description": "Jumlah pingat emas, perak dan gangsa yang dimenangi Malaysia di Sukan Asia mengikut jenis sukan, beserta kedudukan Malaysia dalam setiap sukan. Mengandungi 24 rekod. Muat turun dalam format Excel, CSV, PDF.",
+    "seo_title": "Pingat Malaysia di Sukan Asia mengikut sukan | ListBase",
+    "seo_description": "Muat turun Pingat Malaysia di Sukan Asia mengikut sukan — 24 rekod. Tersedia dalam format Excel, CSV, PDF.",
+    "key_takeaways": [
+      "Mengandungi 24 rekod / 6 medan",
+      "Muat turun percuma dalam format Excel, CSV dan PDF",
+      "Sumber data: https://ms.wikipedia.org/wiki/Malaysia_di_Sukan_Asia"
+    ]
+  }
+}

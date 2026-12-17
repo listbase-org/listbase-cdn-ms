@@ -1,8 +1,8 @@
 {
   "lang": "ms",
-  "generated": "2026-12-16T02:20:09.350Z",
-  "total_datasets": 792,
-  "total_records": 570902,
+  "generated": "2026-12-17T02:24:04.164Z",
+  "total_datasets": 793,
+  "total_records": 570926,
   "categories": [
     {
       "id": "agriculture",
@@ -78,7 +78,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "tech",
@@ -20598,6 +20598,33 @@
         "xlsx": {
           "name": "ms-piala-malaysia-final_MS.xlsx",
           "size": 10205
+        }
+      }
+    },
+    {
+      "id": "ms-pingat-malaysia-sukan-asia-mengikut-sukan",
+      "name": "Pingat Malaysia di Sukan Asia mengikut sukan",
+      "category": "sports",
+      "record_count": 24,
+      "columns": [
+        "sport",
+        "rank",
+        "gold",
+        "silver",
+        "bronze",
+        "total"
+      ],
+      "source": "https://ms.wikipedia.org/wiki/Malaysia_di_Sukan_Asia",
+      "updated": "2026-12",
+      "size": 4953,
+      "files": {
+        "csv": {
+          "name": "ms-pingat-malaysia-sukan-asia-mengikut-sukan_MS.csv",
+          "size": 833
+        },
+        "xlsx": {
+          "name": "ms-pingat-malaysia-sukan-asia-mengikut-sukan_MS.xlsx",
+          "size": 7541
         }
       }
     },
