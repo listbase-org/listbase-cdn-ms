@@ -1,0 +1,196 @@
+{
+  "id": "ms-stesen-televisyen",
+  "name": "Senarai Stesen Televisyen Terestrial Digital (MYTV) di Malaysia",
+  "title": "Senarai Stesen Televisyen Terestrial Digital (MYTV) di Malaysia",
+  "description": "Senarai saluran televisyen terestrial digital percuma di Malaysia berserta nombor saluran logik (LCN), tarikh pelancaran, waktu siaran dan bahasa pengaturcaraan.",
+  "category": "tech",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 15,
+  "columns": [
+    {
+      "key": "channel_name",
+      "label": "Channel Name",
+      "type": "string"
+    },
+    {
+      "key": "lcn",
+      "label": "Lcn",
+      "type": "string"
+    },
+    {
+      "key": "launch_date",
+      "label": "Launch Date",
+      "type": "string"
+    },
+    {
+      "key": "broadcast_hours",
+      "label": "Broadcast Hours",
+      "type": "string"
+    },
+    {
+      "key": "languages",
+      "label": "Languages",
+      "type": "string"
+    },
+    {
+      "key": "availability",
+      "label": "Availability",
+      "type": "string"
+    },
+    {
+      "key": "operator_group",
+      "label": "Operator Group",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "channel_name": "TV1",
+      "lcn": "101 HD",
+      "launch_date": "28 Disember 1963",
+      "broadcast_hours": "24 jam",
+      "languages": "Melayu dan Inggeris",
+      "availability": "Seluruh negara",
+      "operator_group": "Penyiar televisyen awam kebangsaan Malaysia"
+    },
+    {
+      "channel_name": "TV2",
+      "lcn": "102 HD",
+      "launch_date": "17 November 1969",
+      "broadcast_hours": "24 jam",
+      "languages": "Melayu , Inggeris , Cina (Mandarin) , India (Hindi, Tamil dan Telugu) , Korea , Filipino dan Turki",
+      "availability": "Seluruh negara",
+      "operator_group": "Penyiar televisyen awam kebangsaan Malaysia"
+    },
+    {
+      "channel_name": "OKEY",
+      "lcn": "110 HD",
+      "launch_date": "21 Mac 2018",
+      "broadcast_hours": "24 jam",
+      "languages": "Melayu , Inggeris , Cina (Mandarin) , Indonesia , India (Tamil) , Iban (Bumiputera Sarawak) , Kadazandusun (Bumiputera Sabah) , Bajau",
+      "availability": "Seluruh negara",
+      "operator_group": "Penyiar televisyen awam kebangsaan Malaysia"
+    },
+    {
+      "channel_name": "Sukan+",
+      "lcn": "111 HD",
+      "launch_date": "1 April 2021",
+      "broadcast_hours": "24 jam",
+      "languages": "Melayu dan Inggeris",
+      "availability": "Seluruh negara",
+      "operator_group": "Penyiar televisyen awam kebangsaan Malaysia"
+    },
+    {
+      "channel_name": "Berita RTM",
+      "lcn": "123 HD",
+      "launch_date": "25 Jun 2020",
+      "broadcast_hours": "24 jam",
+      "languages": "Melayu , Inggeris , Cina (Mandarin) , Tamil , Iban (Bumiputera Sarawak) , Kadazandusun (Bumiputera Sabah) dan Bajau",
+      "availability": "Seluruh negara",
+      "operator_group": "Penyiar televisyen awam kebangsaan Malaysia"
+    },
+    {
+      "channel_name": "TVS",
+      "lcn": "122 HD",
+      "launch_date": "10 Oktober 2020",
+      "broadcast_hours": "24 jam",
+      "languages": "Melayu , Inggeris , Iban , Cina (Mandarin) , Filipino , Thai dan Indonesia",
+      "availability": "Seluruh negara",
+      "operator_group": "Wilayah Sarawak"
+    },
+    {
+      "channel_name": "TV3",
+      "lcn": "103 HD",
+      "launch_date": "1 Jun 1984",
+      "broadcast_hours": "24 jam",
+      "languages": "Melayu , Inggeris , India (Hindi) , Indonesia dan Korea",
+      "availability": "Seluruh negara",
+      "operator_group": "Penyiar televisyen swasta"
+    },
+    {
+      "channel_name": "DidikTV KPM",
+      "lcn": "107",
+      "launch_date": "17 Februari 2021",
+      "broadcast_hours": "24 jam",
+      "languages": "Inggeris dan Melayu",
+      "availability": "Seluruh negara",
+      "operator_group": "Penyiar televisyen swasta"
+    },
+    {
+      "channel_name": "8TV",
+      "lcn": "108",
+      "launch_date": "8 Januari 2004",
+      "broadcast_hours": "24 jam",
+      "languages": "Cina (Mandarin, Hokkien dan Kantonis)",
+      "availability": "Seluruh negara",
+      "operator_group": "Penyiar televisyen swasta"
+    },
+    {
+      "channel_name": "TV9",
+      "lcn": "109",
+      "launch_date": "22 April 2006",
+      "broadcast_hours": "24 jam",
+      "languages": "Melayu",
+      "availability": "Seluruh negara",
+      "operator_group": "Penyiar televisyen swasta"
+    },
+    {
+      "channel_name": "Hankuk TV",
+      "lcn": "104 HD",
+      "launch_date": "16 Februari 2026",
+      "broadcast_hours": "7:00 pagi – 1:00 tengah hari 2:00 – 6:00 petang 7:00 malam – 12:00 tengah malam",
+      "languages": "Inggeris , Korea dan Melayu",
+      "availability": "Seluruh negara",
+      "operator_group": "Penyiar televisyen swasta"
+    },
+    {
+      "channel_name": "Bernama TV",
+      "lcn": "121 HD",
+      "launch_date": "28 Februari 2008",
+      "broadcast_hours": "24 jam",
+      "languages": "Melayu , Inggeris , Cina (Mandarin) dan India (Tamil)",
+      "availability": "Seluruh negara",
+      "operator_group": "Penyiar televisyen percuma yang lain"
+    },
+    {
+      "channel_name": "TV AlHijrah",
+      "lcn": "114 HD",
+      "launch_date": "7 Disember 2010",
+      "broadcast_hours": "24 jam",
+      "languages": "Melayu , Inggeris dan Arab",
+      "availability": "Seluruh negara",
+      "operator_group": "Penyiar televisyen percuma yang lain"
+    },
+    {
+      "channel_name": "Russia Today (RT)",
+      "lcn": "124 HD",
+      "launch_date": "11 Disember 2026",
+      "broadcast_hours": "24 jam",
+      "languages": "Inggeris",
+      "availability": "Seluruh negara",
+      "operator_group": "Penyiar televisyen percuma yang lain"
+    },
+    {
+      "channel_name": "SIARA TV",
+      "lcn": "200 HD",
+      "launch_date": "20 Julai 2026",
+      "broadcast_hours": "24 jam",
+      "languages": "Melayu dan Inggeris",
+      "availability": "Seluruh negara",
+      "operator_group": "Penyiar televisyen percuma yang lain"
+    }
+  ],
+  "meta": {
+    "title": "Senarai Stesen Televisyen Terestrial Digital (MYTV) di Malaysia - Muat turun percuma",
+    "description": "Senarai saluran televisyen terestrial digital percuma di Malaysia berserta nombor saluran logik (LCN), tarikh pelancaran, waktu siaran dan bahasa pengaturcaraan. Mengandungi 15 rekod. Muat turun dalam format Excel, CSV, PDF.",
+    "seo_title": "Senarai Stesen Televisyen Terestrial Digital (MYTV) di Malaysia | ListBase",
+    "seo_description": "Muat turun Senarai Stesen Televisyen Terestrial Digital (MYTV) di Malaysia — 15 rekod. Tersedia dalam format Excel, CSV, PDF.",
+    "key_takeaways": [
+      "Mengandungi 15 rekod / 7 medan",
+      "Muat turun percuma dalam format Excel, CSV dan PDF",
+      "Sumber data: open data"
+    ]
+  }
+}

@@ -1,8 +1,8 @@
 {
   "lang": "ms",
-  "generated": "2026-12-17T02:24:23.496Z",
-  "total_datasets": 794,
-  "total_records": 570943,
+  "generated": "2026-12-18T02:17:29.248Z",
+  "total_datasets": 795,
+  "total_records": 570958,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "tech",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "time",
@@ -21019,6 +21019,34 @@
         "xlsx": {
           "name": "ms-persatuan-radio-amatur_MS.xlsx",
           "size": 8480
+        }
+      }
+    },
+    {
+      "id": "ms-stesen-televisyen",
+      "name": "Senarai Stesen Televisyen Terestrial Digital (MYTV) di Malaysia",
+      "category": "tech",
+      "record_count": 15,
+      "columns": [
+        "channel_name",
+        "lcn",
+        "launch_date",
+        "broadcast_hours",
+        "languages",
+        "availability",
+        "operator_group"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 6711,
+      "files": {
+        "csv": {
+          "name": "ms-stesen-televisyen_MS.csv",
+          "size": 2395
+        },
+        "xlsx": {
+          "name": "ms-stesen-televisyen_MS.xlsx",
+          "size": 7910
         }
       }
     },
