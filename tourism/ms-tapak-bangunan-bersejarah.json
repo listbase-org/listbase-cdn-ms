@@ -1,0 +1,208 @@
+{
+  "id": "ms-tapak-bangunan-bersejarah",
+  "name": "Tapak dan Bangunan Bersejarah di Malaysia",
+  "title": "Tapak dan Bangunan Bersejarah di Malaysia",
+  "description": "Senarai tapak dan bangunan bersejarah utama di Malaysia mengikut negeri, jenis binaan, daerah serta keterangan ringkas.",
+  "category": "tourism",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 19,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "type",
+      "label": "Type",
+      "type": "string"
+    },
+    {
+      "key": "address",
+      "label": "Address",
+      "type": "string"
+    },
+    {
+      "key": "district",
+      "label": "District",
+      "type": "string"
+    },
+    {
+      "key": "state",
+      "label": "State",
+      "type": "string"
+    },
+    {
+      "key": "notes",
+      "label": "Notes",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Bangunan Sultan Abdul Samad",
+      "type": "Bangunan Bersejarah",
+      "address": "",
+      "district": "Kuala Lumpur",
+      "state": "Wilayah Persekutuan Kuala Lumpur",
+      "notes": "Bangunan ini dibina atas teknik reka bentuk Melayu dan Inggeris . Nama bangunan ini diambil daripada Sultan Selangor ke 4, Sultan Abdul Samad yang merupakan Sultan Selangor yang pertama menerima pengaruh British di negeri Selangor . Ketika ini Kuala Lumpur berada di bawah Selangor dan juga ibu negeri Selangor sehinggalah diberikan kepada kerajaan persekutuan pada tahun 1960 an."
+    },
+    {
+      "name": "Muzium Negara",
+      "type": "Muzium",
+      "address": "",
+      "district": "Kuala Lumpur",
+      "state": "Wilayah Persekutuan Kuala Lumpur",
+      "notes": "Muzium Negara sebelum ini dikenali sebagai Muzium Selangor yang direka oleh Jabatan Muzium ketika itu. Namun Muzium Selangor itu musnah akibat ancaman tentera Jepun ketika menyerang Kuala Lumpur . Kemudian Muzium itu dibina semula dan diberi nama Muzium Negara sekitar tahun 1960 an."
+    },
+    {
+      "name": "Tugu Negara",
+      "type": "Monumen",
+      "address": "",
+      "district": "Kuala Lumpur",
+      "state": "Wilayah Persekutuan Kuala Lumpur",
+      "notes": "Tugu Negara yang berada di Kuala Lumpur ini melambangkan semangat juang pahlawan negara menuju ke arah kemerdekaan."
+    },
+    {
+      "name": "Tempat Melihat Anak Bulan",
+      "type": "",
+      "address": "",
+      "district": "",
+      "state": "Selangor",
+      "notes": ""
+    },
+    {
+      "name": "Makam Sultan Salehudin",
+      "type": "Makam Sultan",
+      "address": "",
+      "district": "",
+      "state": "Selangor",
+      "notes": ""
+    },
+    {
+      "name": "Makam Sultan Ibrahim",
+      "type": "Makam Sultan",
+      "address": "",
+      "district": "",
+      "state": "Selangor",
+      "notes": ""
+    },
+    {
+      "name": "Makam Sultan Mahmud",
+      "type": "Makam Sultan",
+      "address": "",
+      "district": "",
+      "state": "Selangor",
+      "notes": ""
+    },
+    {
+      "name": "Tangga Seratus",
+      "type": "Monumen",
+      "address": "",
+      "district": "",
+      "state": "Selangor",
+      "notes": ""
+    },
+    {
+      "name": "Batu Hampar",
+      "type": "",
+      "address": "",
+      "district": "",
+      "state": "Selangor",
+      "notes": ""
+    },
+    {
+      "name": "Telaga Tujuh",
+      "type": "",
+      "address": "",
+      "district": "",
+      "state": "Selangor",
+      "notes": ""
+    },
+    {
+      "name": "Perigi Beracun",
+      "type": "",
+      "address": "",
+      "district": "",
+      "state": "Selangor",
+      "notes": ""
+    },
+    {
+      "name": "Istana Jugra",
+      "type": "Masjid Lama",
+      "address": "",
+      "district": "Kuala Langat",
+      "state": "Selangor",
+      "notes": ""
+    },
+    {
+      "name": "Pusat Arkeologi Sungai Batu",
+      "type": "Muzium",
+      "address": "Sungai Batu",
+      "district": "Merbok",
+      "state": "Kedah",
+      "notes": ""
+    },
+    {
+      "name": "Kota Kuala Kedah",
+      "type": "Muzium",
+      "address": "",
+      "district": "Kuala Kedah",
+      "state": "Kedah",
+      "notes": ""
+    },
+    {
+      "name": "Tapak Tinggalan Istana Lubuk Pusing",
+      "type": "Tapak Tinggalan",
+      "address": "",
+      "district": "Merbok",
+      "state": "Kedah",
+      "notes": "Istana ini telah dimusnahkan oleh tentera Jepun semasa Perang Dunia Ke-dua"
+    },
+    {
+      "name": "Istana Anak Bukit",
+      "type": "",
+      "address": "",
+      "district": "Kuala Kedah",
+      "state": "Kedah",
+      "notes": ""
+    },
+    {
+      "name": "Istana Sepachendera",
+      "type": "Bangunan Lama",
+      "address": "Jalan Kampung Baru",
+      "district": "Alor Setar",
+      "state": "Kedah",
+      "notes": ""
+    },
+    {
+      "name": "Pusat Arkeologi Lebah Bujang",
+      "type": "Muzium",
+      "address": "Lembah Bujang",
+      "district": "Merbok",
+      "state": "Kedah",
+      "notes": ""
+    },
+    {
+      "name": "Istana Jahar",
+      "type": "Muzium",
+      "address": "Bandar Kota Bharu",
+      "district": "Kota Bharu",
+      "state": "Kelantan",
+      "notes": ""
+    }
+  ],
+  "meta": {
+    "title": "Tapak dan Bangunan Bersejarah di Malaysia - Muat turun percuma",
+    "description": "Senarai tapak dan bangunan bersejarah utama di Malaysia mengikut negeri, jenis binaan, daerah serta keterangan ringkas. Mengandungi 19 rekod. Muat turun dalam format Excel, CSV, PDF.",
+    "seo_title": "Tapak dan Bangunan Bersejarah di Malaysia | ListBase",
+    "seo_description": "Muat turun Tapak dan Bangunan Bersejarah di Malaysia — 19 rekod. Tersedia dalam format Excel, CSV, PDF.",
+    "key_takeaways": [
+      "Mengandungi 19 rekod / 6 medan",
+      "Muat turun percuma dalam format Excel, CSV dan PDF",
+      "Sumber data: open data"
+    ]
+  }
+}

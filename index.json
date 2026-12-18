@@ -1,8 +1,8 @@
 {
   "lang": "ms",
-  "generated": "2026-12-18T02:17:29.248Z",
-  "total_datasets": 795,
-  "total_records": 570958,
+  "generated": "2026-12-18T02:17:37.375Z",
+  "total_datasets": 796,
+  "total_records": 570977,
   "categories": [
     {
       "id": "agriculture",
@@ -90,7 +90,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "transport",
@@ -22028,6 +22028,33 @@
         "xlsx": {
           "name": "ms-program-pengalaman-homestay-negeri_MS.xlsx",
           "size": 27794
+        }
+      }
+    },
+    {
+      "id": "ms-tapak-bangunan-bersejarah",
+      "name": "Tapak dan Bangunan Bersejarah di Malaysia",
+      "category": "tourism",
+      "record_count": 19,
+      "columns": [
+        "name",
+        "type",
+        "address",
+        "district",
+        "state",
+        "notes"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 5767,
+      "files": {
+        "csv": {
+          "name": "ms-tapak-bangunan-bersejarah_MS.csv",
+          "size": 2112
+        },
+        "xlsx": {
+          "name": "ms-tapak-bangunan-bersejarah_MS.xlsx",
+          "size": 7929
         }
       }
     },
