@@ -1,8 +1,8 @@
 {
   "lang": "ms",
-  "generated": "2026-12-19T02:37:01.144Z",
-  "total_datasets": 797,
-  "total_records": 570991,
+  "generated": "2026-12-19T02:37:12.711Z",
+  "total_datasets": 798,
+  "total_records": 571021,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "music",
@@ -7241,6 +7241,29 @@
         "xlsx": {
           "name": "ms-hakim-mahkamah-persekutuan_MS.xlsx",
           "size": 7619
+        }
+      }
+    },
+    {
+      "id": "ms-hakim-mahkamah-rayuan",
+      "name": "Senarai Hakim Mahkamah Rayuan Malaysia",
+      "category": "law",
+      "record_count": 30,
+      "columns": [
+        "judge",
+        "appointment_date"
+      ],
+      "source": "https://ms.wikipedia.org/wiki/Mahkamah_Rayuan_Malaysia",
+      "updated": "2026-12",
+      "size": 4073,
+      "files": {
+        "csv": {
+          "name": "ms-hakim-mahkamah-rayuan_MS.csv",
+          "size": 1141
+        },
+        "xlsx": {
+          "name": "ms-hakim-mahkamah-rayuan_MS.xlsx",
+          "size": 7498
         }
       }
     },
