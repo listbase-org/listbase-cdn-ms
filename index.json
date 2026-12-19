@@ -1,8 +1,8 @@
 {
   "lang": "ms",
-  "generated": "2026-12-18T02:17:37.375Z",
-  "total_datasets": 796,
-  "total_records": 570977,
+  "generated": "2026-12-19T02:37:01.144Z",
+  "total_datasets": 797,
+  "total_records": 570991,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "music",
@@ -7216,6 +7216,31 @@
         "xlsx": {
           "name": "ms-banduan-negeri_MS.xlsx",
           "size": 12772
+        }
+      }
+    },
+    {
+      "id": "ms-hakim-mahkamah-persekutuan",
+      "name": "Senarai Hakim Mahkamah Persekutuan Malaysia",
+      "category": "law",
+      "record_count": 14,
+      "columns": [
+        "judge",
+        "appointed",
+        "tenure",
+        "previous_senior_judicial_role"
+      ],
+      "source": "https://ms.wikipedia.org/wiki/Mahkamah_Persekutuan_Malaysia",
+      "updated": "2026-12",
+      "size": 5636,
+      "files": {
+        "csv": {
+          "name": "ms-hakim-mahkamah-persekutuan_MS.csv",
+          "size": 2535
+        },
+        "xlsx": {
+          "name": "ms-hakim-mahkamah-persekutuan_MS.xlsx",
+          "size": 7619
         }
       }
     },
