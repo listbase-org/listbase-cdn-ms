@@ -1,12 +1,12 @@
 {
   "lang": "ms",
-  "generated": "2026-12-19T02:37:12.711Z",
-  "total_datasets": 798,
-  "total_records": 571021,
+  "generated": "2026-12-20T02:27:03.135Z",
+  "total_datasets": 799,
+  "total_records": 571029,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "culture",
@@ -388,6 +388,31 @@
         "xlsx": {
           "name": "ms-pengeluaran-tanaman-daerah-2017_MS.xlsx",
           "size": 273692
+        }
+      }
+    },
+    {
+      "id": "ms-peringkat-tumbesaran-padi-keperluan-air",
+      "name": "Peringkat Tumbesaran Padi dan Keperluan Air",
+      "category": "agriculture",
+      "record_count": 8,
+      "columns": [
+        "days_after_sowing",
+        "growth_stage",
+        "water_requirement",
+        "water_level_cm"
+      ],
+      "source": "https://ms.wikipedia.org/wiki/Padi",
+      "updated": "2026-12",
+      "size": 2859,
+      "files": {
+        "csv": {
+          "name": "ms-peringkat-tumbesaran-padi-keperluan-air_MS.csv",
+          "size": 421
+        },
+        "xlsx": {
+          "name": "ms-peringkat-tumbesaran-padi-keperluan-air_MS.xlsx",
+          "size": 7037
         }
       }
     },

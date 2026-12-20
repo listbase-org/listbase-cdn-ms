@@ -1,0 +1,94 @@
+{
+  "id": "ms-peringkat-tumbesaran-padi-keperluan-air",
+  "name": "Peringkat Tumbesaran Padi dan Keperluan Air",
+  "title": "Peringkat Tumbesaran Padi dan Keperluan Air",
+  "description": "Peringkat tumbesaran padi mengikut hari selepas tabur, tahap keperluan air dan paras air di sawah.",
+  "category": "agriculture",
+  "source": "https://ms.wikipedia.org/wiki/Padi",
+  "source_url": "https://ms.wikipedia.org/wiki/Padi",
+  "updated": "2026-12",
+  "record_count": 8,
+  "columns": [
+    {
+      "key": "days_after_sowing",
+      "label": "Days After Sowing",
+      "type": "number"
+    },
+    {
+      "key": "growth_stage",
+      "label": "Growth Stage",
+      "type": "string"
+    },
+    {
+      "key": "water_requirement",
+      "label": "Water Requirement",
+      "type": "string"
+    },
+    {
+      "key": "water_level_cm",
+      "label": "Water Level Cm",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "days_after_sowing": "30",
+      "growth_stage": "Selepas mengubah/tabur",
+      "water_requirement": "Amat mustahak",
+      "water_level_cm": "10"
+    },
+    {
+      "days_after_sowing": "40",
+      "growth_stage": "terus",
+      "water_requirement": "Mustahak",
+      "water_level_cm": "10"
+    },
+    {
+      "days_after_sowing": "60",
+      "growth_stage": "Beranak aktif",
+      "water_requirement": "Mustahak",
+      "water_level_cm": "10"
+    },
+    {
+      "days_after_sowing": "70",
+      "growth_stage": "Beranak tidak aktif",
+      "water_requirement": "Mustahak",
+      "water_level_cm": "10"
+    },
+    {
+      "days_after_sowing": "80",
+      "growth_stage": "Pembetukan butir",
+      "water_requirement": "Amat mustahak",
+      "water_level_cm": "10"
+    },
+    {
+      "days_after_sowing": "100",
+      "growth_stage": "Bunting",
+      "water_requirement": "Amat mustahak",
+      "water_level_cm": "80"
+    },
+    {
+      "days_after_sowing": "115",
+      "growth_stage": "Terbit dan bersusu",
+      "water_requirement": "Tidak mustahak",
+      "water_level_cm": "0"
+    },
+    {
+      "days_after_sowing": "130",
+      "growth_stage": "Membeku dan matang Penuaian",
+      "water_requirement": "Tidak mustahak",
+      "water_level_cm": "0"
+    }
+  ],
+  "meta": {
+    "title": "Peringkat Tumbesaran Padi dan Keperluan Air - Muat turun percuma",
+    "description": "Peringkat tumbesaran padi mengikut hari selepas tabur, tahap keperluan air dan paras air di sawah. Mengandungi 8 rekod. Muat turun dalam format Excel, CSV, PDF.",
+    "seo_title": "Peringkat Tumbesaran Padi dan Keperluan Air | ListBase",
+    "seo_description": "Muat turun Peringkat Tumbesaran Padi dan Keperluan Air — 8 rekod. Tersedia dalam format Excel, CSV, PDF.",
+    "key_takeaways": [
+      "Mengandungi 8 rekod / 4 medan",
+      "Muat turun percuma dalam format Excel, CSV dan PDF",
+      "Sumber data: https://ms.wikipedia.org/wiki/Padi"
+    ]
+  }
+}
