@@ -1,8 +1,8 @@
 {
   "lang": "ms",
-  "generated": "2026-12-20T02:27:03.135Z",
-  "total_datasets": 799,
-  "total_records": 571029,
+  "generated": "2026-12-20T02:27:16.142Z",
+  "total_datasets": 800,
+  "total_records": 571039,
   "categories": [
     {
       "id": "agriculture",
@@ -98,7 +98,7 @@
     },
     {
       "id": "units",
-      "dataset_count": 7
+      "dataset_count": 8
     }
   ],
   "datasets": [
@@ -24532,6 +24532,31 @@
         "xlsx": {
           "name": "ms-awalan-perduaan-iec_MS.xlsx",
           "size": 7190
+        }
+      }
+    },
+    {
+      "id": "ms-skala-mohs-kekerasan-galian",
+      "name": "Skala Mohs bagi Kekerasan Galian",
+      "category": "units",
+      "record_count": 10,
+      "columns": [
+        "mohs_hardness",
+        "mineral",
+        "chemical_formula",
+        "absolute_hardness"
+      ],
+      "source": "https://ms.wikipedia.org/wiki/Skala_Mohs",
+      "updated": "2026-12",
+      "size": 2948,
+      "files": {
+        "csv": {
+          "name": "ms-skala-mohs-kekerasan-galian_MS.csv",
+          "size": 414
+        },
+        "xlsx": {
+          "name": "ms-skala-mohs-kekerasan-galian_MS.xlsx",
+          "size": 7155
         }
       }
     },

@@ -1,0 +1,106 @@
+{
+  "id": "ms-skala-mohs-kekerasan-galian",
+  "name": "Skala Mohs bagi Kekerasan Galian",
+  "title": "Skala Mohs bagi Kekerasan Galian",
+  "description": "Sepuluh galian rujukan dalam skala kekerasan Mohs berserta formula kimia dan kekerasan mutlak.",
+  "category": "units",
+  "source": "https://ms.wikipedia.org/wiki/Skala_Mohs",
+  "source_url": "https://ms.wikipedia.org/wiki/Skala_Mohs",
+  "updated": "2026-12",
+  "record_count": 10,
+  "columns": [
+    {
+      "key": "mohs_hardness",
+      "label": "Mohs Hardness",
+      "type": "number"
+    },
+    {
+      "key": "mineral",
+      "label": "Mineral",
+      "type": "string"
+    },
+    {
+      "key": "chemical_formula",
+      "label": "Chemical Formula",
+      "type": "string"
+    },
+    {
+      "key": "absolute_hardness",
+      "label": "Absolute Hardness",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "mohs_hardness": "1",
+      "mineral": "Talkum",
+      "chemical_formula": "Mg 3 Si 4 O 10 (OH) 2",
+      "absolute_hardness": "1"
+    },
+    {
+      "mohs_hardness": "2",
+      "mineral": "Gipsum",
+      "chemical_formula": "CaSO 4 ·2H 2 O",
+      "absolute_hardness": "3"
+    },
+    {
+      "mohs_hardness": "3",
+      "mineral": "Kalsit",
+      "chemical_formula": "CaCO 3",
+      "absolute_hardness": "9"
+    },
+    {
+      "mohs_hardness": "4",
+      "mineral": "Fluorit",
+      "chemical_formula": "CaF 2",
+      "absolute_hardness": "21"
+    },
+    {
+      "mohs_hardness": "5",
+      "mineral": "Apatit",
+      "chemical_formula": "Ca 5 (PO 4 ) 3 (OH ,Cl ,F )",
+      "absolute_hardness": "48"
+    },
+    {
+      "mohs_hardness": "6",
+      "mineral": "Ortoklas feldspar",
+      "chemical_formula": "KAlSi 3 O 8",
+      "absolute_hardness": "72"
+    },
+    {
+      "mohs_hardness": "7",
+      "mineral": "Kuarza",
+      "chemical_formula": "SiO 2",
+      "absolute_hardness": "100"
+    },
+    {
+      "mohs_hardness": "8",
+      "mineral": "Topaz",
+      "chemical_formula": "Al 2 SiO 4 (OH ,F ) 2",
+      "absolute_hardness": "200"
+    },
+    {
+      "mohs_hardness": "9",
+      "mineral": "Korundum",
+      "chemical_formula": "Al 2 O 3",
+      "absolute_hardness": "400"
+    },
+    {
+      "mohs_hardness": "10",
+      "mineral": "Berlian",
+      "chemical_formula": "C",
+      "absolute_hardness": "1600"
+    }
+  ],
+  "meta": {
+    "title": "Skala Mohs bagi Kekerasan Galian - Muat turun percuma",
+    "description": "Sepuluh galian rujukan dalam skala kekerasan Mohs berserta formula kimia dan kekerasan mutlak. Mengandungi 10 rekod. Muat turun dalam format Excel, CSV, PDF.",
+    "seo_title": "Skala Mohs bagi Kekerasan Galian | ListBase",
+    "seo_description": "Muat turun Skala Mohs bagi Kekerasan Galian — 10 rekod. Tersedia dalam format Excel, CSV, PDF.",
+    "key_takeaways": [
+      "Mengandungi 10 rekod / 4 medan",
+      "Muat turun percuma dalam format Excel, CSV dan PDF",
+      "Sumber data: https://ms.wikipedia.org/wiki/Skala_Mohs"
+    ]
+  }
+}
