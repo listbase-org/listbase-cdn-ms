@@ -1,8 +1,8 @@
 {
   "lang": "ms",
-  "generated": "2026-12-20T02:27:16.142Z",
-  "total_datasets": 800,
-  "total_records": 571039,
+  "generated": "2026-12-20T02:27:28.019Z",
+  "total_datasets": 801,
+  "total_records": 571083,
   "categories": [
     {
       "id": "agriculture",
@@ -98,7 +98,7 @@
     },
     {
       "id": "units",
-      "dataset_count": 8
+      "dataset_count": 9
     }
   ],
   "datasets": [
@@ -24557,6 +24557,30 @@
         "xlsx": {
           "name": "ms-skala-mohs-kekerasan-galian_MS.xlsx",
           "size": 7155
+        }
+      }
+    },
+    {
+      "id": "ms-ukuran-kertas-dan-cetakan-foto",
+      "name": "Ukuran Kertas (Siri A, B, C) dan Saiz Cetakan Foto (R)",
+      "category": "units",
+      "record_count": 44,
+      "columns": [
+        "size",
+        "series",
+        "dimensions_mm"
+      ],
+      "source": "https://ms.wikipedia.org/wiki/Ukuran_kertas",
+      "updated": "2026-12",
+      "size": 5550,
+      "files": {
+        "csv": {
+          "name": "ms-ukuran-kertas-dan-cetakan-foto_MS.csv",
+          "size": 1109
+        },
+        "xlsx": {
+          "name": "ms-ukuran-kertas-dan-cetakan-foto_MS.xlsx",
+          "size": 7794
         }
       }
     },

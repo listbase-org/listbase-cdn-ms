@@ -1,0 +1,261 @@
+{
+  "id": "ms-ukuran-kertas-dan-cetakan-foto",
+  "name": "Ukuran Kertas (Siri A, B, C) dan Saiz Cetakan Foto (R)",
+  "title": "Ukuran Kertas (Siri A, B, C) dan Saiz Cetakan Foto (R)",
+  "description": "Senarai ukuran kertas siri A, B dan C dalam milimeter serta saiz cetakan foto siri R.",
+  "category": "units",
+  "source": "https://ms.wikipedia.org/wiki/Ukuran_kertas",
+  "source_url": "https://ms.wikipedia.org/wiki/Ukuran_kertas",
+  "updated": "2026-12",
+  "record_count": 44,
+  "columns": [
+    {
+      "key": "size",
+      "label": "Size",
+      "type": "string"
+    },
+    {
+      "key": "series",
+      "label": "Series",
+      "type": "string"
+    },
+    {
+      "key": "dimensions_mm",
+      "label": "Dimensions Mm",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "size": "A0",
+      "series": "A",
+      "dimensions_mm": "841x1,189"
+    },
+    {
+      "size": "A1",
+      "series": "A",
+      "dimensions_mm": "594x841"
+    },
+    {
+      "size": "A2",
+      "series": "A",
+      "dimensions_mm": "420x594"
+    },
+    {
+      "size": "A3",
+      "series": "A",
+      "dimensions_mm": "297x420"
+    },
+    {
+      "size": "A4",
+      "series": "A",
+      "dimensions_mm": "210x297"
+    },
+    {
+      "size": "A5",
+      "series": "A",
+      "dimensions_mm": "148x210"
+    },
+    {
+      "size": "A6",
+      "series": "A",
+      "dimensions_mm": "105x148"
+    },
+    {
+      "size": "A7",
+      "series": "A",
+      "dimensions_mm": "74x105"
+    },
+    {
+      "size": "A8",
+      "series": "A",
+      "dimensions_mm": "52x74"
+    },
+    {
+      "size": "A9",
+      "series": "A",
+      "dimensions_mm": "37x52"
+    },
+    {
+      "size": "A10",
+      "series": "A",
+      "dimensions_mm": "26x37"
+    },
+    {
+      "size": "B0",
+      "series": "B",
+      "dimensions_mm": "1,000X1,414"
+    },
+    {
+      "size": "B1",
+      "series": "B",
+      "dimensions_mm": "707X1,000"
+    },
+    {
+      "size": "B2",
+      "series": "B",
+      "dimensions_mm": "500X707"
+    },
+    {
+      "size": "B3",
+      "series": "B",
+      "dimensions_mm": "353X500"
+    },
+    {
+      "size": "B4",
+      "series": "B",
+      "dimensions_mm": "250X353"
+    },
+    {
+      "size": "B5",
+      "series": "B",
+      "dimensions_mm": "176X250"
+    },
+    {
+      "size": "B6",
+      "series": "B",
+      "dimensions_mm": "125X176"
+    },
+    {
+      "size": "B7",
+      "series": "B",
+      "dimensions_mm": "88X125"
+    },
+    {
+      "size": "B8",
+      "series": "B",
+      "dimensions_mm": "62X88"
+    },
+    {
+      "size": "B9",
+      "series": "B",
+      "dimensions_mm": "44X62"
+    },
+    {
+      "size": "B10",
+      "series": "B",
+      "dimensions_mm": "31X44"
+    },
+    {
+      "size": "C0",
+      "series": "C",
+      "dimensions_mm": "917X1,297"
+    },
+    {
+      "size": "C1",
+      "series": "C",
+      "dimensions_mm": "648X917"
+    },
+    {
+      "size": "C2",
+      "series": "C",
+      "dimensions_mm": "458X648"
+    },
+    {
+      "size": "C3",
+      "series": "C",
+      "dimensions_mm": "324X458"
+    },
+    {
+      "size": "C4",
+      "series": "C",
+      "dimensions_mm": "229X324"
+    },
+    {
+      "size": "C5",
+      "series": "C",
+      "dimensions_mm": "162X229"
+    },
+    {
+      "size": "C6",
+      "series": "C",
+      "dimensions_mm": "114X162"
+    },
+    {
+      "size": "C7",
+      "series": "C",
+      "dimensions_mm": "81X114"
+    },
+    {
+      "size": "C8",
+      "series": "C",
+      "dimensions_mm": "57X81"
+    },
+    {
+      "size": "2R",
+      "series": "R (cetakan foto)",
+      "dimensions_mm": "60 x 90"
+    },
+    {
+      "size": "3R",
+      "series": "R (cetakan foto)",
+      "dimensions_mm": "89 x 127"
+    },
+    {
+      "size": "4R",
+      "series": "R (cetakan foto)",
+      "dimensions_mm": "102 x 152"
+    },
+    {
+      "size": "5R",
+      "series": "R (cetakan foto)",
+      "dimensions_mm": "127 x 178"
+    },
+    {
+      "size": "6R",
+      "series": "R (cetakan foto)",
+      "dimensions_mm": "152 x 203"
+    },
+    {
+      "size": "8R",
+      "series": "R (cetakan foto)",
+      "dimensions_mm": "203 x 254"
+    },
+    {
+      "size": "8R Plus",
+      "series": "R (cetakan foto)",
+      "dimensions_mm": "203 x 305"
+    },
+    {
+      "size": "10R",
+      "series": "R (cetakan foto)",
+      "dimensions_mm": "254 x 305"
+    },
+    {
+      "size": "10R Plus",
+      "series": "R (cetakan foto)",
+      "dimensions_mm": "254 x 381"
+    },
+    {
+      "size": "11R",
+      "series": "R (cetakan foto)",
+      "dimensions_mm": "279 x 356"
+    },
+    {
+      "size": "11R Plus",
+      "series": "R (cetakan foto)",
+      "dimensions_mm": "279 x 432"
+    },
+    {
+      "size": "12R",
+      "series": "R (cetakan foto)",
+      "dimensions_mm": "305 x 381"
+    },
+    {
+      "size": "12R Plus",
+      "series": "R (cetakan foto)",
+      "dimensions_mm": "305 x 465"
+    }
+  ],
+  "meta": {
+    "title": "Ukuran Kertas (Siri A, B, C) dan Saiz Cetakan Foto (R) - Muat turun percuma",
+    "description": "Senarai ukuran kertas siri A, B dan C dalam milimeter serta saiz cetakan foto siri R. Mengandungi 44 rekod. Muat turun dalam format Excel, CSV, PDF.",
+    "seo_title": "Ukuran Kertas (Siri A, B, C) dan Saiz Cetakan Foto (R) | ListBase",
+    "seo_description": "Muat turun Ukuran Kertas (Siri A, B, C) dan Saiz Cetakan Foto (R) — 44 rekod. Tersedia dalam format Excel, CSV, PDF.",
+    "key_takeaways": [
+      "Mengandungi 44 rekod / 3 medan",
+      "Muat turun percuma dalam format Excel, CSV dan PDF",
+      "Sumber data: https://ms.wikipedia.org/wiki/Ukuran_kertas"
+    ]
+  }
+}
