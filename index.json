@@ -1,8 +1,8 @@
 {
   "lang": "ms",
-  "generated": "2026-12-21T02:26:08.667Z",
-  "total_datasets": 803,
-  "total_records": 571108,
+  "generated": "2026-12-21T02:26:20.459Z",
+  "total_datasets": 804,
+  "total_records": 571236,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "politics",
@@ -7616,6 +7616,36 @@
         "xlsx": {
           "name": "ms-kumpulan-nasyid_MS.xlsx",
           "size": 9330
+        }
+      }
+    },
+    {
+      "id": "ms-lagu-bertemakan-hari-raya",
+      "name": "Senarai Lagu yang Bertemakan Hari Raya",
+      "category": "music",
+      "record_count": 128,
+      "columns": [
+        "number",
+        "title",
+        "artist",
+        "composer",
+        "lyricist",
+        "album",
+        "year",
+        "trivia",
+        "label"
+      ],
+      "source": "https://ms.wikipedia.org/wiki/Senarai_lagu_yang_bertemakan_Hari_Raya",
+      "updated": "2026-12",
+      "size": 38272,
+      "files": {
+        "csv": {
+          "name": "ms-lagu-bertemakan-hari-raya_MS.csv",
+          "size": 15345
+        },
+        "xlsx": {
+          "name": "ms-lagu-bertemakan-hari-raya_MS.xlsx",
+          "size": 14275
         }
       }
     },
