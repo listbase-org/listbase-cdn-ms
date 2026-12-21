@@ -1,8 +1,8 @@
 {
   "lang": "ms",
-  "generated": "2026-12-21T02:25:57.630Z",
-  "total_datasets": 802,
-  "total_records": 571094,
+  "generated": "2026-12-21T02:26:08.667Z",
+  "total_datasets": 803,
+  "total_records": 571108,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "language",
@@ -6749,6 +6749,30 @@
         "xlsx": {
           "name": "ms-residen-british-perak_MS.xlsx",
           "size": 7830
+        }
+      }
+    },
+    {
+      "id": "ms-sambutan-hari-malaysia-tuan-rumah-dan-tema",
+      "name": "Sambutan Hari Malaysia: Negeri Tuan Rumah dan Tema (2013–2026)",
+      "category": "history",
+      "record_count": 14,
+      "columns": [
+        "year",
+        "host_state",
+        "theme"
+      ],
+      "source": "https://ms.wikipedia.org/wiki/Hari_Malaysia",
+      "updated": "2026-12",
+      "size": 3147,
+      "files": {
+        "csv": {
+          "name": "ms-sambutan-hari-malaysia-tuan-rumah-dan-tema_MS.csv",
+          "size": 732
+        },
+        "xlsx": {
+          "name": "ms-sambutan-hari-malaysia-tuan-rumah-dan-tema_MS.xlsx",
+          "size": 7219
         }
       }
     },
