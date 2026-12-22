@@ -1,8 +1,8 @@
 {
   "lang": "ms",
-  "generated": "2026-12-22T02:27:57.526Z",
-  "total_datasets": 805,
-  "total_records": 571247,
+  "generated": "2026-12-22T02:28:01.919Z",
+  "total_datasets": 806,
+  "total_records": 571260,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "society",
@@ -19912,6 +19912,33 @@
         "xlsx": {
           "name": "ms-kupu-kupu_MS.xlsx",
           "size": 33051
+        }
+      }
+    },
+    {
+      "id": "ms-mamalia-malaysia",
+      "name": "Senarai mamalia Malaysia",
+      "category": "science",
+      "record_count": 13,
+      "columns": [
+        "order",
+        "family",
+        "genus",
+        "name_ms",
+        "scientific_name",
+        "iucn_status"
+      ],
+      "source": "https://ms.wikipedia.org/wiki/Senarai_mamalia_Malaysia",
+      "updated": "2026-12",
+      "size": 4698,
+      "files": {
+        "csv": {
+          "name": "ms-mamalia-malaysia_MS.csv",
+          "size": 1412
+        },
+        "xlsx": {
+          "name": "ms-mamalia-malaysia_MS.xlsx",
+          "size": 7378
         }
       }
     },

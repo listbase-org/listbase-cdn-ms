@@ -1,0 +1,160 @@
+{
+  "id": "ms-mamalia-malaysia",
+  "name": "Senarai mamalia Malaysia",
+  "title": "Senarai mamalia Malaysia",
+  "description": "Senarai spesies mamalia yang terdapat di Malaysia mengikut order, keluarga dan genus, berserta nama saintifik dan status IUCN.",
+  "category": "science",
+  "source": "https://ms.wikipedia.org/wiki/Senarai_mamalia_Malaysia",
+  "source_url": "https://ms.wikipedia.org/wiki/Senarai_mamalia_Malaysia",
+  "updated": "2026-12",
+  "record_count": 13,
+  "columns": [
+    {
+      "key": "order",
+      "label": "Order",
+      "type": "string"
+    },
+    {
+      "key": "family",
+      "label": "Family",
+      "type": "string"
+    },
+    {
+      "key": "genus",
+      "label": "Genus",
+      "type": "string"
+    },
+    {
+      "key": "name_ms",
+      "label": "Name Ms",
+      "type": "string"
+    },
+    {
+      "key": "scientific_name",
+      "label": "Scientific Name",
+      "type": "string"
+    },
+    {
+      "key": "iucn_status",
+      "label": "Iucn Status",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "order": "Proboscidea (gajah)",
+      "family": "Elephantidae (gajah)",
+      "genus": "Elephas",
+      "name_ms": "Gajah Asia",
+      "scientific_name": "E. maximus",
+      "iucn_status": "EN"
+    },
+    {
+      "order": "Sirenia (Lembu laut dan duyung)",
+      "family": "Dugongidae",
+      "genus": "Dugong",
+      "name_ms": "Duyung",
+      "scientific_name": "D. dugon",
+      "iucn_status": "VU"
+    },
+    {
+      "order": "Scandentia (Tupai muncung)",
+      "family": "Tupaiidae (tupai muncung)",
+      "genus": "Dendrogale",
+      "name_ms": "Tupai muncung ekor kurus",
+      "scientific_name": "D. melanura",
+      "iucn_status": "DD"
+    },
+    {
+      "order": "Scandentia (Tupai muncung)",
+      "family": "Tupaiidae (tupai muncung)",
+      "genus": "Tupaia",
+      "name_ms": "Tupai muncung utara",
+      "scientific_name": "T. belangeri",
+      "iucn_status": "LC"
+    },
+    {
+      "order": "Scandentia (Tupai muncung)",
+      "family": "Tupaiidae (tupai muncung)",
+      "genus": "Tupaia",
+      "name_ms": "Tupai muncung belang panjang",
+      "scientific_name": "T. dorsalis",
+      "iucn_status": "DD"
+    },
+    {
+      "order": "Scandentia (Tupai muncung)",
+      "family": "Tupaiidae (tupai muncung)",
+      "genus": "Tupaia",
+      "name_ms": "Tupai muncung besar",
+      "scientific_name": "T. glis",
+      "iucn_status": "LC"
+    },
+    {
+      "order": "Scandentia (Tupai muncung)",
+      "family": "Tupaiidae (tupai muncung)",
+      "genus": "Tupaia",
+      "name_ms": "Tupai muncung kurus",
+      "scientific_name": "T. gracilis",
+      "iucn_status": "LC"
+    },
+    {
+      "order": "Scandentia (Tupai muncung)",
+      "family": "Tupaiidae (tupai muncung)",
+      "genus": "Tupaia",
+      "name_ms": "Tupai muncung kaki panjang",
+      "scientific_name": "T. longipes",
+      "iucn_status": "LC"
+    },
+    {
+      "order": "Scandentia (Tupai muncung)",
+      "family": "Tupaiidae (tupai muncung)",
+      "genus": "Tupaia",
+      "name_ms": "Tupai muncung kecil",
+      "scientific_name": "T. minor",
+      "iucn_status": "LC"
+    },
+    {
+      "order": "Scandentia (Tupai muncung)",
+      "family": "Tupaiidae (tupai muncung)",
+      "genus": "Tupaia",
+      "name_ms": "Tupai muncung bukit",
+      "scientific_name": "T. montana",
+      "iucn_status": "LC"
+    },
+    {
+      "order": "Scandentia (Tupai muncung)",
+      "family": "Tupaiidae (tupai muncung)",
+      "genus": "Tupaia",
+      "name_ms": "Tupai muncung bercat",
+      "scientific_name": "T. picta",
+      "iucn_status": "LC"
+    },
+    {
+      "order": "Scandentia (Tupai muncung)",
+      "family": "Tupaiidae (tupai muncung)",
+      "genus": "Tupaia",
+      "name_ms": "Tupai muncung tanah",
+      "scientific_name": "T. tana",
+      "iucn_status": "LC"
+    },
+    {
+      "order": "Scandentia (Tupai muncung)",
+      "family": "Ptilocercidae",
+      "genus": "Ptilocercus",
+      "name_ms": "Tupai akar malam",
+      "scientific_name": "P. lowii",
+      "iucn_status": "LC"
+    }
+  ],
+  "meta": {
+    "title": "Senarai mamalia Malaysia - Muat turun percuma",
+    "description": "Senarai spesies mamalia yang terdapat di Malaysia mengikut order, keluarga dan genus, berserta nama saintifik dan status IUCN. Mengandungi 13 rekod. Muat turun dalam format Excel, CSV, PDF.",
+    "seo_title": "Senarai mamalia Malaysia | ListBase",
+    "seo_description": "Muat turun Senarai mamalia Malaysia — 13 rekod. Tersedia dalam format Excel, CSV, PDF.",
+    "key_takeaways": [
+      "Mengandungi 13 rekod / 6 medan",
+      "Muat turun percuma dalam format Excel, CSV dan PDF",
+      "Sumber data: https://ms.wikipedia.org/wiki/Senarai_mamalia_Malaysia"
+    ]
+  }
+}
