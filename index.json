@@ -1,8 +1,8 @@
 {
   "lang": "ms",
-  "generated": "2026-12-21T02:26:20.459Z",
-  "total_datasets": 804,
-  "total_records": 571236,
+  "generated": "2026-12-22T02:27:57.526Z",
+  "total_datasets": 805,
+  "total_records": 571247,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "law",
@@ -7021,6 +7021,28 @@
         "xlsx": {
           "name": "ms-dialek-cina-penutur_MS.xlsx",
           "size": 6895
+        }
+      }
+    },
+    {
+      "id": "ms-dialek-melayu-malaysia",
+      "name": "Dialek-dialek bahasa Melayu di Malaysia",
+      "category": "language",
+      "record_count": 11,
+      "columns": [
+        "dialect"
+      ],
+      "source": "https://ms.wikipedia.org/wiki/Dialek-dialek_Melayu_di_Malaysia",
+      "updated": "2026-12",
+      "size": 1858,
+      "files": {
+        "csv": {
+          "name": "ms-dialek-melayu-malaysia_MS.csv",
+          "size": 284
+        },
+        "xlsx": {
+          "name": "ms-dialek-melayu-malaysia_MS.xlsx",
+          "size": 6816
         }
       }
     },
