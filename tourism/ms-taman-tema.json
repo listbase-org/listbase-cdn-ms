@@ -1,0 +1,96 @@
+{
+  "id": "ms-taman-tema",
+  "name": "Taman tema di Malaysia",
+  "title": "Taman tema di Malaysia",
+  "description": "Senarai taman tema dan taman air di Malaysia, termasuk yang masih beroperasi dan yang tidak beroperasi lagi.",
+  "category": "tourism",
+  "source": "https://ms.wikipedia.org/wiki/Taman_tema_di_Malaysia",
+  "source_url": "https://ms.wikipedia.org/wiki/Taman_tema_di_Malaysia",
+  "updated": "2026-12",
+  "record_count": 15,
+  "columns": [
+    {
+      "key": "theme_park",
+      "label": "Theme Park",
+      "type": "string"
+    },
+    {
+      "key": "status",
+      "label": "Status",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "theme_park": "Legoland Malaysia",
+      "status": "beroperasi"
+    },
+    {
+      "theme_park": "Sunway Lagoon : Lost World of Tambun",
+      "status": "beroperasi"
+    },
+    {
+      "theme_park": "Nickeledeon Lost Lagoon",
+      "status": "beroperasi"
+    },
+    {
+      "theme_park": "Skytropolis Indoor Theme Park",
+      "status": "beroperasi"
+    },
+    {
+      "theme_park": "Genting SkyWorlds",
+      "status": "beroperasi"
+    },
+    {
+      "theme_park": "KidZania Kuala Lumpur",
+      "status": "beroperasi"
+    },
+    {
+      "theme_park": "ESPACE Theme Park",
+      "status": "beroperasi"
+    },
+    {
+      "theme_park": "Frenzy Waterpark - Marina Island",
+      "status": "beroperasi"
+    },
+    {
+      "theme_park": "Puteri Harbour Family Theme Park - Upin & Ipin Theme Park",
+      "status": "beroperasi"
+    },
+    {
+      "theme_park": "WaterWorld i-City",
+      "status": "beroperasi"
+    },
+    {
+      "theme_park": "Bangi Wonderland Theme Park & Resort",
+      "status": "beroperasi"
+    },
+    {
+      "theme_park": "Mimaland (1975-1994)",
+      "status": "tidak beroperasi"
+    },
+    {
+      "theme_park": "Safari Lagoon",
+      "status": "tidak beroperasi"
+    },
+    {
+      "theme_park": "Movie Animation Park Studios",
+      "status": "tidak beroperasi"
+    },
+    {
+      "theme_park": "Angry Birds Activity Park Johor Baharu",
+      "status": "tidak beroperasi"
+    }
+  ],
+  "meta": {
+    "title": "Taman tema di Malaysia - Muat turun percuma",
+    "description": "Senarai taman tema dan taman air di Malaysia, termasuk yang masih beroperasi dan yang tidak beroperasi lagi. Mengandungi 15 rekod. Muat turun dalam format Excel, CSV, PDF.",
+    "seo_title": "Taman tema di Malaysia | ListBase",
+    "seo_description": "Muat turun Taman tema di Malaysia — 15 rekod. Tersedia dalam format Excel, CSV, PDF.",
+    "key_takeaways": [
+      "Mengandungi 15 rekod / 2 medan",
+      "Muat turun percuma dalam format Excel, CSV dan PDF",
+      "Sumber data: https://ms.wikipedia.org/wiki/Taman_tema_di_Malaysia"
+    ]
+  }
+}
