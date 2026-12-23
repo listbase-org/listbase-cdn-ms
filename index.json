@@ -1,8 +1,8 @@
 {
   "lang": "ms",
-  "generated": "2026-12-22T02:28:06.147Z",
-  "total_datasets": 807,
-  "total_records": 571275,
+  "generated": "2026-12-23T02:32:45.563Z",
+  "total_datasets": 808,
+  "total_records": 572551,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "society",
@@ -19889,6 +19889,28 @@
         "xlsx": {
           "name": "ms-gunung-berapi_MS.xlsx",
           "size": 7241
+        }
+      }
+    },
+    {
+      "id": "ms-ikan-malaysia",
+      "name": "Senarai Ikan dari Malaysia",
+      "category": "science",
+      "record_count": 1276,
+      "columns": [
+        "nama_ikan"
+      ],
+      "source": "https://ms.wikipedia.org/wiki/Senarai_ikan_dari_Malaysia",
+      "updated": "2026-12",
+      "size": 70329,
+      "files": {
+        "csv": {
+          "name": "ms-ikan-malaysia_MS.csv",
+          "size": 28330
+        },
+        "xlsx": {
+          "name": "ms-ikan-malaysia_MS.xlsx",
+          "size": 24667
         }
       }
     },
