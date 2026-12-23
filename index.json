@@ -1,8 +1,8 @@
 {
   "lang": "ms",
-  "generated": "2026-12-23T02:32:54.968Z",
-  "total_datasets": 809,
-  "total_records": 574494,
+  "generated": "2026-12-23T02:33:03.846Z",
+  "total_datasets": 810,
+  "total_records": 575196,
   "categories": [
     {
       "id": "agriculture",
@@ -30,7 +30,7 @@
     },
     {
       "id": "finance",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "food",
@@ -4407,6 +4407,31 @@
         "xlsx": {
           "name": "ms-hasil-perbelanjaan-kerajaan-negeri_MS.xlsx",
           "size": 8102
+        }
+      }
+    },
+    {
+      "id": "ms-instrumen-pembayaran-bulanan",
+      "name": "Penggunaan Instrumen Pembayaran Bulanan di Malaysia",
+      "category": "finance",
+      "record_count": 702,
+      "columns": [
+        "tarikh",
+        "instrumen",
+        "bilangan",
+        "nilai_rm"
+      ],
+      "source": "https://data.gov.my/data-catalogue/payment_instruments",
+      "updated": "2026-12",
+      "size": 97728,
+      "files": {
+        "csv": {
+          "name": "ms-instrumen-pembayaran-bulanan_MS.csv",
+          "size": 37838
+        },
+        "xlsx": {
+          "name": "ms-instrumen-pembayaran-bulanan_MS.xlsx",
+          "size": 27781
         }
       }
     },
