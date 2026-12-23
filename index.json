@@ -1,8 +1,8 @@
 {
   "lang": "ms",
-  "generated": "2026-12-23T02:32:45.563Z",
-  "total_datasets": 808,
-  "total_records": 572551,
+  "generated": "2026-12-23T02:32:54.968Z",
+  "total_datasets": 809,
+  "total_records": 574494,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "education",
@@ -2374,6 +2374,31 @@
         "xlsx": {
           "name": "ms-kdnk-daerah-mengikut-sektor-2020_MS.xlsx",
           "size": 15948
+        }
+      }
+    },
+    {
+      "id": "ms-msic-klasifikasi-industri",
+      "name": "MSIC 2008 — Piawaian Klasifikasi Industri Malaysia",
+      "category": "economy",
+      "record_count": 1943,
+      "columns": [
+        "kod",
+        "digit",
+        "seksyen",
+        "keterangan_bm"
+      ],
+      "source": "https://data.gov.my/data-catalogue/msic",
+      "updated": "2026-12",
+      "size": 283389,
+      "files": {
+        "csv": {
+          "name": "ms-msic-klasifikasi-industri_MS.csv",
+          "size": 122409
+        },
+        "xlsx": {
+          "name": "ms-msic-klasifikasi-industri_MS.xlsx",
+          "size": 72620
         }
       }
     },
