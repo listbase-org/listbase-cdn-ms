@@ -1,8 +1,8 @@
 {
   "lang": "ms",
-  "generated": "2026-12-24T02:39:02.991Z",
-  "total_datasets": 811,
-  "total_records": 575255,
+  "generated": "2026-12-24T02:39:11.292Z",
+  "total_datasets": 812,
+  "total_records": 575308,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 15
+      "dataset_count": 16
     },
     {
       "id": "politics",
@@ -7718,6 +7718,31 @@
         "xlsx": {
           "name": "ms-lagu-bertemakan-hari-raya_MS.xlsx",
           "size": 14275
+        }
+      }
+    },
+    {
+      "id": "ms-lagu-juara-carta-era-2000",
+      "name": "Senarai Lagu Juara Carta Era 2000",
+      "category": "music",
+      "record_count": 53,
+      "columns": [
+        "issue",
+        "date",
+        "song",
+        "artist"
+      ],
+      "source": "https://ms.wikipedia.org/wiki/Senarai_Lagu_Juara_Carta_Era_2000",
+      "updated": "2026-12",
+      "size": 8089,
+      "files": {
+        "csv": {
+          "name": "ms-lagu-juara-carta-era-2000_MS.csv",
+          "size": 2620
+        },
+        "xlsx": {
+          "name": "ms-lagu-juara-carta-era-2000_MS.xlsx",
+          "size": 8345
         }
       }
     },

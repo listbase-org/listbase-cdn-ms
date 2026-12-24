@@ -1,0 +1,364 @@
+{
+  "id": "ms-lagu-juara-carta-era-2000",
+  "name": "Senarai Lagu Juara Carta Era 2000",
+  "title": "Senarai Lagu Juara Carta Era 2000",
+  "description": "Senarai lagu yang menjadi juara mingguan Carta Era pada tahun 2000, mengikut jilid dan tarikh carta.",
+  "category": "music",
+  "source": "https://ms.wikipedia.org/wiki/Senarai_Lagu_Juara_Carta_Era_2000",
+  "source_url": "https://ms.wikipedia.org/wiki/Senarai_Lagu_Juara_Carta_Era_2000",
+  "updated": "2026-12",
+  "record_count": 53,
+  "columns": [
+    {
+      "key": "issue",
+      "label": "Issue",
+      "type": "string"
+    },
+    {
+      "key": "date",
+      "label": "Date",
+      "type": "string"
+    },
+    {
+      "key": "song",
+      "label": "Song",
+      "type": "string"
+    },
+    {
+      "key": "artist",
+      "label": "Artist",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "issue": "re",
+      "date": "2 Januari",
+      "song": "Cinta Sakti",
+      "artist": "Def-Gab-C"
+    },
+    {
+      "issue": "re",
+      "date": "9 Januari",
+      "song": "Cinta Sakti",
+      "artist": "Def-Gab-C"
+    },
+    {
+      "issue": "E0001",
+      "date": "16 Januari",
+      "song": "Jangan Lafazkan",
+      "artist": "KRU"
+    },
+    {
+      "issue": "E0001",
+      "date": "23 Januari",
+      "song": "Jangan Lafazkan",
+      "artist": "KRU"
+    },
+    {
+      "issue": "E0001",
+      "date": "30 Januari",
+      "song": "Jangan Lafazkan",
+      "artist": "KRU"
+    },
+    {
+      "issue": "E0002",
+      "date": "6 Februari",
+      "song": "Pasrah",
+      "artist": "Erra Fazira"
+    },
+    {
+      "issue": "re",
+      "date": "13 Februari",
+      "song": "Jangan Lafazkan",
+      "artist": "KRU"
+    },
+    {
+      "issue": "re",
+      "date": "20 Februari",
+      "song": "Jangan Lafazkan",
+      "artist": "KRU"
+    },
+    {
+      "issue": "re",
+      "date": "27 Februari",
+      "song": "Jangan Lafazkan",
+      "artist": "KRU"
+    },
+    {
+      "issue": "re",
+      "date": "5 Mac",
+      "song": "Jangan Lafazkan",
+      "artist": "KRU"
+    },
+    {
+      "issue": "E0003",
+      "date": "12 Mac",
+      "song": "Luhur",
+      "artist": "Kamikaze"
+    },
+    {
+      "issue": "E0004",
+      "date": "19 Mac",
+      "song": "Setia Ku Korbankan",
+      "artist": "Fauziah Latiff"
+    },
+    {
+      "issue": "E0004",
+      "date": "26 Mac",
+      "song": "Setia Ku Korbankan",
+      "artist": "Fauziah Latiff"
+    },
+    {
+      "issue": "E0004",
+      "date": "2 April",
+      "song": "Setia Ku Korbankan",
+      "artist": "Fauziah Latiff"
+    },
+    {
+      "issue": "E0004",
+      "date": "9 April",
+      "song": "Setia Ku Korbankan",
+      "artist": "Fauziah Latiff"
+    },
+    {
+      "issue": "E0004",
+      "date": "16 April",
+      "song": "Setia Ku Korbankan",
+      "artist": "Fauziah Latiff"
+    },
+    {
+      "issue": "E0005",
+      "date": "23 April",
+      "song": "Bintang Hati",
+      "artist": "Amy Mastura"
+    },
+    {
+      "issue": "re",
+      "date": "30 April",
+      "song": "Setia Ku Korbankan",
+      "artist": "Fauziah Latiff"
+    },
+    {
+      "issue": "E0006",
+      "date": "7 Mei",
+      "song": "Langsung Tak Faham",
+      "artist": "XPDC"
+    },
+    {
+      "issue": "E0007",
+      "date": "14 Mei",
+      "song": "Cinta Sate",
+      "artist": "Senario"
+    },
+    {
+      "issue": "E0008",
+      "date": "21 Mei",
+      "song": "Di Sini Kasih Ku Abadi",
+      "artist": "Rahmat Ekamatra"
+    },
+    {
+      "issue": "re",
+      "date": "28 Mei",
+      "song": "Cinta Sate",
+      "artist": "Senario"
+    },
+    {
+      "issue": "E0009",
+      "date": "4 Jun",
+      "song": "725 1364",
+      "artist": "X-Factor"
+    },
+    {
+      "issue": "E0010",
+      "date": "11 Jun",
+      "song": "Jika",
+      "artist": "Melly Goeslaw dan Ari Lasso"
+    },
+    {
+      "issue": "E0010",
+      "date": "18 Jun",
+      "song": "Jika",
+      "artist": "Melly Goeslaw dan Ari Lasso"
+    },
+    {
+      "issue": "E0010",
+      "date": "25 Jun",
+      "song": "Jika",
+      "artist": "Melly Goeslaw dan Ari Lasso"
+    },
+    {
+      "issue": "E0010",
+      "date": "2 Julai",
+      "song": "Jika",
+      "artist": "Melly Goeslaw dan Ari Lasso"
+    },
+    {
+      "issue": "E0010",
+      "date": "9 Julai",
+      "song": "Jika",
+      "artist": "Melly Goeslaw dan Ari Lasso"
+    },
+    {
+      "issue": "E0010",
+      "date": "16 Julai",
+      "song": "Jika",
+      "artist": "Melly Goeslaw dan Ari Lasso"
+    },
+    {
+      "issue": "E0010",
+      "date": "23 Julai",
+      "song": "Jika",
+      "artist": "Melly Goeslaw dan Ari Lasso"
+    },
+    {
+      "issue": "E0010",
+      "date": "30 Julai",
+      "song": "Jika",
+      "artist": "Melly Goeslaw dan Ari Lasso"
+    },
+    {
+      "issue": "E0010",
+      "date": "6 Ogos",
+      "song": "Jika",
+      "artist": "Melly Goeslaw dan Ari Lasso"
+    },
+    {
+      "issue": "E0011",
+      "date": "13 Ogos",
+      "song": "Mencintaimu",
+      "artist": "Krisdayanti"
+    },
+    {
+      "issue": "re",
+      "date": "20 Ogos",
+      "song": "Jika",
+      "artist": "Melly Goeslaw dan Ari Lasso"
+    },
+    {
+      "issue": "re",
+      "date": "27 Ogos",
+      "song": "Jika",
+      "artist": "Melly Goeslaw dan Ari Lasso"
+    },
+    {
+      "issue": "E0012",
+      "date": "3 September",
+      "song": "Veto",
+      "artist": "Black Maria"
+    },
+    {
+      "issue": "E0012",
+      "date": "10 September",
+      "song": "Veto",
+      "artist": "Black Maria"
+    },
+    {
+      "issue": "E0012",
+      "date": "17 September",
+      "song": "Veto",
+      "artist": "Black Maria"
+    },
+    {
+      "issue": "E0013",
+      "date": "24 September",
+      "song": "Dalam Taman Syahdu",
+      "artist": "Siti Nurhaliza"
+    },
+    {
+      "issue": "E0014",
+      "date": "1 Oktober",
+      "song": "Seribu Mawar",
+      "artist": "Sharifah Aini"
+    },
+    {
+      "issue": "E0014",
+      "date": "8 Oktober",
+      "song": "Seribu Mawar",
+      "artist": "Sharifah Aini"
+    },
+    {
+      "issue": "E0015",
+      "date": "15 Oktober",
+      "song": "Kembali Lagi Di Sisimu",
+      "artist": "Farah Asyikin"
+    },
+    {
+      "issue": "E0016",
+      "date": "22 Oktober",
+      "song": "Tegar",
+      "artist": "Rossa"
+    },
+    {
+      "issue": "E0016",
+      "date": "29 Oktober",
+      "song": "Tegar",
+      "artist": "Rossa"
+    },
+    {
+      "issue": "E0016",
+      "date": "5 November",
+      "song": "Tegar",
+      "artist": "Rossa"
+    },
+    {
+      "issue": "E0017",
+      "date": "12 November",
+      "song": "Seperti Yang Ku Jangka",
+      "artist": "Indigo dan KRU"
+    },
+    {
+      "issue": "E0017",
+      "date": "19 November",
+      "song": "Seperti Yang Ku Jangka",
+      "artist": "Indigo dan KRU"
+    },
+    {
+      "issue": "E0018",
+      "date": "26 November",
+      "song": "Bengang",
+      "artist": "Manterra"
+    },
+    {
+      "issue": "E0018",
+      "date": "3 Disember",
+      "song": "Bengang",
+      "artist": "Manterra"
+    },
+    {
+      "issue": "E0018",
+      "date": "10 Disember",
+      "song": "Bengang",
+      "artist": "Manterra"
+    },
+    {
+      "issue": "E0018",
+      "date": "17 Disember",
+      "song": "Bengang",
+      "artist": "Manterra"
+    },
+    {
+      "issue": "E0019",
+      "date": "24 Disember",
+      "song": "Kasih Berubah",
+      "artist": "Ferhad Ibrahim"
+    },
+    {
+      "issue": "E0019",
+      "date": "31 Disember",
+      "song": "Kasih Berubah",
+      "artist": "Ferhad Ibrahim"
+    }
+  ],
+  "meta": {
+    "title": "Senarai Lagu Juara Carta Era 2000 - Muat turun percuma",
+    "description": "Senarai lagu yang menjadi juara mingguan Carta Era pada tahun 2000, mengikut jilid dan tarikh carta. Mengandungi 53 rekod. Muat turun dalam format Excel, CSV, PDF.",
+    "seo_title": "Senarai Lagu Juara Carta Era 2000 | ListBase",
+    "seo_description": "Muat turun Senarai Lagu Juara Carta Era 2000 — 53 rekod. Tersedia dalam format Excel, CSV, PDF.",
+    "key_takeaways": [
+      "Mengandungi 53 rekod / 4 medan",
+      "Muat turun percuma dalam format Excel, CSV dan PDF",
+      "Sumber data: https://ms.wikipedia.org/wiki/Senarai_Lagu_Juara_Carta_Era_2000"
+    ]
+  }
+}
