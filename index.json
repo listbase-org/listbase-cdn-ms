@@ -1,8 +1,8 @@
 {
   "lang": "ms",
-  "generated": "2026-12-24T02:39:11.292Z",
-  "total_datasets": 812,
-  "total_records": 575308,
+  "generated": "2026-12-24T02:39:20.613Z",
+  "total_datasets": 813,
+  "total_records": 575360,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 16
+      "dataset_count": 17
     },
     {
       "id": "politics",
@@ -7666,6 +7666,31 @@
         "xlsx": {
           "name": "ms-undang-undang-keluarga-islam-negeri_MS.xlsx",
           "size": 7257
+        }
+      }
+    },
+    {
+      "id": "ms-juara-carta-radio-muzik-rtm-1996",
+      "name": "Senarai Juara Carta Radio Muzik RTM 1996",
+      "category": "music",
+      "record_count": 52,
+      "columns": [
+        "issue",
+        "date",
+        "song",
+        "singer"
+      ],
+      "source": "https://ms.wikipedia.org/wiki/Senarai_Juara_Carta_Radio_Muzik_RTM_1996",
+      "updated": "2026-12",
+      "size": 8128,
+      "files": {
+        "csv": {
+          "name": "ms-juara-carta-radio-muzik-rtm-1996_MS.csv",
+          "size": 2647
+        },
+        "xlsx": {
+          "name": "ms-juara-carta-radio-muzik-rtm-1996_MS.xlsx",
+          "size": 8387
         }
       }
     },
