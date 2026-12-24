@@ -1,8 +1,8 @@
 {
   "lang": "ms",
-  "generated": "2026-12-23T02:33:03.846Z",
-  "total_datasets": 810,
-  "total_records": 575196,
+  "generated": "2026-12-24T02:39:02.991Z",
+  "total_datasets": 811,
+  "total_records": 575255,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "politics",
@@ -7945,6 +7945,39 @@
         "xlsx": {
           "name": "ms-lagu-rakyat-melayu_MS.xlsx",
           "size": 7403
+        }
+      }
+    },
+    {
+      "id": "ms-lagu-sulung-peserta-akademi-fantasia",
+      "name": "Senarai Lagu Sulung Peserta Akademi Fantasia",
+      "category": "music",
+      "record_count": 59,
+      "columns": [
+        "song",
+        "contestant",
+        "genre",
+        "composer",
+        "season",
+        "position",
+        "aim",
+        "ajl",
+        "apm",
+        "sf_mm",
+        "ae_ame",
+        "album"
+      ],
+      "source": "https://ms.wikipedia.org/wiki/Senarai_lagu_sulung_peserta_Akademi_Fantasia",
+      "updated": "2026-12",
+      "size": 20621,
+      "files": {
+        "csv": {
+          "name": "ms-lagu-sulung-peserta-akademi-fantasia_MS.csv",
+          "size": 5910
+        },
+        "xlsx": {
+          "name": "ms-lagu-sulung-peserta-akademi-fantasia_MS.xlsx",
+          "size": 11094
         }
       }
     },
