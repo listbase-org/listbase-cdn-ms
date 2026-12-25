@@ -1,8 +1,8 @@
 {
   "lang": "ms",
-  "generated": "2026-12-25T02:30:01.989Z",
-  "total_datasets": 814,
-  "total_records": 575377,
+  "generated": "2026-12-25T02:30:10.932Z",
+  "total_datasets": 815,
+  "total_records": 575398,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "law",
@@ -7093,6 +7093,29 @@
         "xlsx": {
           "name": "ms-dialek-melayu-malaysia_MS.xlsx",
           "size": 6816
+        }
+      }
+    },
+    {
+      "id": "ms-ejaan-lama-bahasa-melayu",
+      "name": "Senarai Ejaan Lama Bahasa Melayu",
+      "category": "language",
+      "record_count": 21,
+      "columns": [
+        "old_spelling",
+        "letter"
+      ],
+      "source": "https://ms.wikipedia.org/wiki/Senarai_Ejaan_lama_Bahasa_Melayu_beserta_kata_pinjaman",
+      "updated": "2026-12",
+      "size": 2816,
+      "files": {
+        "csv": {
+          "name": "ms-ejaan-lama-bahasa-melayu_MS.csv",
+          "size": 315
+        },
+        "xlsx": {
+          "name": "ms-ejaan-lama-bahasa-melayu_MS.xlsx",
+          "size": 7095
         }
       }
     },
