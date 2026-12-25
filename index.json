@@ -1,8 +1,8 @@
 {
   "lang": "ms",
-  "generated": "2026-12-25T02:30:10.932Z",
-  "total_datasets": 815,
-  "total_records": 575398,
+  "generated": "2026-12-25T02:30:20.375Z",
+  "total_datasets": 816,
+  "total_records": 575445,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "geography",
@@ -4931,6 +4931,30 @@
         "xlsx": {
           "name": "ms-masakan-india-malaysia_MS.xlsx",
           "size": 10959
+        }
+      }
+    },
+    {
+      "id": "ms-masakan-johor",
+      "name": "Hidangan Masakan Johor",
+      "category": "food",
+      "record_count": 47,
+      "columns": [
+        "name",
+        "category_group",
+        "description"
+      ],
+      "source": "https://ms.wikipedia.org/wiki/Masakan_Johor",
+      "updated": "2026-12",
+      "size": 11795,
+      "files": {
+        "csv": {
+          "name": "ms-masakan-johor_MS.csv",
+          "size": 6934
+        },
+        "xlsx": {
+          "name": "ms-masakan-johor_MS.xlsx",
+          "size": 9852
         }
       }
     },

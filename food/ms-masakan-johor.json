@@ -1,0 +1,276 @@
+{
+  "id": "ms-masakan-johor",
+  "name": "Hidangan Masakan Johor",
+  "title": "Hidangan Masakan Johor",
+  "description": "Senarai makanan, minuman dan kuih dalam masakan Johor, dikelompokkan mengikut pengaruh (Melayu, Arab, Jawa, Bugis) serta minuman dan kuih.",
+  "category": "food",
+  "source": "https://ms.wikipedia.org/wiki/Masakan_Johor",
+  "source_url": "https://ms.wikipedia.org/wiki/Masakan_Johor",
+  "updated": "2026-12",
+  "record_count": 47,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "category_group",
+      "label": "Category Group",
+      "type": "string"
+    },
+    {
+      "key": "description",
+      "label": "Description",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Laksa Johor",
+      "category_group": "Makanan > Melayu",
+      "description": "makanan yang berasal dari Johor. Ianya berbeza dari laksa Pulau Pinang kerana menggunakan santan kelapa untuk kuahnya. Mi Laksa yang digunakan berbentuk spagheti."
+    },
+    {
+      "name": "Mi bandung",
+      "category_group": "Makanan > Melayu",
+      "description": "juga masakan yang berasal dari negeri Johor dan amat terkenal di Muar. Perkataan ‘bandung’ tidak berasal dari Bandung, Indonesia tetapi membawa maksud pelbagai bahan-bahan yang disatukan dari pelbagai rencah. Kebiasaanya mi bandung ini diletakkan udang kering bagi menaikkan aroma dan rasa."
+    },
+    {
+      "name": "Mi rebus",
+      "category_group": "Makanan > Melayu",
+      "description": "ialah makanan terkenal yang terkandung mi yang di celur dan di hidangkan bersama kuahnya tersendiri, telur rebus dan bahan sampingan. Hidangan ini berasal daripada Johor dan dicipta oleh etnik Melayu, ia juga bernama mi jawa dan tiada mengena dengan Jawa."
+    },
+    {
+      "name": "Mi rojak",
+      "category_group": "Makanan > Melayu",
+      "description": "makanan ini berasal daripada Johor dan dicipta oleh Melayu Johor, ia berbeza dengan Pasembor atau Rojak mamak."
+    },
+    {
+      "name": "Otak-otak",
+      "category_group": "Makanan > Melayu",
+      "description": "Antara otak-otak yang terkenal ialah ‘otak-otak Muar,Kempas, Gelang Patah dan otak-otak Peranakan Cina."
+    },
+    {
+      "name": "Roti Jala",
+      "category_group": "Makanan > Melayu",
+      "description": "Nama ini bersesuaian dengan rupanya yang seakan jala dan cara membuat seperti menjala. Ianya di buat daripada adunan tepung dengan menggukan bekas acuan yang berlubang dan di masak di kuali leper kemudian di makan bersama Gulai atau Kari Malaysia."
+    },
+    {
+      "name": "Asam pedas",
+      "category_group": "Makanan > Melayu",
+      "description": "Asam pedas merupakan hidangan Melayu yang mempunyai rasa pedas dan manis. Asam pedas Johor menggunakan daun kesum dan bunga kantan berbeza Adam pedas Melaka."
+    },
+    {
+      "name": "Asam rebus",
+      "category_group": "Makanan > Melayu",
+      "description": "Asam rebus merupakan hidangan asal Johor mempunyai warna lebih kuning, hidangan ini hampir dengan Asam pedas Kedah."
+    },
+    {
+      "name": "Kuzi",
+      "category_group": "Makanan > Melayu",
+      "description": "hidangan ini berasal daripada Johor dan Kelantan ia seperti Kerutuk dan Rendang."
+    },
+    {
+      "name": "Ayam masak merah",
+      "category_group": "Makanan > Melayu",
+      "description": "hidangan ini berasal daripada Johor juga terkenal di Singapura. Bahan utama tomato puri dan rempah sekawan."
+    },
+    {
+      "name": "Ayam masak serai",
+      "category_group": "Makanan > Melayu",
+      "description": "hidangan ini hampir serupa ayam masak merah tetapi menggunakan lebih banyak serai."
+    },
+    {
+      "name": "Gulai Asam pedas",
+      "category_group": "Makanan > Melayu",
+      "description": "hidangan ini seperti asam pedas tetapi kuahnya lebih cair dan dicampur jeruk sawi, jeruk belimbing buluh atau sebaliknya"
+    },
+    {
+      "name": "Gulai Malaysia",
+      "category_group": "Makanan > Melayu",
+      "description": "hidangan ini berasaskan bahan tumis dan santan, banyak jenis kuah gulai dihasilkan oleh masyarakat melayu Malaysia antaranya gulai kuning ada dua jenis, gulai oren dan gulai kari."
+    },
+    {
+      "name": "Kari Malaysia",
+      "category_group": "Makanan > Melayu",
+      "description": "hidangan ini diinovasikan oleh Masyarakat Melayu Malaysia, ia tidak sama dengan kari India. Kari Malaysia ada dua iaitu bersantan dan tidak bersantan."
+    },
+    {
+      "name": "Rojak petis",
+      "category_group": "Makanan > Melayu",
+      "description": ""
+    },
+    {
+      "name": "Rojak asma",
+      "category_group": "Makanan > Melayu",
+      "description": "makanan ini hampir sama dengan rojak mamak ataupun mi rojak."
+    },
+    {
+      "name": "Lontong basah",
+      "category_group": "Makanan > Melayu",
+      "description": "makanan ini berasal daripada Johor, ia perpaduan ketupat atau nasi impit dan kuah lodeh."
+    },
+    {
+      "name": "Lontong kering",
+      "category_group": "Makanan > Melayu",
+      "description": "makanan ini berasal daripada Johor, ia perpaduan antara ketupat atau nasi impit dan dimakan bersama Sambal kacang atau Kuah kacang."
+    },
+    {
+      "name": "Lontong goreng",
+      "category_group": "Makanan > Melayu",
+      "description": "makanan ini berasal daripada Johor, ia seperti Lontong goreng tetapi di tumis bahannya seperti kuetiau goreng."
+    },
+    {
+      "name": "Kuah kacang",
+      "category_group": "Makanan > Melayu",
+      "description": "ia sejenis kuah yang berasaskan kacang tanah, dimakan bersama Sate, Lontong kering atau Mi rojak. Kuah kacang juga ada jenis basah dan kering."
+    },
+    {
+      "name": "Sambal kacang",
+      "category_group": "Makanan > Melayu",
+      "description": "cara memasak seperti menumis sambal dan cara mereneh seperti kuah kacang, di masak sehingga kering."
+    },
+    {
+      "name": "Sambal tumis",
+      "category_group": "Makanan > Melayu",
+      "description": "hidangan ini berasal daripada Johor dan tersebar luas di Malaysia , ia dimakan bersama Ubi kayu rebus, Mi siput, Nasi lemak dan lempeng."
+    },
+    {
+      "name": "Sambal kicap",
+      "category_group": "Makanan > Melayu",
+      "description": "berasal daripada Johor."
+    },
+    {
+      "name": "Mi siput",
+      "category_group": "Makanan > Melayu",
+      "description": "berasal daripada Muar dan di makan bersama Sambal tumis atau Sambal kicap."
+    },
+    {
+      "name": "Pisang goreng",
+      "category_group": "Makanan > Melayu",
+      "description": "kudapan yang berasaskan pisang kemudian dicelup didalam adunan tepung lalu di goreng, orang Johor biasanya cicah dengan sambal kicap."
+    },
+    {
+      "name": "Nasi beriani gam",
+      "category_group": "Makanan > Melayu",
+      "description": "Amat terkenal di daerah Batu Pahat. Makanan ini dipengaruhi oleh India kerana terdapat kisah seorang India Muslim telah memperkenalkan masakan ini dan akhirnya menjadi makanan tradisional negeri ini pada awal 1900 M."
+    },
+    {
+      "name": "Nasi beringin",
+      "category_group": "Makanan > Melayu",
+      "description": "berasal dari Muar, pada awalnya ia dihidangkan di kalangan kerabat Diraja Johor."
+    },
+    {
+      "name": "Bubur lambuk",
+      "category_group": "Makanan > Melayu",
+      "description": "berasal daripada Johor, ia berbeza dengan kawasan pantai timur bersifat manis , manakala di Johor bersifat berempah dan rasa yang seimbang tidak terlalu masin. Bubur lambuk ada dua versi iaitu bubur lambuk rempah sup dan bubur lambuk rempaklh kari."
+    },
+    {
+      "name": "Cekodok",
+      "category_group": "Makanan > Melayu",
+      "description": "diperbuat daripada tepung gandum dan pisang kemudian di goreng, tekstur lembut."
+    },
+    {
+      "name": "Jemput-jemput",
+      "category_group": "Makanan > Melayu",
+      "description": "diperbuat daripada tepung gandum, bawang merah dan ikan bilis kemudian di goreng, tekstur kenyal sedikit."
+    },
+    {
+      "name": "Halwa maskat",
+      "category_group": "Makanan > Pengaruh Arab",
+      "description": "Makanan ini dipercayai merupakan hidangan pencuci mulut yang berasal dari Oman, dan turut menjadi tradisi Masyarakat Banjar. Manisan ini diperbuat daripada tepung yang dibasuh dan ditapis untuk mendapatkan pati tepung sebelum di peram selama 3 hari sebelum di masak di atas dapur, ia digaulkan bersama minyak sapi dan kismis, hidangan ini sangat rumit disediakan tetapi sangat unik dan sedap dimakan, ia sangat sukar ditemui kini kerana kerumitan membuatnya dan tiada lagi generasi kini yang ingin belajar membuat hidangan ini."
+    },
+    {
+      "name": "Kacang pol",
+      "category_group": "Makanan > Pengaruh Arab",
+      "description": "Makanan ini adaptasi daripada Kacang Fool di timur tengah dan di ubah mengikut citara orang Melayu Johor ."
+    },
+    {
+      "name": "Nasi Ambeng",
+      "category_group": "Makanan > Jawa",
+      "description": "Pengaruh masakan Jawa sangat kuat dan juga banyak menyumbang kepada masakan Johor. Antaranya nasi ambeng, lontong dan ungkep. Nasi ambeng adalah nasi yang dihidangkan ketika majlis yasin ataupun tahlil. Hidangan ini biasanya di sediakan untuk empat orang yang akan makan di dalam satu hidangan yang sama di mana terdapat campuran lauk termasuk serunding kelapa, mi, iakan kering dan sebagainya."
+    },
+    {
+      "name": "Soto",
+      "category_group": "Makanan > Jawa",
+      "description": "Boleh dimakan dengan mee mahupun nasi himpit yang disertai dengan kuah sup dan sambal kicap."
+    },
+    {
+      "name": "Pecal",
+      "category_group": "Makanan > Jawa",
+      "description": ""
+    },
+    {
+      "name": "Tauhu bakar",
+      "category_group": "Makanan > Jawa",
+      "description": ""
+    },
+    {
+      "name": "Lontong",
+      "category_group": "Makanan > Jawa",
+      "description": ""
+    },
+    {
+      "name": "Lodeh",
+      "category_group": "Makanan > Jawa",
+      "description": ""
+    },
+    {
+      "name": "Burasak",
+      "category_group": "Makanan > Bugis",
+      "description": "sejenis makanan orang-orang Bugis. Beras yang di bungkus dengan menggunakan daun pusang muda dan di masak besama santan. Boleh di dapati pada hari perayaan samada hari raya puasa atau hari raya korban."
+    },
+    {
+      "name": "Botok-botok",
+      "category_group": "Makanan > Bugis",
+      "description": ""
+    },
+    {
+      "name": "Sirap bandung",
+      "category_group": "Minuman",
+      "description": ""
+    },
+    {
+      "name": "Bandung anggur",
+      "category_group": "Minuman",
+      "description": ""
+    },
+    {
+      "name": "Air katira",
+      "category_group": "Minuman",
+      "description": ""
+    },
+    {
+      "name": "Cendol",
+      "category_group": "Minuman",
+      "description": ""
+    },
+    {
+      "name": "Penderam",
+      "category_group": "Kuih",
+      "description": ""
+    },
+    {
+      "name": "Wajik sirat",
+      "category_group": "Kuih",
+      "description": "makanan ini dibuat oleh Melayu Johor yang terinspirasi daripada Wajik etnik Jawa."
+    },
+    {
+      "name": "Pisang salai",
+      "category_group": "Kuih",
+      "description": ""
+    }
+  ],
+  "meta": {
+    "title": "Hidangan Masakan Johor - Muat turun percuma",
+    "description": "Senarai makanan, minuman dan kuih dalam masakan Johor, dikelompokkan mengikut pengaruh (Melayu, Arab, Jawa, Bugis) serta minuman dan kuih. Mengandungi 47 rekod. Muat turun dalam format Excel, CSV, PDF.",
+    "seo_title": "Hidangan Masakan Johor | ListBase",
+    "seo_description": "Muat turun Hidangan Masakan Johor — 47 rekod. Tersedia dalam format Excel, CSV, PDF.",
+    "key_takeaways": [
+      "Mengandungi 47 rekod / 3 medan",
+      "Muat turun percuma dalam format Excel, CSV dan PDF",
+      "Sumber data: https://ms.wikipedia.org/wiki/Masakan_Johor"
+    ]
+  }
+}
