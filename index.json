@@ -1,8 +1,8 @@
 {
   "lang": "ms",
-  "generated": "2026-12-24T02:39:20.613Z",
-  "total_datasets": 813,
-  "total_records": 575360,
+  "generated": "2026-12-25T02:30:01.989Z",
+  "total_datasets": 814,
+  "total_records": 575377,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "society",
@@ -20124,6 +20124,29 @@
         "xlsx": {
           "name": "ms-produk-teknologi-tempatan-mysti_MS.xlsx",
           "size": 48398
+        }
+      }
+    },
+    {
+      "id": "ms-reptilia-malaysia",
+      "name": "Senarai Reptilia di Malaysia",
+      "category": "science",
+      "record_count": 17,
+      "columns": [
+        "name",
+        "group"
+      ],
+      "source": "https://ms.wikipedia.org/wiki/Senarai_haiwan_Malaysia",
+      "updated": "2026-12",
+      "size": 2663,
+      "files": {
+        "csv": {
+          "name": "ms-reptilia-malaysia_MS.csv",
+          "size": 515
+        },
+        "xlsx": {
+          "name": "ms-reptilia-malaysia_MS.xlsx",
+          "size": 7048
         }
       }
     },
