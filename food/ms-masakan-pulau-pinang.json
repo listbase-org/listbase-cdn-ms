@@ -1,0 +1,268 @@
+{
+  "id": "ms-masakan-pulau-pinang",
+  "name": "Hidangan Masakan Pulau Pinang",
+  "title": "Hidangan Masakan Pulau Pinang",
+  "description": "Hidangan dan snek dalam masakan Pulau Pinang, dikumpulkan mengikut bahagian snek, hidangan utama dan pencuci mulut, berserta keterangan.",
+  "category": "food",
+  "source": "https://ms.wikipedia.org/wiki/Masakan_Pulau_Pinang",
+  "source_url": "https://ms.wikipedia.org/wiki/Masakan_Pulau_Pinang",
+  "updated": "2026-12",
+  "record_count": 37,
+  "columns": [
+    {
+      "key": "hidangan",
+      "label": "Hidangan",
+      "type": "string"
+    },
+    {
+      "key": "bahagian",
+      "label": "Bahagian",
+      "type": "string"
+    },
+    {
+      "key": "jenis",
+      "label": "Jenis",
+      "type": "string"
+    },
+    {
+      "key": "keterangan",
+      "label": "Keterangan",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "hidangan": "Apom (Tamil: அப்பம்)",
+      "bahagian": "Snek",
+      "jenis": "India",
+      "keterangan": "lempeng gaya India dengan lapisan nipis. Rangup di luar tetapi lembut dan tebal di bahagian tengah. Tidak seperti Apam balik , ia tidak mempunyai inti."
+    },
+    {
+      "hidangan": "Appalam (Tamil: அப்பளம்)",
+      "bahagian": "Snek",
+      "jenis": "India",
+      "keterangan": "kerepek berbentuk cakera yang nipis dan rangup, diperbuat daripada adunan tepung kacang hitam yang dibumbui. Boleh juga diperbuat daripada kacang dal, kacang kuda, beras atau ubi kentang."
+    },
+    {
+      "hidangan": "Samosa (Tamil: சமோசா)",
+      "bahagian": "Snek",
+      "jenis": "India",
+      "keterangan": "pastri bergoreng atau dibakar berinti savuri seperti kentang berempah, bawang, kacang peas, lentil, makaroni, mi dan/atau daging kisar."
+    },
+    {
+      "hidangan": "Bhajji (Tamil: பஜ்ஜி)",
+      "bahagian": "Snek",
+      "jenis": "India",
+      "keterangan": "snek berempah gaya India yang mirip jemput-jemput."
+    },
+    {
+      "hidangan": "Vadai (Tamil: வடை)",
+      "bahagian": "Snek",
+      "jenis": "India",
+      "keterangan": ""
+    },
+    {
+      "hidangan": "Eu char kuih （ Cakoi ） (Cina: 油炸粿)",
+      "bahagian": "Snek",
+      "jenis": "Cina",
+      "keterangan": "roti goreng gaya Cina yang biasanya dimakan bersama bubur nasi atau krim badam."
+    },
+    {
+      "hidangan": "Loh bak (鹵肉)",
+      "bahagian": "Snek",
+      "jenis": "Cina",
+      "keterangan": "daging babi cincang diperap, digulung dalam lapisan kacang soya nipis dan digoreng. Dihidangkan bersama kuah loh dan sos cili."
+    },
+    {
+      "hidangan": "Phong pneah (Cina: 清糖餅)",
+      "bahagian": "Snek",
+      "jenis": "Cina",
+      "keterangan": "pastri coklat muda berinti gula putih cair."
+    },
+    {
+      "hidangan": "Popia (Cina: 薄餅)",
+      "bahagian": "Snek",
+      "jenis": "Peranakan",
+      "keterangan": "popia gaya Teochew berinti sengkuang, tauhu, telur hancur, pes cili dan sos manis."
+    },
+    {
+      "hidangan": "Otak-otak",
+      "bahagian": "Snek",
+      "jenis": "Melayu",
+      "keterangan": "isi ikan segar yang dikisar bersama rempah ringan, santan, daun limau purut dan herba wangi, dibungkus dalam daun pisang dan dikukus atau dibakar. Dikatakan berasal dari Johor."
+    },
+    {
+      "hidangan": "Nasi daun pisang (Tamil: வாழையிலைச் சோறு கறி)",
+      "bahagian": "Hidangan utama",
+      "jenis": "",
+      "keterangan": "nasi putih disajikan di atas daun pisang bersama pelbagai sayur, lauk berkuah, acar dan/atau appalam."
+    },
+    {
+      "hidangan": "Satti sorru (Tamil: சட்டி சோறு)",
+      "bahagian": "Hidangan utama",
+      "jenis": "",
+      "keterangan": "nasi periuk tanah liat gaya India, digaul dengan kuah kari."
+    },
+    {
+      "hidangan": "Biryani (Tamil: பிரியாணி)",
+      "bahagian": "Hidangan utama",
+      "jenis": "",
+      "keterangan": "juga dikenali sebagai nasi beriani dengan pelbagai variasi."
+    },
+    {
+      "hidangan": "Kari kepala ikan (Tamil: மீன் தலை கறி)",
+      "bahagian": "Hidangan utama",
+      "jenis": "",
+      "keterangan": "kepala ikan merah dimasak dalam kari bersama bendi, tomato dan terung. Passions of Kerala di Jalan Burmah terkenal dengan hidangan ini."
+    },
+    {
+      "hidangan": "Mee goreng mamak (Tamil: மாமா வறுத்த மி)",
+      "bahagian": "Hidangan utama",
+      "jenis": "",
+      "keterangan": "mi kuning digoreng dengan udang, ayam, tauhu, sayur, tomato, telur dan rempah."
+    },
+    {
+      "hidangan": "Mee rebus (Tamil: அவித்த மி)",
+      "bahagian": "Hidangan utama",
+      "jenis": "",
+      "keterangan": "kuah keledek manis dituang ke atas mi kuning dan taugeh, dihias sotong, cucur udang, telur rebus dan bawang goreng."
+    },
+    {
+      "hidangan": "Nasi Kandar (Tamil: நாசிக் கண்டார்)",
+      "bahagian": "Hidangan utama",
+      "jenis": "",
+      "keterangan": "nasi kukus dengan pelbagai jenis kari dan lauk. Lokasi terkenal ialah Line Clear di Jalan Penang."
+    },
+    {
+      "hidangan": "Pasembur (Tamil: பசெம்பூர்)",
+      "bahagian": "Hidangan utama",
+      "jenis": "",
+      "keterangan": "salad pedas yang terdiri daripada cucur dan sayuran parut dijual oleh India Muslim."
+    },
+    {
+      "hidangan": "Acar Pulau Pinang (Tamil: பினாங்கு ஊறுகாய்)",
+      "bahagian": "Hidangan utama",
+      "jenis": "",
+      "keterangan": "acar India diperbuat daripada buah/sayur yang dimasak dengan minyak bijan atau air garam serta rempah."
+    },
+    {
+      "hidangan": "Bak kut teh (Cina: 肉骨茶)",
+      "bahagian": "Hidangan utama",
+      "jenis": "",
+      "keterangan": "sup iga babi bersama bebola daging dalam kuah herba berempah."
+    },
+    {
+      "hidangan": "Bee Tai Bak atau Mee Tai Mak (Cina: 米苔目)",
+      "bahagian": "Hidangan utama",
+      "jenis": "",
+      "keterangan": "mi halus dalam sup jernih bersama daging cincang."
+    },
+    {
+      "hidangan": "Char Koay Kak (Cina: 炒粿角)",
+      "bahagian": "Hidangan utama",
+      "jenis": "",
+      "keterangan": "kek beras goreng."
+    },
+    {
+      "hidangan": "Kuetiau goreng (Cina: 炒粿條)",
+      "bahagian": "Hidangan utama",
+      "jenis": "",
+      "keterangan": "kuetiau goreng pedas dengan makanan laut dan telur goreng."
+    },
+    {
+      "hidangan": "Nasi ayam claypot (Cina: 砂煲飯)",
+      "bahagian": "Hidangan utama",
+      "jenis": "",
+      "keterangan": "nasi ayam dimasak dalam periuk tanah liat dengan sosej Cina, telur, ikan masin dan cendawan."
+    },
+    {
+      "hidangan": "Mi sup itik (Cina: 鴨腿麵線)",
+      "bahagian": "Hidangan utama",
+      "jenis": "",
+      "keterangan": "sup herba pekat bersama mi halus dan peha itik."
+    },
+    {
+      "hidangan": "Telur dadar tiram goreng atau Oh Chien (Cina: 蚵煎)",
+      "bahagian": "Hidangan utama",
+      "jenis": "",
+      "keterangan": "telur dadar tiram dihias daun ketumbar dan sos cili bawang putih."
+    },
+    {
+      "hidangan": "Nasi ayam Hainan (Cina: 海南雞飯)",
+      "bahagian": "Hidangan utama",
+      "jenis": "",
+      "keterangan": "nasi dimasak dengan stok ayam, dihidang bersama ayam stim atau panggang serta sayuran."
+    },
+    {
+      "hidangan": "Mi Hokkien atau Hae Mee (Cina: 福建麵)",
+      "bahagian": "Hidangan utama",
+      "jenis": "",
+      "keterangan": "mi bersama udang, telur, kangkung, taugeh dan stok udang & tulang babi."
+    },
+    {
+      "hidangan": "Mi lor (Cina: 鹵麵)",
+      "bahagian": "Hidangan utama",
+      "jenis": "",
+      "keterangan": "mi dalam kuah pekat dengan telur (termasuk telur itik), daging dan taugeh."
+    },
+    {
+      "hidangan": "Laksa Pulau Pinang",
+      "bahagian": "Hidangan utama",
+      "jenis": "",
+      "keterangan": "laksa beras tebal dalam kuah asam pedas berasaskan ikan, dihias daun pudina, timun, nenas dan bawang."
+    },
+    {
+      "hidangan": "Nasi Lemuni",
+      "bahagian": "Hidangan utama",
+      "jenis": "",
+      "keterangan": "nasi dimasak dengan daun lemuni, halia , bawang putih , halba , serai , bawang merah dan garam."
+    },
+    {
+      "hidangan": "Krim badam",
+      "bahagian": "Pencuci mulut",
+      "jenis": "",
+      "keterangan": "pencuci mulut yang dijual di Restoran Traditional Home of Dessert di Jalan Kimberley. Digambarkan berbau seperti lipas dan pahit. Biasanya dimakan dengan Eu char kuih."
+    },
+    {
+      "hidangan": "Cendol",
+      "bahagian": "Pencuci mulut",
+      "jenis": "",
+      "keterangan": "pencuci mulut dengan mi hijau dalam santan, gula merah dan ais kisar."
+    },
+    {
+      "hidangan": "Tau Foo Fah atau Tau Hua (Cina: 豆腐花)",
+      "bahagian": "Pencuci mulut",
+      "jenis": "",
+      "keterangan": "puding tauhu lembut dalam sirap gula."
+    },
+    {
+      "hidangan": "Ais kacang",
+      "bahagian": "Pencuci mulut",
+      "jenis": "",
+      "keterangan": "kacang merah, jeli, barli, jagung dan buah dilitupi ais kisar dengan sirap ros, gula merah dan susu pekat."
+    },
+    {
+      "hidangan": "Pulot tartal",
+      "bahagian": "Pencuci mulut",
+      "jenis": "",
+      "keterangan": "pencuci mulut pulut Nyonya."
+    },
+    {
+      "hidangan": "Rojak",
+      "bahagian": "Pencuci mulut",
+      "jenis": "",
+      "keterangan": "hidangan buah dan sayur dalam pes udang dan cili."
+    }
+  ],
+  "meta": {
+    "title": "Hidangan Masakan Pulau Pinang - Muat turun percuma",
+    "description": "Hidangan dan snek dalam masakan Pulau Pinang, dikumpulkan mengikut bahagian snek, hidangan utama dan pencuci mulut, berserta keterangan. Mengandungi 37 rekod. Muat turun dalam format Excel, CSV, PDF.",
+    "seo_title": "Hidangan Masakan Pulau Pinang | ListBase",
+    "seo_description": "Muat turun Hidangan Masakan Pulau Pinang — 37 rekod. Tersedia dalam format Excel, CSV, PDF.",
+    "key_takeaways": [
+      "Mengandungi 37 rekod / 4 medan",
+      "Muat turun percuma dalam format Excel, CSV dan PDF",
+      "Sumber data: https://ms.wikipedia.org/wiki/Masakan_Pulau_Pinang"
+    ]
+  }
+}

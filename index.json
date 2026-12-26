@@ -1,8 +1,8 @@
 {
   "lang": "ms",
-  "generated": "2026-12-26T02:41:02.564Z",
-  "total_datasets": 818,
-  "total_records": 575483,
+  "generated": "2026-12-26T02:41:13.119Z",
+  "total_datasets": 819,
+  "total_records": 575520,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "geography",
@@ -4980,6 +4980,31 @@
         "xlsx": {
           "name": "ms-masakan-johor_MS.xlsx",
           "size": 9852
+        }
+      }
+    },
+    {
+      "id": "ms-masakan-pulau-pinang",
+      "name": "Hidangan Masakan Pulau Pinang",
+      "category": "food",
+      "record_count": 37,
+      "columns": [
+        "hidangan",
+        "bahagian",
+        "jenis",
+        "keterangan"
+      ],
+      "source": "https://ms.wikipedia.org/wiki/Masakan_Pulau_Pinang",
+      "updated": "2026-12",
+      "size": 10073,
+      "files": {
+        "csv": {
+          "name": "ms-masakan-pulau-pinang_MS.csv",
+          "size": 5341
+        },
+        "xlsx": {
+          "name": "ms-masakan-pulau-pinang_MS.xlsx",
+          "size": 9612
         }
       }
     },
