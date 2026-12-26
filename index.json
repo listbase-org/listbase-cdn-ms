@@ -1,8 +1,8 @@
 {
   "lang": "ms",
-  "generated": "2026-12-26T02:40:53.441Z",
-  "total_datasets": 817,
-  "total_records": 575462,
+  "generated": "2026-12-26T02:41:02.564Z",
+  "total_datasets": 818,
+  "total_records": 575483,
   "categories": [
     {
       "id": "agriculture",
@@ -30,7 +30,7 @@
     },
     {
       "id": "finance",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "food",
@@ -4323,6 +4323,31 @@
         "xlsx": {
           "name": "ms-bank_MS.xlsx",
           "size": 13517
+        }
+      }
+    },
+    {
+      "id": "ms-bank-terbesar-malaysia",
+      "name": "Bank terbesar di Malaysia",
+      "category": "finance",
+      "record_count": 21,
+      "columns": [
+        "kedudukan",
+        "bank",
+        "jumlah_aset_rm_bil",
+        "jumlah_nilai_bersih_rm_bil"
+      ],
+      "source": "https://ms.wikipedia.org/wiki/Senarai_bank_di_Malaysia",
+      "updated": "2026-12",
+      "size": 4712,
+      "files": {
+        "csv": {
+          "name": "ms-bank-terbesar-malaysia_MS.csv",
+          "size": 871
+        },
+        "xlsx": {
+          "name": "ms-bank-terbesar-malaysia_MS.xlsx",
+          "size": 7568
         }
       }
     },

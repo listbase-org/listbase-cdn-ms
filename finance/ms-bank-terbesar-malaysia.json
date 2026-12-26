@@ -1,0 +1,172 @@
+{
+  "id": "ms-bank-terbesar-malaysia",
+  "name": "Bank terbesar di Malaysia",
+  "title": "Bank terbesar di Malaysia",
+  "description": "Kedudukan bank terbesar di Malaysia mengikut jumlah aset dan jumlah nilai bersih dalam bilion ringgit.",
+  "category": "finance",
+  "source": "https://ms.wikipedia.org/wiki/Senarai_bank_di_Malaysia",
+  "source_url": "https://ms.wikipedia.org/wiki/Senarai_bank_di_Malaysia",
+  "updated": "2026-12",
+  "record_count": 21,
+  "columns": [
+    {
+      "key": "kedudukan",
+      "label": "Kedudukan",
+      "type": "number"
+    },
+    {
+      "key": "bank",
+      "label": "Bank",
+      "type": "string"
+    },
+    {
+      "key": "jumlah_aset_rm_bil",
+      "label": "Jumlah Aset Rm Bil",
+      "type": "number"
+    },
+    {
+      "key": "jumlah_nilai_bersih_rm_bil",
+      "label": "Jumlah Nilai Bersih Rm Bil",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "kedudukan": "1",
+      "bank": "Maybank",
+      "jumlah_aset_rm_bil": "765.3",
+      "jumlah_nilai_bersih_rm_bil": "108.248"
+    },
+    {
+      "kedudukan": "2",
+      "bank": "CIMB Bank",
+      "jumlah_aset_rm_bil": "514.482",
+      "jumlah_nilai_bersih_rm_bil": "55.447"
+    },
+    {
+      "kedudukan": "3",
+      "bank": "Public Bank Berhad",
+      "jumlah_aset_rm_bil": "407.575",
+      "jumlah_nilai_bersih_rm_bil": "97.053"
+    },
+    {
+      "kedudukan": "4",
+      "bank": "RHB Bank",
+      "jumlah_aset_rm_bil": "234.464",
+      "jumlah_nilai_bersih_rm_bil": "21.574"
+    },
+    {
+      "kedudukan": "5",
+      "bank": "Hong Leong Bank",
+      "jumlah_aset_rm_bil": "202.89",
+      "jumlah_nilai_bersih_rm_bil": "44.352"
+    },
+    {
+      "kedudukan": "6",
+      "bank": "AmBank",
+      "jumlah_aset_rm_bil": "144.989",
+      "jumlah_nilai_bersih_rm_bil": "12.268"
+    },
+    {
+      "kedudukan": "7",
+      "bank": "UOB Malaysia Bank",
+      "jumlah_aset_rm_bil": "110.318",
+      "jumlah_nilai_bersih_rm_bil": "-"
+    },
+    {
+      "kedudukan": "8",
+      "bank": "Bank Rakyat",
+      "jumlah_aset_rm_bil": "106",
+      "jumlah_nilai_bersih_rm_bil": "-"
+    },
+    {
+      "kedudukan": "9",
+      "bank": "OCBC Bank Malaysia",
+      "jumlah_aset_rm_bil": "93.065",
+      "jumlah_nilai_bersih_rm_bil": "-"
+    },
+    {
+      "kedudukan": "10",
+      "bank": "HSBC Bank Malaysia",
+      "jumlah_aset_rm_bil": "79.494",
+      "jumlah_nilai_bersih_rm_bil": "-"
+    },
+    {
+      "kedudukan": "11",
+      "bank": "Affin Bank",
+      "jumlah_aset_rm_bil": "71.985",
+      "jumlah_nilai_bersih_rm_bil": "4.663"
+    },
+    {
+      "kedudukan": "12",
+      "bank": "Bank Islam Malaysia",
+      "jumlah_aset_rm_bil": "66.246",
+      "jumlah_nilai_bersih_rm_bil": "6.571"
+    },
+    {
+      "kedudukan": "13",
+      "bank": "Standard Chartered Bank Malaysia",
+      "jumlah_aset_rm_bil": "44.863",
+      "jumlah_nilai_bersih_rm_bil": "2.279"
+    },
+    {
+      "kedudukan": "14",
+      "bank": "CitiBank Malaysia",
+      "jumlah_aset_rm_bil": "37.417",
+      "jumlah_nilai_bersih_rm_bil": "-"
+    },
+    {
+      "kedudukan": "15",
+      "bank": "Bank Simpanan Nasional (BSN)",
+      "jumlah_aset_rm_bil": "32.432",
+      "jumlah_nilai_bersih_rm_bil": "-"
+    },
+    {
+      "kedudukan": "16",
+      "bank": "Bank Muamalat Malaysia",
+      "jumlah_aset_rm_bil": "23.946",
+      "jumlah_nilai_bersih_rm_bil": "-"
+    },
+    {
+      "kedudukan": "17",
+      "bank": "Alliance Bank",
+      "jumlah_aset_rm_bil": "16.778",
+      "jumlah_nilai_bersih_rm_bil": "2.279"
+    },
+    {
+      "kedudukan": "18",
+      "bank": "Agrobank",
+      "jumlah_aset_rm_bil": "15.208",
+      "jumlah_nilai_bersih_rm_bil": "-"
+    },
+    {
+      "kedudukan": "19",
+      "bank": "Al-Rajhi Bank",
+      "jumlah_aset_rm_bil": "8.692",
+      "jumlah_nilai_bersih_rm_bil": "-"
+    },
+    {
+      "kedudukan": "20",
+      "bank": "MBSB Bank Berhad",
+      "jumlah_aset_rm_bil": "7.292",
+      "jumlah_nilai_bersih_rm_bil": "-"
+    },
+    {
+      "kedudukan": "21",
+      "bank": "Co-op Bank Pertama",
+      "jumlah_aset_rm_bil": "2.285",
+      "jumlah_nilai_bersih_rm_bil": "-"
+    }
+  ],
+  "meta": {
+    "title": "Bank terbesar di Malaysia - Muat turun percuma",
+    "description": "Kedudukan bank terbesar di Malaysia mengikut jumlah aset dan jumlah nilai bersih dalam bilion ringgit. Mengandungi 21 rekod. Muat turun dalam format Excel, CSV, PDF.",
+    "seo_title": "Bank terbesar di Malaysia | ListBase",
+    "seo_description": "Muat turun Bank terbesar di Malaysia — 21 rekod. Tersedia dalam format Excel, CSV, PDF.",
+    "key_takeaways": [
+      "Mengandungi 21 rekod / 4 medan",
+      "Muat turun percuma dalam format Excel, CSV dan PDF",
+      "Sumber data: https://ms.wikipedia.org/wiki/Senarai_bank_di_Malaysia"
+    ]
+  }
+}
