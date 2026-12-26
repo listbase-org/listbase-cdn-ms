@@ -1,8 +1,8 @@
 {
   "lang": "ms",
-  "generated": "2026-12-25T02:30:20.375Z",
-  "total_datasets": 816,
-  "total_records": 575445,
+  "generated": "2026-12-26T02:40:53.441Z",
+  "total_datasets": 817,
+  "total_records": 575462,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "tech",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "time",
@@ -21164,6 +21164,29 @@
         "xlsx": {
           "name": "ms-aplikasi-mudah-alih-kerajaan_MS.xlsx",
           "size": 40512
+        }
+      }
+    },
+    {
+      "id": "ms-kod-awalan-telefon-talian-tetap",
+      "name": "Kod awalan telefon talian tetap di Malaysia",
+      "category": "tech",
+      "record_count": 17,
+      "columns": [
+        "kod_awalan",
+        "kawasan"
+      ],
+      "source": "https://ms.wikipedia.org/wiki/Nombor_telefon_di_Malaysia",
+      "updated": "2026-12",
+      "size": 3203,
+      "files": {
+        "csv": {
+          "name": "ms-kod-awalan-telefon-talian-tetap_MS.csv",
+          "size": 988
+        },
+        "xlsx": {
+          "name": "ms-kod-awalan-telefon-talian-tetap_MS.xlsx",
+          "size": 7408
         }
       }
     },
