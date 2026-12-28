@@ -1,8 +1,8 @@
 {
   "lang": "ms",
-  "generated": "2026-12-28T02:23:47.722Z",
-  "total_datasets": 821,
-  "total_records": 575582,
+  "generated": "2026-12-28T02:24:42.218Z",
+  "total_datasets": 822,
+  "total_records": 575596,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 33
+      "dataset_count": 34
     },
     {
       "id": "history",
@@ -5756,6 +5756,30 @@
         "xlsx": {
           "name": "ms-fasiliti-kesihatan_MS.xlsx",
           "size": 451786
+        }
+      }
+    },
+    {
+      "id": "ms-hospital-swasta-dan-pengajar-universiti",
+      "name": "Senarai Hospital Swasta dan Hospital Pengajar Universiti di Malaysia",
+      "category": "health",
+      "record_count": 14,
+      "columns": [
+        "name",
+        "location",
+        "type"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 3396,
+      "files": {
+        "csv": {
+          "name": "ms-hospital-swasta-dan-pengajar-universiti_MS.csv",
+          "size": 1152
+        },
+        "xlsx": {
+          "name": "ms-hospital-swasta-dan-pengajar-universiti_MS.xlsx",
+          "size": 7228
         }
       }
     },
