@@ -1,8 +1,8 @@
 {
   "lang": "ms",
-  "generated": "2026-12-26T02:41:13.119Z",
-  "total_datasets": 819,
-  "total_records": 575520,
+  "generated": "2026-12-28T02:23:38.722Z",
+  "total_datasets": 820,
+  "total_records": 575557,
   "categories": [
     {
       "id": "agriculture",
@@ -78,7 +78,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "tech",
@@ -20922,6 +20922,29 @@
         "xlsx": {
           "name": "ms-maskot-sukma_MS.xlsx",
           "size": 7517
+        }
+      }
+    },
+    {
+      "id": "ms-pasukan-liga-malaysia",
+      "name": "Senarai Pasukan dalam Liga Malaysia",
+      "category": "sports",
+      "record_count": 37,
+      "columns": [
+        "team",
+        "type"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 4028,
+      "files": {
+        "csv": {
+          "name": "ms-pasukan-liga-malaysia_MS.csv",
+          "size": 1354
+        },
+        "xlsx": {
+          "name": "ms-pasukan-liga-malaysia_MS.xlsx",
+          "size": 7385
         }
       }
     },
