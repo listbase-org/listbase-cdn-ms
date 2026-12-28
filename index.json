@@ -1,8 +1,8 @@
 {
   "lang": "ms",
-  "generated": "2026-12-28T02:23:38.722Z",
-  "total_datasets": 820,
-  "total_records": 575557,
+  "generated": "2026-12-28T02:23:47.722Z",
+  "total_datasets": 821,
+  "total_records": 575582,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 15
+      "dataset_count": 16
     },
     {
       "id": "language",
@@ -6746,6 +6746,30 @@
         "xlsx": {
           "name": "ms-gempa-bumi_MS.xlsx",
           "size": 9867
+        }
+      }
+    },
+    {
+      "id": "ms-kapal-karam-perairan-malaysia",
+      "name": "Senarai Kapal Karam di Perairan Malaysia",
+      "category": "history",
+      "record_count": 25,
+      "columns": [
+        "name",
+        "year",
+        "state"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 3749,
+      "files": {
+        "csv": {
+          "name": "ms-kapal-karam-perairan-malaysia_MS.csv",
+          "size": 1055
+        },
+        "xlsx": {
+          "name": "ms-kapal-karam-perairan-malaysia_MS.xlsx",
+          "size": 7476
         }
       }
     },
