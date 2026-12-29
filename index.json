@@ -1,8 +1,8 @@
 {
   "lang": "ms",
-  "generated": "2026-12-29T02:31:50.326Z",
-  "total_datasets": 823,
-  "total_records": 575605,
+  "generated": "2026-12-29T02:32:03.484Z",
+  "total_datasets": 824,
+  "total_records": 575622,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "education",
@@ -2544,6 +2544,30 @@
         "xlsx": {
           "name": "ms-produktiviti-buruh-mengikut-negeri_MS.xlsx",
           "size": 16316
+        }
+      }
+    },
+    {
+      "id": "ms-rancangan-pembangunan-malaysia",
+      "name": "Rancangan pembangunan negara Malaysia",
+      "category": "economy",
+      "record_count": 17,
+      "columns": [
+        "name",
+        "period",
+        "notes"
+      ],
+      "source": "https://ms.wikipedia.org/wiki/Rancangan_Malaysia",
+      "updated": "2026-12",
+      "size": 3392,
+      "files": {
+        "csv": {
+          "name": "ms-rancangan-pembangunan-malaysia_MS.csv",
+          "size": 977
+        },
+        "xlsx": {
+          "name": "ms-rancangan-pembangunan-malaysia_MS.xlsx",
+          "size": 7289
         }
       }
     },
