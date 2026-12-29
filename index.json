@@ -1,8 +1,8 @@
 {
   "lang": "ms",
-  "generated": "2026-12-29T02:32:03.484Z",
-  "total_datasets": 824,
-  "total_records": 575622,
+  "generated": "2026-12-29T02:32:15.707Z",
+  "total_datasets": 825,
+  "total_records": 575667,
   "categories": [
     {
       "id": "agriculture",
@@ -90,7 +90,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "transport",
@@ -22721,6 +22721,29 @@
         "xlsx": {
           "name": "ms-tapak-warisan-dunia_MS.xlsx",
           "size": 7315
+        }
+      }
+    },
+    {
+      "id": "ms-tarikan-pelancong-perak",
+      "name": "Tarikan pelancong di Perak",
+      "category": "tourism",
+      "record_count": 45,
+      "columns": [
+        "name",
+        "attraction_type"
+      ],
+      "source": "https://ms.wikipedia.org/wiki/Senarai_tarikan_pelancong_di_Perak",
+      "updated": "2026-12",
+      "size": 5465,
+      "files": {
+        "csv": {
+          "name": "ms-tarikan-pelancong-perak_MS.csv",
+          "size": 1698
+        },
+        "xlsx": {
+          "name": "ms-tarikan-pelancong-perak_MS.xlsx",
+          "size": 7941
         }
       }
     },
