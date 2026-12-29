@@ -1,8 +1,8 @@
 {
   "lang": "ms",
-  "generated": "2026-12-28T02:24:42.218Z",
-  "total_datasets": 822,
-  "total_records": 575596,
+  "generated": "2026-12-29T02:31:50.326Z",
+  "total_datasets": 823,
+  "total_records": 575605,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "tech",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "time",
@@ -21617,6 +21617,29 @@
         "xlsx": {
           "name": "ms-stesen-televisyen_MS.xlsx",
           "size": 7910
+        }
+      }
+    },
+    {
+      "id": "ms-syarikat-telefon-mudah-alih",
+      "name": "Syarikat telefon mudah alih di Malaysia",
+      "category": "tech",
+      "record_count": 9,
+      "columns": [
+        "name",
+        "description"
+      ],
+      "source": "https://ms.wikipedia.org/wiki/Kategori:Syarikat_telefon_mudah_alih_Malaysia",
+      "updated": "2026-12",
+      "size": 3922,
+      "files": {
+        "csv": {
+          "name": "ms-syarikat-telefon-mudah-alih_MS.csv",
+          "size": 2056
+        },
+        "xlsx": {
+          "name": "ms-syarikat-telefon-mudah-alih_MS.xlsx",
+          "size": 7609
         }
       }
     },
