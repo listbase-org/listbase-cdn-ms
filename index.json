@@ -1,8 +1,8 @@
 {
   "lang": "ms",
-  "generated": "2026-12-29T02:32:15.707Z",
-  "total_datasets": 825,
-  "total_records": 575667,
+  "generated": "2026-12-30T02:16:23.951Z",
+  "total_datasets": 826,
+  "total_records": 575679,
   "categories": [
     {
       "id": "agriculture",
@@ -26,7 +26,7 @@
     },
     {
       "id": "environment",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "finance",
@@ -4290,6 +4290,30 @@
         "xlsx": {
           "name": "ms-penggunaan-tenaga-akhir-sektor_MS.xlsx",
           "size": 9127
+        }
+      }
+    },
+    {
+      "id": "ms-pusat-konservasi-hidupan-liar",
+      "name": "Pusat Konservasi Hidupan Liar di Malaysia",
+      "category": "environment",
+      "record_count": 12,
+      "columns": [
+        "name",
+        "site_type",
+        "state"
+      ],
+      "source": "https://ms.wikipedia.org/wiki/Hidupan_liar_di_Malaysia",
+      "updated": "2026-12",
+      "size": 3022,
+      "files": {
+        "csv": {
+          "name": "ms-pusat-konservasi-hidupan-liar_MS.csv",
+          "size": 859
+        },
+        "xlsx": {
+          "name": "ms-pusat-konservasi-hidupan-liar_MS.xlsx",
+          "size": 7089
         }
       }
     },

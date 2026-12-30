@@ -1,0 +1,101 @@
+{
+  "id": "ms-pusat-konservasi-hidupan-liar",
+  "name": "Pusat Konservasi Hidupan Liar di Malaysia",
+  "title": "Pusat Konservasi Hidupan Liar di Malaysia",
+  "description": "Senarai pusat konservasi dan taman negara di Malaysia mengikut jenis dan negeri.",
+  "category": "environment",
+  "source": "https://ms.wikipedia.org/wiki/Hidupan_liar_di_Malaysia",
+  "source_url": "https://ms.wikipedia.org/wiki/Hidupan_liar_di_Malaysia",
+  "updated": "2026-12",
+  "record_count": 12,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "site_type",
+      "label": "Site Type",
+      "type": "string"
+    },
+    {
+      "key": "state",
+      "label": "State",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Pusat Konservasi Tuntung Bukit Pinang",
+      "site_type": "Pusat Konservasi",
+      "state": "Kedah Darul Aman"
+    },
+    {
+      "name": "Pusat Konservasi Hidupan Liar Sungai Dusun",
+      "site_type": "Pusat Konservasi",
+      "state": "Selangor Darul Ehsan"
+    },
+    {
+      "name": "Pusat Konservasi Gajah Kebangsaan Kuala Gandah",
+      "site_type": "Pusat Konservasi",
+      "state": "Pahang Darul Makmur"
+    },
+    {
+      "name": "Pusat Konservasi Hidupan Liar Jenderak Selatan",
+      "site_type": "Pusat Konservasi",
+      "state": "Pahang Darul Makmur"
+    },
+    {
+      "name": "Taman Negara",
+      "site_type": "Taman Negara",
+      "state": "Pahang Darul Makmur"
+    },
+    {
+      "name": "Pusat Konservasi dan Penerangan Penyu Rantau Abang",
+      "site_type": "Pusat Konservasi",
+      "state": "Terengganu Darul Iman"
+    },
+    {
+      "name": "Tempat Perlindungan Hidupan Liar Samunsam",
+      "site_type": "Pusat Konservasi",
+      "state": "Sarawak"
+    },
+    {
+      "name": "Tempat Perlindungan Hidupan Liar Lanjak",
+      "site_type": "Pusat Konservasi",
+      "state": "Sarawak"
+    },
+    {
+      "name": "Taman Negara Tanjung Datu",
+      "site_type": "Taman Negara",
+      "state": "Sarawak"
+    },
+    {
+      "name": "Taman Negara Bako",
+      "site_type": "Taman Negara",
+      "state": "Sarawak"
+    },
+    {
+      "name": "Taman Negara Similajau",
+      "site_type": "Taman Negara",
+      "state": "Sarawak"
+    },
+    {
+      "name": "Taman Negara Niah",
+      "site_type": "Taman Negara",
+      "state": "Sarawak"
+    }
+  ],
+  "meta": {
+    "title": "Pusat Konservasi Hidupan Liar di Malaysia - Muat turun percuma",
+    "description": "Senarai pusat konservasi dan taman negara di Malaysia mengikut jenis dan negeri. Mengandungi 12 rekod. Muat turun dalam format Excel, CSV, PDF.",
+    "seo_title": "Pusat Konservasi Hidupan Liar di Malaysia | ListBase",
+    "seo_description": "Muat turun Pusat Konservasi Hidupan Liar di Malaysia — 12 rekod. Tersedia dalam format Excel, CSV, PDF.",
+    "key_takeaways": [
+      "Mengandungi 12 rekod / 3 medan",
+      "Muat turun percuma dalam format Excel, CSV dan PDF",
+      "Sumber data: https://ms.wikipedia.org/wiki/Hidupan_liar_di_Malaysia"
+    ]
+  }
+}
