@@ -1,12 +1,12 @@
 {
   "lang": "ms",
-  "generated": "2026-12-30T02:16:35.843Z",
-  "total_datasets": 827,
-  "total_records": 575716,
+  "generated": "2026-12-30T02:17:21.697Z",
+  "total_datasets": 828,
+  "total_records": 575820,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "culture",
@@ -102,6 +102,29 @@
     }
   ],
   "datasets": [
+    {
+      "id": "ms-buah-buahan-malaysia",
+      "name": "Senarai Buah-buahan di Malaysia",
+      "category": "agriculture",
+      "record_count": 104,
+      "columns": [
+        "name",
+        "alphabetical_section"
+      ],
+      "source": "https://ms.wikipedia.org/wiki/Senarai_buah",
+      "updated": "2026-12",
+      "size": 8858,
+      "files": {
+        "csv": {
+          "name": "ms-buah-buahan-malaysia_MS.csv",
+          "size": 1593
+        },
+        "xlsx": {
+          "name": "ms-buah-buahan-malaysia_MS.xlsx",
+          "size": 8477
+        }
+      }
+    },
     {
       "id": "ms-keluasan-bertanam-daerah-jenis-tanaman-2024",
       "name": "Keluasan Bertanam mengikut Daerah dan Jenis Tanaman (2024)",
