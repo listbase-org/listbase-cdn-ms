@@ -1,8 +1,8 @@
 {
   "lang": "ms",
-  "generated": "2026-12-30T02:16:23.951Z",
-  "total_datasets": 826,
-  "total_records": 575679,
+  "generated": "2026-12-30T02:16:35.843Z",
+  "total_datasets": 827,
+  "total_records": 575716,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "music",
@@ -7555,6 +7555,29 @@
         "xlsx": {
           "name": "ms-banduan-negeri_MS.xlsx",
           "size": 12772
+        }
+      }
+    },
+    {
+      "id": "ms-enakmen-negeri-sembilan",
+      "name": "Senarai Enakmen Negeri Sembilan",
+      "category": "law",
+      "record_count": 37,
+      "columns": [
+        "enactment",
+        "notes"
+      ],
+      "source": "https://ms.wikipedia.org/wiki/Undang-undang_Tubuh_Kerajaan_Negeri_Sembilan",
+      "updated": "2026-12",
+      "size": 8157,
+      "files": {
+        "csv": {
+          "name": "ms-enakmen-negeri-sembilan_MS.csv",
+          "size": 5021
+        },
+        "xlsx": {
+          "name": "ms-enakmen-negeri-sembilan_MS.xlsx",
+          "size": 8451
         }
       }
     },
