@@ -1,8 +1,8 @@
 {
   "lang": "ms",
-  "generated": "2026-12-31T02:27:54.960Z",
-  "total_datasets": 829,
-  "total_records": 575859,
+  "generated": "2026-12-31T02:28:06.926Z",
+  "total_datasets": 830,
+  "total_records": 575887,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 15
+      "dataset_count": 16
     },
     {
       "id": "law",
@@ -7529,6 +7529,29 @@
         "xlsx": {
           "name": "ms-slanga-internet-singkatan_MS.xlsx",
           "size": 7899
+        }
+      }
+    },
+    {
+      "id": "ms-tatabahasa-bahasa-melayu",
+      "name": "Istilah Tatabahasa Bahasa Melayu",
+      "category": "language",
+      "record_count": 28,
+      "columns": [
+        "name",
+        "description"
+      ],
+      "source": "https://ms.wikipedia.org/wiki/Kategori:Tatabahasa_bahasa_Melayu",
+      "updated": "2026-12",
+      "size": 8542,
+      "files": {
+        "csv": {
+          "name": "ms-tatabahasa-bahasa-melayu_MS.csv",
+          "size": 5799
+        },
+        "xlsx": {
+          "name": "ms-tatabahasa-bahasa-melayu_MS.xlsx",
+          "size": 9157
         }
       }
     },
