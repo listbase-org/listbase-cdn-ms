@@ -1,8 +1,8 @@
 {
   "lang": "ms",
-  "generated": "2026-12-30T02:17:21.697Z",
-  "total_datasets": 828,
-  "total_records": 575820,
+  "generated": "2026-12-31T02:27:54.960Z",
+  "total_datasets": 829,
+  "total_records": 575859,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "society",
@@ -20235,6 +20235,29 @@
         "xlsx": {
           "name": "ms-gempa-bumi-di-malaysia_MS.xlsx",
           "size": 9636
+        }
+      }
+    },
+    {
+      "id": "ms-geologi-malaysia",
+      "name": "Formasi dan Struktur Geologi di Malaysia",
+      "category": "science",
+      "record_count": 39,
+      "columns": [
+        "name",
+        "description"
+      ],
+      "source": "https://ms.wikipedia.org/wiki/Kategori:Geologi_Malaysia",
+      "updated": "2026-12",
+      "size": 9080,
+      "files": {
+        "csv": {
+          "name": "ms-geologi-malaysia_MS.csv",
+          "size": 5827
+        },
+        "xlsx": {
+          "name": "ms-geologi-malaysia_MS.xlsx",
+          "size": 8475
         }
       }
     },
