@@ -1,8 +1,8 @@
 {
   "lang": "ms",
-  "generated": "2026-12-31T02:28:06.926Z",
-  "total_datasets": 830,
-  "total_records": 575887,
+  "generated": "2026-12-31T02:28:18.716Z",
+  "total_datasets": 831,
+  "total_records": 575909,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "tech",
-      "dataset_count": 15
+      "dataset_count": 16
     },
     {
       "id": "time",
@@ -21526,6 +21526,29 @@
         "xlsx": {
           "name": "ms-menteri-sains-teknologi_MS.xlsx",
           "size": 7977
+        }
+      }
+    },
+    {
+      "id": "ms-model-kereta-proton",
+      "name": "Model Kereta dan Produk Proton",
+      "category": "tech",
+      "record_count": 22,
+      "columns": [
+        "name",
+        "description"
+      ],
+      "source": "https://ms.wikipedia.org/wiki/Kategori:Produk_Proton",
+      "updated": "2026-12",
+      "size": 5981,
+      "files": {
+        "csv": {
+          "name": "ms-model-kereta-proton_MS.csv",
+          "size": 3580
+        },
+        "xlsx": {
+          "name": "ms-model-kereta-proton_MS.xlsx",
+          "size": 8212
         }
       }
     },
