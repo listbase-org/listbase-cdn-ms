@@ -1,8 +1,8 @@
 {
   "lang": "ms",
-  "generated": "2027-01-01T02:27:15.375Z",
-  "total_datasets": 833,
-  "total_records": 575958,
+  "generated": "2027-01-01T02:27:27.612Z",
+  "total_datasets": 834,
+  "total_records": 575975,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 15
+      "dataset_count": 16
     },
     {
       "id": "geography",
@@ -4906,6 +4906,29 @@
         "xlsx": {
           "name": "ms-hidangan-masakan-malaysia_MS.xlsx",
           "size": 10231
+        }
+      }
+    },
+    {
+      "id": "ms-hidangan-nasi-malaysia",
+      "name": "Hidangan Nasi di Malaysia",
+      "category": "food",
+      "record_count": 17,
+      "columns": [
+        "name",
+        "description"
+      ],
+      "source": "https://ms.wikipedia.org/wiki/Kategori:Hidangan_nasi_Malaysia",
+      "updated": "2027-01",
+      "size": 9482,
+      "files": {
+        "csv": {
+          "name": "ms-hidangan-nasi-malaysia_MS.csv",
+          "size": 7347
+        },
+        "xlsx": {
+          "name": "ms-hidangan-nasi-malaysia_MS.xlsx",
+          "size": 9595
         }
       }
     },
