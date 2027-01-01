@@ -1,8 +1,8 @@
 {
   "lang": "ms",
-  "generated": "2026-12-31T02:28:18.716Z",
-  "total_datasets": 831,
-  "total_records": 575909,
+  "generated": "2027-01-01T02:27:02.564Z",
+  "total_datasets": 832,
+  "total_records": 575939,
   "categories": [
     {
       "id": "agriculture",
@@ -78,7 +78,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 15
+      "dataset_count": 16
     },
     {
       "id": "tech",
@@ -21085,6 +21085,34 @@
         "xlsx": {
           "name": "ms-liga-super-penjaring-terbanyak_MS.xlsx",
           "size": 8097
+        }
+      }
+    },
+    {
+      "id": "ms-malaysia-sukan-asia-tenggara-mengikut-edisi",
+      "name": "Prestasi Malaysia di Sukan Asia Tenggara mengikut Edisi",
+      "category": "sports",
+      "record_count": 30,
+      "columns": [
+        "games",
+        "athletes",
+        "gold",
+        "silver",
+        "bronze",
+        "total_medals",
+        "rank"
+      ],
+      "source": "https://ms.wikipedia.org/wiki/Malaysia_di_Sukan_Asia_Tenggara",
+      "updated": "2027-01",
+      "size": 7469,
+      "files": {
+        "csv": {
+          "name": "ms-malaysia-sukan-asia-tenggara-mengikut-edisi_MS.csv",
+          "size": 1535
+        },
+        "xlsx": {
+          "name": "ms-malaysia-sukan-asia-tenggara-mengikut-edisi_MS.xlsx",
+          "size": 8284
         }
       }
     },

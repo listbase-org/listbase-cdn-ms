@@ -1,0 +1,331 @@
+{
+  "id": "ms-malaysia-sukan-asia-tenggara-mengikut-edisi",
+  "name": "Prestasi Malaysia di Sukan Asia Tenggara mengikut Edisi",
+  "title": "Prestasi Malaysia di Sukan Asia Tenggara mengikut Edisi",
+  "description": "Bilangan atlet, pingat emas, perak dan gangsa serta kedudukan Malaysia dalam setiap edisi Sukan Asia Tenggara dari 1965 hingga 2023.",
+  "category": "sports",
+  "source": "https://ms.wikipedia.org/wiki/Malaysia_di_Sukan_Asia_Tenggara",
+  "source_url": "https://ms.wikipedia.org/wiki/Malaysia_di_Sukan_Asia_Tenggara",
+  "updated": "2027-01",
+  "record_count": 30,
+  "columns": [
+    {
+      "key": "games",
+      "label": "Games",
+      "type": "string"
+    },
+    {
+      "key": "athletes",
+      "label": "Athletes",
+      "type": "number"
+    },
+    {
+      "key": "gold",
+      "label": "Gold",
+      "type": "number"
+    },
+    {
+      "key": "silver",
+      "label": "Silver",
+      "type": "number"
+    },
+    {
+      "key": "bronze",
+      "label": "Bronze",
+      "type": "number"
+    },
+    {
+      "key": "total_medals",
+      "label": "Total Medals",
+      "type": "number"
+    },
+    {
+      "key": "rank",
+      "label": "Rank",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "games": "Kuala Lumpur 1965",
+      "athletes": "212",
+      "gold": "33",
+      "silver": "36",
+      "bronze": "28",
+      "total_medals": "97",
+      "rank": "2"
+    },
+    {
+      "games": "Bangkok 1967",
+      "athletes": "247",
+      "gold": "23",
+      "silver": "29",
+      "bronze": "43",
+      "total_medals": "95",
+      "rank": "3"
+    },
+    {
+      "games": "Rangoon 1969",
+      "athletes": "189",
+      "gold": "16",
+      "silver": "24",
+      "bronze": "39",
+      "total_medals": "79",
+      "rank": "4"
+    },
+    {
+      "games": "Kuala Lumpur 1971",
+      "athletes": "299",
+      "gold": "41",
+      "silver": "43",
+      "bronze": "55",
+      "total_medals": "139",
+      "rank": "2"
+    },
+    {
+      "games": "Singapura 1973",
+      "athletes": "299",
+      "gold": "30",
+      "silver": "35",
+      "bronze": "50",
+      "total_medals": "115",
+      "rank": "3"
+    },
+    {
+      "games": "Bangkok 1975",
+      "athletes": "252",
+      "gold": "27",
+      "silver": "49",
+      "bronze": "51",
+      "total_medals": "127",
+      "rank": "4"
+    },
+    {
+      "games": "Kuala Lumpur 1977",
+      "athletes": "381",
+      "gold": "21",
+      "silver": "17",
+      "bronze": "21",
+      "total_medals": "59",
+      "rank": "5"
+    },
+    {
+      "games": "Jakarta 1979",
+      "athletes": "260",
+      "gold": "19",
+      "silver": "23",
+      "bronze": "39",
+      "total_medals": "81",
+      "rank": "5"
+    },
+    {
+      "games": "Manila 1981",
+      "athletes": "243",
+      "gold": "16",
+      "silver": "27",
+      "bronze": "31",
+      "total_medals": "74",
+      "rank": "4"
+    },
+    {
+      "games": "Singapura 1983",
+      "athletes": "282",
+      "gold": "16",
+      "silver": "25",
+      "bronze": "40",
+      "total_medals": "81",
+      "rank": "6"
+    },
+    {
+      "games": "Bangkok 1985",
+      "athletes": "238",
+      "gold": "26",
+      "silver": "28",
+      "bronze": "32",
+      "total_medals": "86",
+      "rank": "4"
+    },
+    {
+      "games": "Jakarta 1987",
+      "athletes": "314",
+      "gold": "35",
+      "silver": "41",
+      "bronze": "67",
+      "total_medals": "143",
+      "rank": "4"
+    },
+    {
+      "games": "Kuala Lumpur 1989",
+      "athletes": "354",
+      "gold": "67",
+      "silver": "58",
+      "bronze": "75",
+      "total_medals": "200",
+      "rank": "2"
+    },
+    {
+      "games": "Manila 1991",
+      "athletes": "352",
+      "gold": "36",
+      "silver": "38",
+      "bronze": "65",
+      "total_medals": "139",
+      "rank": "4"
+    },
+    {
+      "games": "Singapura 1993",
+      "athletes": "420",
+      "gold": "43",
+      "silver": "45",
+      "bronze": "65",
+      "total_medals": "153",
+      "rank": "5"
+    },
+    {
+      "games": "Chiang Mai 1995",
+      "athletes": "480",
+      "gold": "31",
+      "silver": "49",
+      "bronze": "69",
+      "total_medals": "149",
+      "rank": "4"
+    },
+    {
+      "games": "Jakarta 1997",
+      "athletes": "548",
+      "gold": "55",
+      "silver": "68",
+      "bronze": "75",
+      "total_medals": "198",
+      "rank": "3"
+    },
+    {
+      "games": "Bandar Seri Begawan 1999",
+      "athletes": "307",
+      "gold": "57",
+      "silver": "45",
+      "bronze": "42",
+      "total_medals": "144",
+      "rank": "2"
+    },
+    {
+      "games": "Kuala Lumpur 2001",
+      "athletes": "789",
+      "gold": "111",
+      "silver": "98",
+      "bronze": "86",
+      "total_medals": "295",
+      "rank": "1"
+    },
+    {
+      "games": "Hanoi-Bandar Ho Chi Minh 2003",
+      "athletes": "351",
+      "gold": "43",
+      "silver": "42",
+      "bronze": "59",
+      "total_medals": "144",
+      "rank": "5"
+    },
+    {
+      "games": "Manila 2005",
+      "athletes": "415",
+      "gold": "61",
+      "silver": "49",
+      "bronze": "65",
+      "total_medals": "175",
+      "rank": "4"
+    },
+    {
+      "games": "Nakhon Ratchasima 2007",
+      "athletes": "428",
+      "gold": "68",
+      "silver": "52",
+      "bronze": "96",
+      "total_medals": "216",
+      "rank": "2"
+    },
+    {
+      "games": "Vientiane 2009",
+      "athletes": "348",
+      "gold": "40",
+      "silver": "40",
+      "bronze": "59",
+      "total_medals": "139",
+      "rank": "4"
+    },
+    {
+      "games": "Palembang-Jakarta 2011",
+      "athletes": "608",
+      "gold": "59",
+      "silver": "50",
+      "bronze": "81",
+      "total_medals": "190",
+      "rank": "4"
+    },
+    {
+      "games": "Naypyidaw 2013",
+      "athletes": "556",
+      "gold": "43",
+      "silver": "38",
+      "bronze": "77",
+      "total_medals": "158",
+      "rank": "5"
+    },
+    {
+      "games": "Singapura 2015",
+      "athletes": "641",
+      "gold": "62",
+      "silver": "58",
+      "bronze": "66",
+      "total_medals": "186",
+      "rank": "4"
+    },
+    {
+      "games": "Kuala Lumpur 2017",
+      "athletes": "844",
+      "gold": "145",
+      "silver": "92",
+      "bronze": "86",
+      "total_medals": "323",
+      "rank": "1"
+    },
+    {
+      "games": "Filipina 2019",
+      "athletes": "773",
+      "gold": "55",
+      "silver": "58",
+      "bronze": "72",
+      "total_medals": "185",
+      "rank": "5"
+    },
+    {
+      "games": "Hanoi 2021",
+      "athletes": "584",
+      "gold": "39",
+      "silver": "45",
+      "bronze": "89",
+      "total_medals": "173",
+      "rank": "6"
+    },
+    {
+      "games": "2023 Phnom Penh",
+      "athletes": "677",
+      "gold": "34",
+      "silver": "45",
+      "bronze": "97",
+      "total_medals": "176",
+      "rank": "7"
+    }
+  ],
+  "meta": {
+    "title": "Prestasi Malaysia di Sukan Asia Tenggara mengikut Edisi - Muat turun percuma",
+    "description": "Bilangan atlet, pingat emas, perak dan gangsa serta kedudukan Malaysia dalam setiap edisi Sukan Asia Tenggara dari 1965 hingga 2023. Mengandungi 30 rekod. Muat turun dalam format Excel, CSV, PDF.",
+    "seo_title": "Prestasi Malaysia di Sukan Asia Tenggara mengikut Edisi | ListBase",
+    "seo_description": "Muat turun Prestasi Malaysia di Sukan Asia Tenggara mengikut Edisi — 30 rekod. Tersedia dalam format Excel, CSV, PDF.",
+    "key_takeaways": [
+      "Mengandungi 30 rekod / 7 medan",
+      "Muat turun percuma dalam format Excel, CSV dan PDF",
+      "Sumber data: https://ms.wikipedia.org/wiki/Malaysia_di_Sukan_Asia_Tenggara"
+    ]
+  }
+}
