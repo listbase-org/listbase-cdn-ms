@@ -1,8 +1,8 @@
 {
   "lang": "ms",
-  "generated": "2027-01-01T02:27:02.564Z",
-  "total_datasets": 832,
-  "total_records": 575939,
+  "generated": "2027-01-01T02:27:15.375Z",
+  "total_datasets": 833,
+  "total_records": 575958,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 15
+      "dataset_count": 16
     },
     {
       "id": "society",
@@ -20329,6 +20329,29 @@
         "xlsx": {
           "name": "ms-ikan-malaysia_MS.xlsx",
           "size": 24667
+        }
+      }
+    },
+    {
+      "id": "ms-institut-penyelidikan-malaysia",
+      "name": "Institut dan Agensi Penyelidikan di Malaysia",
+      "category": "science",
+      "record_count": 19,
+      "columns": [
+        "name",
+        "description"
+      ],
+      "source": "https://ms.wikipedia.org/wiki/Kategori:Institut_penyelidikan_di_Malaysia",
+      "updated": "2027-01",
+      "size": 10526,
+      "files": {
+        "csv": {
+          "name": "ms-institut-penyelidikan-malaysia_MS.csv",
+          "size": 8164
+        },
+        "xlsx": {
+          "name": "ms-institut-penyelidikan-malaysia_MS.xlsx",
+          "size": 9855
         }
       }
     },
