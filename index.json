@@ -1,12 +1,12 @@
 {
   "lang": "ms",
-  "generated": "2027-01-02T02:35:30.779Z",
-  "total_datasets": 836,
-  "total_records": 575992,
+  "generated": "2027-01-02T02:35:42.015Z",
+  "total_datasets": 837,
+  "total_records": 575998,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 15
+      "dataset_count": 16
     },
     {
       "id": "culture",
@@ -436,6 +436,29 @@
         "xlsx": {
           "name": "ms-peringkat-tumbesaran-padi-keperluan-air_MS.xlsx",
           "size": 7037
+        }
+      }
+    },
+    {
+      "id": "ms-syarikat-pertanian-malaysia",
+      "name": "Syarikat Pertanian dan Perladangan di Malaysia",
+      "category": "agriculture",
+      "record_count": 6,
+      "columns": [
+        "name",
+        "description"
+      ],
+      "source": "https://ms.wikipedia.org/wiki/Kategori%3ASyarikat_pertanian_Malaysia",
+      "updated": "2027-01",
+      "size": 2901,
+      "files": {
+        "csv": {
+          "name": "ms-syarikat-pertanian-malaysia_MS.csv",
+          "size": 1207
+        },
+        "xlsx": {
+          "name": "ms-syarikat-pertanian-malaysia_MS.xlsx",
+          "size": 7266
         }
       }
     },
