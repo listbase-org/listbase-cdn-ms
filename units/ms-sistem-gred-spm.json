@@ -1,0 +1,121 @@
+{
+  "id": "ms-sistem-gred-spm",
+  "name": "Sistem Gred Sijil Pelajaran Malaysia (SPM)",
+  "title": "Sistem Gred Sijil Pelajaran Malaysia (SPM)",
+  "description": "Perbandingan gred SPM bagi tempoh 2000–2008 dan sejak 2009, bersama nilai gred dan keterangan tahap pencapaian.",
+  "category": "units",
+  "source": "https://ms.wikipedia.org/wiki/Sijil_Pelajaran_Malaysia",
+  "source_url": "https://ms.wikipedia.org/wiki/Sijil_Pelajaran_Malaysia",
+  "updated": "2027-01",
+  "record_count": 10,
+  "columns": [
+    {
+      "key": "grade_2000_2008",
+      "label": "Grade 2000 2008",
+      "type": "string"
+    },
+    {
+      "key": "grade_since_2009",
+      "label": "Grade Since 2009",
+      "type": "string"
+    },
+    {
+      "key": "grade_point",
+      "label": "Grade Point",
+      "type": "number"
+    },
+    {
+      "key": "description",
+      "label": "Description",
+      "type": "string"
+    },
+    {
+      "key": "grade_category",
+      "label": "Grade Category",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "grade_2000_2008": "N/A",
+      "grade_since_2009": "A+",
+      "grade_point": "0",
+      "description": "Cemerlang Tertinggi",
+      "grade_category": "Cemerlang"
+    },
+    {
+      "grade_2000_2008": "1A",
+      "grade_since_2009": "A",
+      "grade_point": "1",
+      "description": "Cemerlang Tinggi",
+      "grade_category": "Cemerlang"
+    },
+    {
+      "grade_2000_2008": "2A",
+      "grade_since_2009": "A-",
+      "grade_point": "2",
+      "description": "Cemerlang",
+      "grade_category": "Cemerlang"
+    },
+    {
+      "grade_2000_2008": "3B",
+      "grade_since_2009": "B+",
+      "grade_point": "3",
+      "description": "Kepujian Tertinggi",
+      "grade_category": "Kepujian"
+    },
+    {
+      "grade_2000_2008": "4B",
+      "grade_since_2009": "B",
+      "grade_point": "4",
+      "description": "Kepujian Tinggi",
+      "grade_category": "Kepujian"
+    },
+    {
+      "grade_2000_2008": "5C",
+      "grade_since_2009": "C+",
+      "grade_point": "5",
+      "description": "Kepujian Atas",
+      "grade_category": "Kepujian"
+    },
+    {
+      "grade_2000_2008": "6C",
+      "grade_since_2009": "C",
+      "grade_point": "6",
+      "description": "Kepujian",
+      "grade_category": "Kepujian"
+    },
+    {
+      "grade_2000_2008": "7D",
+      "grade_since_2009": "D",
+      "grade_point": "7",
+      "description": "Lulus Atas",
+      "grade_category": "Lulus"
+    },
+    {
+      "grade_2000_2008": "8E",
+      "grade_since_2009": "E",
+      "grade_point": "8",
+      "description": "Lulus",
+      "grade_category": "Lulus"
+    },
+    {
+      "grade_2000_2008": "9G",
+      "grade_since_2009": "G",
+      "grade_point": "9",
+      "description": "Gagal",
+      "grade_category": "Gagal"
+    }
+  ],
+  "meta": {
+    "title": "Sistem Gred Sijil Pelajaran Malaysia (SPM) - Muat turun percuma",
+    "description": "Perbandingan gred SPM bagi tempoh 2000–2008 dan sejak 2009, bersama nilai gred dan keterangan tahap pencapaian. Mengandungi 10 rekod. Muat turun dalam format Excel, CSV, PDF.",
+    "seo_title": "Sistem Gred Sijil Pelajaran Malaysia (SPM) | ListBase",
+    "seo_description": "Muat turun Sistem Gred Sijil Pelajaran Malaysia (SPM) — 10 rekod. Tersedia dalam format Excel, CSV, PDF.",
+    "key_takeaways": [
+      "Mengandungi 10 rekod / 5 medan",
+      "Muat turun percuma dalam format Excel, CSV dan PDF",
+      "Sumber data: https://ms.wikipedia.org/wiki/Sijil_Pelajaran_Malaysia"
+    ]
+  }
+}

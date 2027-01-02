@@ -1,8 +1,8 @@
 {
   "lang": "ms",
-  "generated": "2027-01-01T02:27:27.612Z",
-  "total_datasets": 834,
-  "total_records": 575975,
+  "generated": "2027-01-02T02:35:18.234Z",
+  "total_datasets": 835,
+  "total_records": 575985,
   "categories": [
     {
       "id": "agriculture",
@@ -98,7 +98,7 @@
     },
     {
       "id": "units",
-      "dataset_count": 9
+      "dataset_count": 10
     }
   ],
   "datasets": [
@@ -25335,6 +25335,32 @@
         "xlsx": {
           "name": "ms-awalan-perduaan-iec_MS.xlsx",
           "size": 7190
+        }
+      }
+    },
+    {
+      "id": "ms-sistem-gred-spm",
+      "name": "Sistem Gred Sijil Pelajaran Malaysia (SPM)",
+      "category": "units",
+      "record_count": 10,
+      "columns": [
+        "grade_2000_2008",
+        "grade_since_2009",
+        "grade_point",
+        "description",
+        "grade_category"
+      ],
+      "source": "https://ms.wikipedia.org/wiki/Sijil_Pelajaran_Malaysia",
+      "updated": "2027-01",
+      "size": 3456,
+      "files": {
+        "csv": {
+          "name": "ms-sistem-gred-spm_MS.csv",
+          "size": 471
+        },
+        "xlsx": {
+          "name": "ms-sistem-gred-spm_MS.xlsx",
+          "size": 7136
         }
       }
     },
