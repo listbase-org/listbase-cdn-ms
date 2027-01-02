@@ -1,8 +1,8 @@
 {
   "lang": "ms",
-  "generated": "2027-01-02T02:35:18.234Z",
-  "total_datasets": 835,
-  "total_records": 575985,
+  "generated": "2027-01-02T02:35:30.779Z",
+  "total_datasets": 836,
+  "total_records": 575992,
   "categories": [
     {
       "id": "agriculture",
@@ -30,7 +30,7 @@
     },
     {
       "id": "finance",
-      "dataset_count": 15
+      "dataset_count": 16
     },
     {
       "id": "food",
@@ -4766,6 +4766,29 @@
         "xlsx": {
           "name": "ms-menteri-kewangan_MS.xlsx",
           "size": 8136
+        }
+      }
+    },
+    {
+      "id": "ms-syarikat-insurans-takaful-malaysia",
+      "name": "Syarikat Insurans dan Takaful di Malaysia",
+      "category": "finance",
+      "record_count": 7,
+      "columns": [
+        "name",
+        "description"
+      ],
+      "source": "https://ms.wikipedia.org/wiki/Kategori%3ASyarikat_insurans_Malaysia",
+      "updated": "2027-01",
+      "size": 2694,
+      "files": {
+        "csv": {
+          "name": "ms-syarikat-insurans-takaful-malaysia_MS.csv",
+          "size": 952
+        },
+        "xlsx": {
+          "name": "ms-syarikat-insurans-takaful-malaysia_MS.xlsx",
+          "size": 7112
         }
       }
     },
